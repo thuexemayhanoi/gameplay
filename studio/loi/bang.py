@@ -59,7 +59,7 @@ def dong():
             'Lời thoại': '\n'.join(c['chu'] for c in cau), 'Thời lượng (giây)': d.get('giay'), 'Trang phục MC': f"{t['bo']} {BO_DO[t['bo']]['ten']}", 'Nhân vật': 'MC, Bi, Tèo', 'Màn chơi': f"{len(loai) - 2} thử thách, bối cảnh {CHU_DE[t['chu_de']]['ten']}",
             'Sự kiện gameplay': ', '.join(dict.fromkeys(TEN_MO[x] for x in loai)) + (f" | bị loại: {', '.join({'bi': 'Bi', 'teo': 'Tèo'}[b] for b in ban)}" if ban else ''), 'Biểu cảm': ', '.join(TEN_CAM[c] for c in cam),
             'Chuyển động': 'Tự sinh từ sự kiện (Reaction Engine), hạt giống ' + str(kich_ban.hat_giong(t)), 'Âm thanh': f"Giọng vais1000, nhạc tự soạn mẫu {CHU_DE[t['chu_de']]['nhac'] + 1} trên 6, tiếng động theo sự kiện", 'Hook': cau[0]['chu'], 'Twist': t['twist'], 'Nợ trà sữa': f"{t['no_truoc']} → {t['no_sau']}",
-            'Trạng thái sản xuất': {'PASS': 'XONG', 'REVIEW': 'CHỜ DUYỆT', 'HOLD': 'HOLD'}.get(q.get('ket_luan'), 'KỊCH BẢN XONG') if q else 'KỊCH BẢN XONG', 'Điểm QA thấp nhất': min(diem) if diem else None, 'Lỗi': '; '.join(q.get('ly_do', []) + [f"{b['tieu_chi']}: {', '.join(b['khong_dat']) or b['ghi_chu']}" for b in q.get('bang', []) if b['trang_thai'] == 'HOLD']),
+            'Trạng thái sản xuất': {'PASS': 'XONG', 'REVIEW': 'CHỜ DUYỆT', 'HOLD': 'HOLD'}.get(q.get('ket_luan'), 'KỊCH BẢN XONG') if q else 'KỊCH BẢN XONG', 'Điểm QA thấp nhất': min(diem) if diem else None, 'Người chấm': q.get('nguoi_duyet') or '', 'Tiêu chí chưa chấm': ', '.join(b['tieu_chi'] for b in q.get('bang', []) if b['trang_thai'] == 'REVIEW'), 'Lỗi': '; '.join(q.get('ly_do', []) + [f"{b['tieu_chi']}: {', '.join(b['khong_dat']) or b['ghi_chu']}" for b in q.get('bang', []) if b['trang_thai'] == 'HOLD']),
             'Checkpoint': ', '.join(cp) or ('đã đo lời và mốc' if d else ''), 'Đường dẫn thành phẩm': f"build/{t['ma']}/{t['ma']}.mp4" if q else '', 'SEO tiêu đề': s['tieu_de'], 'SEO mô tả': s['mo_ta'], 'SEO hashtag': ' '.join(s['hashtag']), 'SEO từ khóa': ', '.join(s['tu_khoa'])})
     return ra
 
@@ -75,7 +75,7 @@ def ghi():
     w = wb.active
     w.title = 'Matrix'
     cot = list(D[0])
-    rong = {'ID': 6, 'Tiêu đề': 26, 'Chủ đề': 20, 'Kịch bản': 46, 'Lời thoại': 62, 'Thời lượng (giây)': 11, 'Trang phục MC': 22, 'Nhân vật': 13, 'Màn chơi': 24, 'Sự kiện gameplay': 38, 'Biểu cảm': 34, 'Chuyển động': 26, 'Âm thanh': 28, 'Hook': 38, 'Twist': 42, 'Nợ trà sữa': 11, 'Trạng thái sản xuất': 17, 'Điểm QA thấp nhất': 11, 'Lỗi': 44, 'Checkpoint': 26, 'Đường dẫn thành phẩm': 26, 'SEO tiêu đề': 38, 'SEO mô tả': 50, 'SEO hashtag': 32, 'SEO từ khóa': 40}
+    rong = {'ID': 6, 'Tiêu đề': 26, 'Chủ đề': 20, 'Kịch bản': 46, 'Lời thoại': 62, 'Thời lượng (giây)': 11, 'Trang phục MC': 22, 'Nhân vật': 13, 'Màn chơi': 24, 'Sự kiện gameplay': 38, 'Biểu cảm': 34, 'Chuyển động': 26, 'Âm thanh': 28, 'Hook': 38, 'Twist': 42, 'Nợ trà sữa': 11, 'Trạng thái sản xuất': 17, 'Điểm QA thấp nhất': 11, 'Người chấm': 30, 'Tiêu chí chưa chấm': 26, 'Lỗi': 44, 'Checkpoint': 26, 'Đường dẫn thành phẩm': 26, 'SEO tiêu đề': 38, 'SEO mô tả': 50, 'SEO hashtag': 32, 'SEO từ khóa': 40}
     w.append(cot)
     for d in D:
         w.append([d[c] for c in cot])

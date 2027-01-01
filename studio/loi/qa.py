@@ -25,6 +25,15 @@ def khung(f, loc, w, h, kenh=3):
     return np.frombuffer(o, np.uint8).reshape(-1, h, w, kenh) if kenh == 3 else np.frombuffer(o, np.uint8).reshape(-1, h, w)
 
 
+def tung_khung(f, loc, w, h):
+    """Như trên nhưng trả lần lượt từng khung: cả tập cỡ 1080 mà nạp một lúc thì hết bộ nhớ."""
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', str(f), '-an', '-vf', loc, '-fps_mode', 'passthrough', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
+    while len(b := p.stdout.read(w * h * 3)) == w * h * 3:
+        yield np.frombuffer(b, np.uint8).reshape(h, w, 3)
+    if p.wait():
+        raise RuntimeError(f'không giải mã được {f}')
+
+
 def tuong_quan(a, b, toi_da=8):
     """Tương quan tốt nhất và độ lệch (khung); dương là a đi sau b."""
     a, b = (x - x.mean() for x in (a.astype(float), b.astype(float)))
@@ -65,7 +74,7 @@ def _mieng_hinh(f, kieu):
         diem *= 248 / W
         W = H = 248
     ra = []
-    for k, q in zip(khung(f, 'crop=1080:688:0:0' if kieu == 'khoi' else 'crop=248:248:814:424', W, H), diem):
+    for k, q in zip(tung_khung(f, 'crop=1080:688:0:0' if kieu == 'khoi' else 'crop=248:248:814:424', W, H), diem):
         x, y = np.round(q[..., 0]).astype(int), np.round(q[..., 1]).astype(int)
         co = (x >= 0) & (x < W) & (y >= 0) & (y < H)
         if kieu != 'khoi':
@@ -195,7 +204,7 @@ def kiem(ma, tap, f, n, cau, srt, m, phu, F, K, so_do, nhat_ky, muc, kieu_mc, wa
             tt = 'PASS' if diem >= NGUONG else 'HOLD'
         elif hong:
             diem, tt = None, 'HOLD'
-        elif d:
+        elif d and d.get('diem') is not None:
             diem, tt = d['diem'], 'PASS' if d['diem'] >= NGUONG else 'HOLD'
         else:
             diem, tt = None, 'REVIEW'

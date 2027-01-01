@@ -1,0 +1,396 @@
+{
+ "ma": "010",
+ "ten": "Lâu đài ma nhút nhát",
+ "tep": "010.mp4",
+ "kieu_mc": "anh",
+ "giay": 51.67,
+ "ket_luan": "HOLD",
+ "ly_do": [
+  "Khung trên là ảnh đứng yên: chưa có clip MC chuyển động (đặt vào mc/010.mp4)"
+ ],
+ "doi_tuong_cham": "Tiêu chí 1-7 chấm trên nhân vật khối, không phải người trong ảnh",
+ "bang": [
+  {
+   "so": 1,
+   "tieu_chi": "Khẩu hình tiếng Việt",
+   "trang_thai": "PASS",
+   "diem": 8,
+   "khong_dat": [],
+   "ghi_chu": "Đo trên hình khớp 0,82, lệch 0 khung."
+  },
+  {
+   "so": 2,
+   "tieu_chi": "Biểu cảm khuôn mặt",
+   "trang_thai": "PASS",
+   "diem": 8,
+   "khong_dat": [],
+   "ghi_chu": "0:08 giận, 0:13 sợ, 0:23 há miệng, 0:40 ngạc nhiên, 0:45 mừng."
+  },
+  {
+   "so": 3,
+   "tieu_chi": "Chuyển động đầu và cổ",
+   "trang_thai": "PASS",
+   "diem": 8,
+   "khong_dat": [],
+   "ghi_chu": "Độ giật lớn nhất 0,037, quay giữa màn hình và người xem tự nhiên."
+  },
+  {
+   "so": 4,
+   "tieu_chi": "Chuyển động thân người",
+   "trang_thai": "PASS",
+   "diem": 8,
+   "khong_dat": [],
+   "ghi_chu": "Né bí ngô 0:23, né quái 0:35. Lúc né, nửa mặt ra ngoài viền tròn khoảng 0,2 giây."
+  },
+  {
+   "so": 5,
+   "tieu_chi": "Tay và ngón tay",
+   "trang_thai": "PASS",
+   "diem": 8,
+   "khong_dat": [],
+   "ghi_chu": "Tay lệch phím tối đa 15 mm; giơ tay mừng 0:45, nhún vai 0:39."
+  },
+  {
+   "so": 6,
+   "tieu_chi": "Tóc, quần áo, phụ kiện",
+   "trang_thai": "PASS",
+   "diem": 8,
+   "khong_dat": [],
+   "ghi_chu": "Nơ tím và tóc lắc trễ theo đầu."
+  },
+  {
+   "so": 7,
+   "tieu_chi": "Chuyển động thừa tự nhiên",
+   "trang_thai": "PASS",
+   "diem": 8,
+   "khong_dat": [],
+   "ghi_chu": "Chớp mắt và thở đều, không thấy lặp."
+  },
+  {
+   "so": 8,
+   "tieu_chi": "Phản ứng theo gameplay",
+   "trang_thai": "PASS",
+   "diem": 8,
+   "khong_dat": [],
+   "ghi_chu": "7/8 sự kiện chính có phản ứng, trễ trung bình 0,17 giây."
+  },
+  {
+   "so": 9,
+   "tieu_chi": "Nhất quán nhân vật",
+   "trang_thai": "PASS",
+   "diem": 9,
+   "khong_dat": [],
+   "ghi_chu": "Bộ 10 giống nhau ở ba nơi."
+  },
+  {
+   "so": 10,
+   "tieu_chi": "Chất lượng gameplay",
+   "trang_thai": "PASS",
+   "diem": 8,
+   "khong_dat": [],
+   "ghi_chu": "Cảnh đêm vẫn đọc rõ. 0:09-0:11 ngay sau cửa, MC chạy qua khung cửa hơi tối."
+  },
+  {
+   "so": 11,
+   "tieu_chi": "Kịch bản và tính giải trí",
+   "trang_thai": "REVIEW",
+   "diem": null,
+   "khong_dat": [],
+   "ghi_chu": "Chưa có người xem chấm độ hài."
+  },
+  {
+   "so": 12,
+   "tieu_chi": "Giọng đọc",
+   "trang_thai": "REVIEW",
+   "diem": null,
+   "khong_dat": [],
+   "ghi_chu": "Chưa ai nghe chấm. Máy nghe lại chỉ đo được lời rõ tới đâu. Khác giọng VieNeu của tập cũ, vì VieNeu chỉ tải được từ Hugging Face."
+  },
+  {
+   "so": 13,
+   "tieu_chi": "Đồng bộ tiếng và hình",
+   "trang_thai": "PASS",
+   "diem": 10,
+   "khong_dat": [],
+   "ghi_chu": ""
+  },
+  {
+   "so": 14,
+   "tieu_chi": "Chất lượng render",
+   "trang_thai": "PASS",
+   "diem": 10,
+   "khong_dat": [],
+   "ghi_chu": ""
+  },
+  {
+   "so": 15,
+   "tieu_chi": "Khả năng tự động hóa",
+   "trang_thai": "PASS",
+   "diem": 9,
+   "khong_dat": [],
+   "ghi_chu": "Dựng nối tiếp bằng một lệnh, không can thiệp."
+  }
+ ],
+ "kiem_tra": {
+  "render": {
+   "kich_thuoc": true,
+   "fps30": true,
+   "h264": true,
+   "du_khung": true,
+   "aac48": true,
+   "khong_dung_hinh": true,
+   "khong_den": true
+  },
+  "am": {
+   "lufs": true,
+   "dinh_duoi_1": true,
+   "thoi_luong_45_60": true
+  },
+  "loi": {
+   "sai_duoi_20": true,
+   "khong_chong_cau": true,
+   "phu_de_khong_chong": true,
+   "loi_trong_3_giay_dau": true
+  },
+  "khau_hinh": {
+   "du_lieu_khop": true,
+   "hinh_khop": true
+  },
+  "dien": {
+   "du_8_bieu_cam": true,
+   "khong_giat": true,
+   "khong_lap_chu_ky": true
+  },
+  "tay": {
+   "bam_sat": true,
+   "it_nhan_hut": true
+  },
+  "phan_ung": {
+   "du_phan_ung": true,
+   "tre_hop_ly": true
+  },
+  "game": {
+   "mc_trong_khung": true
+  },
+  "anh_mc": {
+   "nguoi_trong_anh_khong_doi": true
+  }
+ },
+ "so_do": {
+  "render": {
+   "rong": 1080,
+   "cao": 1920,
+   "fps": "30/1",
+   "codec": "h264",
+   "khung": 1550,
+   "khung_can": 1550,
+   "khung_giai_ma": 1550,
+   "tieng": "aac",
+   "tan_so": 48000,
+   "khung_trung": 0,
+   "chuoi_dung_hinh_dai_nhat": 0,
+   "khung_den": 0,
+   "mb": 56.5
+  },
+  "am": {
+   "lufs": -14.01,
+   "dinh_that": -4.44,
+   "lra": 2.9
+  },
+  "loi": {
+   "sai_trung_binh": 0.135,
+   "sai_lon_nhat": 0.857,
+   "tieng_moi_giay": 4.85,
+   "phu_loi": 0.55,
+   "cac_cau": [
+    {
+     "cau": 0,
+     "chu": "Em không sợ ma. Em nói to cho ma nghe thôi.",
+     "nghe": "không sợ mà nói to cho ma nghe thôi",
+     "sai": 0.129
+    },
+    {
+     "cau": 1,
+     "chu": "Đi lẹ lên!",
+     "nghe": "nhẹ",
+     "sai": 0.857
+    },
+    {
+     "cau": 2,
+     "chu": "Hai cánh cửa cũ, cái nào cũng kẽo kẹt.",
+     "nghe": "hay cánh cửa cũng cái nào cũng kẽo kẹp",
+     "sai": 0.143
+    },
+    {
+     "cau": 3,
+     "chu": "Ma gì mà đấm như võ sĩ vậy!",
+     "nghe": "ma gì mà đấm như võ sĩ vậy",
+     "sai": 0.0
+    },
+    {
+     "cau": 4,
+     "chu": "Ai thở sau gáy em vậy?",
+     "nghe": "ai thở sau anh vậy",
+     "sai": 0.25
+    },
+    {
+     "cau": 5,
+     "chu": "Má ơi, trắng bóc luôn!",
+     "nghe": "má ơi trắng mắt luôn",
+     "sai": 0.188
+    },
+    {
+     "cau": 6,
+     "chu": "Nhảy, đừng nhìn xuống, đừng nhìn lại.",
+     "nghe": "đừng nhìn xuống đừng nhìn lại",
+     "sai": 0.143
+    },
+    {
+     "cau": 7,
+     "chu": "Em lỡ nhìn lại rồi!",
+     "nghe": "em lỡ nhìn lại rồi",
+     "sai": 0.0
+    },
+    {
+     "cau": 8,
+     "chu": "Bí ngô rơi, tới mùa rồi hả?",
+     "nghe": "bí mùa rơi tới mùa rồi hả",
+     "sai": 0.158
+    },
+    {
+     "cau": 9,
+     "chu": "Tèo đội bí ngô hợp ghê!",
+     "nghe": "theo đội bí ngô hợp kề",
+     "sai": 0.176
+    },
+    {
+     "cau": 10,
+     "chu": "Cầu gỗ mục, đi nhón thôi.",
+     "nghe": "cầu gỗ mục đi nhóm thôi",
+     "sai": 0.056
+    },
+    {
+     "cau": 11,
+     "chu": "Kẽo kẹt hoài, nó đang chê em mập hả?",
+     "nghe": "kẽo kẹp hoài nó đang chê em mật hả",
+     "sai": 0.077
+    },
+    {
+     "cau": 12,
+     "chu": "Con ma quay lại, tay cầm cái gì kìa!",
+     "nghe": "con ma quay lại tay cầm cái gì kìa",
+     "sai": 0.0
+    },
+    {
+     "cau": 13,
+     "chu": "Đừng đưa em, em không mua!",
+     "nghe": "đừng đưa em em không muốn",
+     "sai": 0.105
+    },
+    {
+     "cau": 14,
+     "chu": "Nó để lại cái hộp, chắc có bẫy.",
+     "nghe": "nó để lại cái hộp chắc có bẫy",
+     "sai": 0.0
+    },
+    {
+     "cau": 15,
+     "chu": "Cái nơ của em! Ma tốt bụng quá!",
+     "nghe": "cái n của em mà tốt bụng quá",
+     "sai": 0.045
+    },
+    {
+     "cau": 16,
+     "chu": "Lối ra kìa, cảm ơn ma nha!",
+     "nghe": "lối ra kìa cảng ma",
+     "sai": 0.333
+    },
+    {
+     "cau": 17,
+     "chu": "Ra rồi! Lần sau ma ghé chơi!",
+     "nghe": "rổi lên xong mà ghé chơi",
+     "sai": 0.35
+    },
+    {
+     "cau": 18,
+     "chu": "Trừ một ly,",
+     "nghe": "trừ một ly",
+     "sai": 0.0
+    },
+    {
+     "cau": 19,
+     "chu": "phần ly kia em mời con ma.",
+     "nghe": "phần ly em mới còn mà",
+     "sai": 0.158
+    }
+   ]
+  },
+  "khau_hinh": {
+   "tuong_quan_du_lieu": 0.68,
+   "lech_khung_du_lieu": 0,
+   "mieng_mo_khi_im": 0.023,
+   "tuong_quan_hinh": 0.82,
+   "lech_khung_hinh": 0
+  },
+  "dien": {
+   "so_bieu_cam": 12,
+   "bieu_cam": [
+    "cang_thang",
+    "gian_doi",
+    "ha_mieng",
+    "hoang_hot",
+    "hoi_hop",
+    "kho_hieu",
+    "mim_cuoi",
+    "mung_thang",
+    "ngac_nhien",
+    "phan_khich",
+    "so_hai",
+    "treu_choc"
+   ],
+   "doi_moi_10_giay": 5.4,
+   "dau_xe_dich_cm": 63.6,
+   "dau_nhanh_nhat": 2.16,
+   "giat_lon_nhat": 0.0367,
+   "quay_dau_do": 13.1,
+   "gat_do": 24.3,
+   "nghieng_do": 26.1,
+   "lap_lai": 0.17
+  },
+  "tay": {
+   "lech_tay_khi_cham_mm": 15.1,
+   "so_lan_nhan": 32,
+   "nhan_khi_tay_dang_gio": 1
+  },
+  "phan_ung": {
+   "su_kien_chinh": 8,
+   "co_phan_ung": 7,
+   "tre_trung_binh": 0.17,
+   "tre_lon_nhat": 0.28,
+   "bo_vi_nguoi_hoac_nhuong": 10
+  },
+  "game": {
+   "khung_mat_mc_bi_cat": 0,
+   "giay": []
+  },
+  "anh_mc": {
+   "sai_khac_trung_binh": 2.55,
+   "so_khung_so": 13
+  }
+ },
+ "viec_sua": [],
+ "nguoi_duyet": "Claude, người làm ra tập này, xem bằng khung 3-4 hình/giây; chưa có người ngoài xem chấm",
+ "may": {
+  "giay_chay": 30.1,
+  "ram_dinh_mb": 377,
+  "nhan_cpu": 2,
+  "chang": {
+   "kich_ban": 0.1,
+   "canh": 1.3,
+   "hinh_game": 363.3,
+   "tieng": 2.6,
+   "khung_mc": 13.7,
+   "ghep-anh": 90.2
+  }
+ }
+}

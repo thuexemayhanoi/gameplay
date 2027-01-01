@@ -1,0 +1,57 @@
+{
+ "nguoi_duyet": "Claude, người làm ra tập này, xem bằng khung 3-4 hình/giây; chưa có người ngoài xem chấm",
+ "diem": {
+  "1": {
+   "diem": 8,
+   "ghi_chu": "Đo trên hình khớp 0,82, lệch 0 khung."
+  },
+  "2": {
+   "diem": 8,
+   "ghi_chu": "0:08 giận, 0:13 sợ, 0:23 há miệng, 0:40 ngạc nhiên, 0:45 mừng."
+  },
+  "3": {
+   "diem": 8,
+   "ghi_chu": "Độ giật lớn nhất 0,037, quay giữa màn hình và người xem tự nhiên."
+  },
+  "4": {
+   "diem": 8,
+   "ghi_chu": "Né bí ngô 0:23, né quái 0:35. Lúc né, nửa mặt ra ngoài viền tròn khoảng 0,2 giây."
+  },
+  "5": {
+   "diem": 8,
+   "ghi_chu": "Tay lệch phím tối đa 15 mm; giơ tay mừng 0:45, nhún vai 0:39."
+  },
+  "6": {
+   "diem": 8,
+   "ghi_chu": "Nơ tím và tóc lắc trễ theo đầu."
+  },
+  "7": {
+   "diem": 8,
+   "ghi_chu": "Chớp mắt và thở đều, không thấy lặp."
+  },
+  "8": {
+   "diem": 8,
+   "ghi_chu": "7/8 sự kiện chính có phản ứng, trễ trung bình 0,17 giây."
+  },
+  "9": {
+   "diem": 9,
+   "ghi_chu": "Bộ 10 giống nhau ở ba nơi."
+  },
+  "10": {
+   "diem": 8,
+   "ghi_chu": "Cảnh đêm vẫn đọc rõ. 0:09-0:11 ngay sau cửa, MC chạy qua khung cửa hơi tối."
+  },
+  "11": {
+   "diem": null,
+   "ghi_chu": "Chưa có người xem chấm độ hài."
+  },
+  "12": {
+   "diem": null,
+   "ghi_chu": "Chưa ai nghe chấm. Máy nghe lại chỉ đo được lời rõ tới đâu. Khác giọng VieNeu của tập cũ, vì VieNeu chỉ tải được từ Hugging Face."
+  },
+  "15": {
+   "diem": 9,
+   "ghi_chu": "Dựng nối tiếp bằng một lệnh, không can thiệp."
+  }
+ }
+}

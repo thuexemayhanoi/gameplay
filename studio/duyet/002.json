@@ -1,0 +1,57 @@
+{
+ "nguoi_duyet": "Claude, người làm ra tập này, xem bằng khung 3-4 hình/giây; chưa có người ngoài xem chấm",
+ "diem": {
+  "1": {
+   "diem": 8,
+   "ghi_chu": "Đo trên hình khớp 0,83, lệch 0 khung."
+  },
+  "2": {
+   "diem": 8,
+   "ghi_chu": "0:08 há miệng khi trượt, 0:13 ôm má, 0:18 giận dỗi, 0:35 cười, 0:45 mừng."
+  },
+  "3": {
+   "diem": 8,
+   "ghi_chu": "Nghiêng cúi theo tình huống; độ giật lớn nhất 0,062, sát ngưỡng 0,07."
+  },
+  "4": {
+   "diem": 8,
+   "ghi_chu": "Né búa 0:13, né bóng tuyết 0:26 và 0:42. Lúc né, nửa mặt ra ngoài viền tròn khoảng 0,2 giây."
+  },
+  "5": {
+   "diem": 8,
+   "ghi_chu": "Tay lệch phím tối đa 16 mm, nhìn vẫn chạm. Hai lần phím sáng lúc tay đang giơ."
+  },
+  "6": {
+   "diem": 8,
+   "ghi_chu": "Vương miện đứng yên trên đầu, tóc lắc trễ."
+  },
+  "7": {
+   "diem": 8,
+   "ghi_chu": "Chớp mắt và thở đều, không thấy lặp."
+  },
+  "8": {
+   "diem": 8,
+   "ghi_chu": "7/8 sự kiện chính có phản ứng; Tèo rớt lúc 0:13 không có phản ứng riêng vì MC đang hoảng vì búa."
+  },
+  "9": {
+   "diem": 9,
+   "ghi_chu": "Bộ 09 giống nhau ở ba nơi."
+  },
+  "10": {
+   "diem": 8,
+   "ghi_chu": "Búa, cửa, bóng tuyết, đèn đỏ đọc rõ. 0:13 búa che MC vài khung."
+  },
+  "11": {
+   "diem": null,
+   "ghi_chu": "Chưa có người xem chấm độ hài."
+  },
+  "12": {
+   "diem": null,
+   "ghi_chu": "Chưa ai nghe chấm. Máy nghe lại chỉ đo được lời rõ tới đâu. Khác giọng VieNeu của tập cũ, vì VieNeu chỉ tải được từ Hugging Face."
+  },
+  "15": {
+   "diem": 9,
+   "ghi_chu": "Dựng nối tiếp tập 001 bằng một lệnh, không can thiệp."
+  }
+ }
+}

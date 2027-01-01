@@ -1,0 +1,57 @@
+{
+ "nguoi_duyet": "Claude, người làm ra tập này, xem bằng khung 3-4 hình/giây; chưa có người ngoài xem chấm",
+ "diem": {
+  "1": {
+   "diem": 8,
+   "ghi_chu": "Miệng mở khép theo lời, đo trên hình khớp 0,62 ở góc nhỏ và 0,80 ở khung lớn, lệch 0 khung."
+  },
+  "2": {
+   "diem": 8,
+   "ghi_chu": "0:13 hoảng, 0:14 cười híp mắt, 0:24 gồng, 0:30 ôm má hoảng, 0:44 buồn thiu: đọc ra ngay."
+  },
+  "3": {
+   "diem": 8,
+   "ghi_chu": "Quay nhìn người xem khi nói, quay lại màn hình khi chơi; không giật."
+  },
+  "4": {
+   "diem": 8,
+   "ghi_chu": "0:13, 0:20, 0:26, 0:37 né theo game. Bản ảnh: lúc né, nửa mặt ra ngoài viền tròn khoảng 0,2 giây."
+  },
+  "5": {
+   "diem": 8,
+   "ghi_chu": "Tay bám phím và chuột, giơ tay mừng 0:29 và 0:42, ôm má 0:30, nhún vai 0:45. Một lần phím sáng lúc tay đang giơ."
+  },
+  "6": {
+   "diem": 8,
+   "ghi_chu": "Tóc hai bên và nơ lắc trễ theo đầu, không xuyên mặt. Áo không có nếp động."
+  },
+  "7": {
+   "diem": 8,
+   "ghi_chu": "Chớp mắt, thở, lắc nhẹ không thấy lặp chu kỳ."
+  },
+  "8": {
+   "diem": 8,
+   "ghi_chu": "10/10 sự kiện chính có phản ứng, trễ trung bình 0,21 giây."
+  },
+  "9": {
+   "diem": 9,
+   "ghi_chu": "Bộ 04, kính, nơ, tai nghe giống nhau ở khung trên, góc tròn và trong game."
+  },
+  "10": {
+   "diem": 8,
+   "ghi_chu": "7 thử thách rõ, hai lần rớt ở đích giả nhìn rõ nguyên nhân. MC không lúc nào ra khỏi hình."
+  },
+  "11": {
+   "diem": null,
+   "ghi_chu": "Chưa có người xem chấm độ hài."
+  },
+  "12": {
+   "diem": null,
+   "ghi_chu": "Chưa ai nghe chấm. Máy nghe lại chỉ đo được lời rõ tới đâu. Khác giọng VieNeu của tập cũ, vì VieNeu chỉ tải được từ Hugging Face."
+  },
+  "15": {
+   "diem": 9,
+   "ghi_chu": "Một lệnh ra đủ tệp. Bị ngắt ở bước QA thì chạy lại chỉ làm phần còn thiếu, 30 giây."
+  }
+ }
+}

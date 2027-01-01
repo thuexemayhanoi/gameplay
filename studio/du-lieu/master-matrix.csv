@@ -1,4 +1,4 @@
-﻿ID,Tiêu đề,Chủ đề,Kịch bản,Lời thoại,Thời lượng (giây),Trang phục MC,Nhân vật,Màn chơi,Sự kiện gameplay,Biểu cảm,Chuyển động,Âm thanh,Hook,Twist,Nợ trà sữa,Trạng thái sản xuất,Điểm QA thấp nhất,Lỗi,Checkpoint,Đường dẫn thành phẩm,SEO tiêu đề,SEO mô tả,SEO hashtag,SEO từ khóa
+﻿ID,Tiêu đề,Chủ đề,Kịch bản,Lời thoại,Thời lượng (giây),Trang phục MC,Nhân vật,Màn chơi,Sự kiện gameplay,Biểu cảm,Chuyển động,Âm thanh,Hook,Twist,Nợ trà sữa,Trạng thái sản xuất,Điểm QA thấp nhất,Người chấm,Tiêu chí chưa chấm,Lỗi,Checkpoint,Đường dẫn thành phẩm,SEO tiêu đề,SEO mô tả,SEO hashtag,SEO từ khóa
 001,Trả nợ trà sữa,Tháp dung nham,1. Xuất phát → 2. Nhảy bậc (3) → 3. Thanh xoay (bi) → 4. Gạch rơi → 5. Bóng khổng lồ rượt → 6. Đích giả → 7. Cầu hẹp → 8. Đích giả (ĐÍCH THẬT) → 9. Kết (buon),"Nay em trả hết mười hai ly trà sữa, hứa luôn!
 Đi thôi!
 Nhảy qua ba cục này là xong, dễ mà!
@@ -16,7 +16,7 @@ Lần này em đi chậm, không tin ai hết.
 Nó ghi đích thật, chữ to vậy sao giả được!
 Dạ, em mù chữ.
 Ghi sổ giùm em
-mười lăm ly.",49.93,04 Áo lụa đỏ rượu,"MC, Bi, Tèo","7 thử thách, bối cảnh Tháp dung nham","Xuất phát, Nhảy bậc, Thanh xoay, Gạch rơi, Bóng khổng lồ rượt, Đích giả, Cầu hẹp, Kết | bị loại: Bi","dac y, phan khich, mim cuoi, tap trung, cuoi lon, cang thang, hoang hot, kho hieu, so hai, that vong, hoi hop, bat luc, tiec nuoi","Tự sinh từ sự kiện (Reaction Engine), hạt giống 14783392","Giọng vais1000, nhạc kiểu 0, tiếng động theo sự kiện","Nay em trả hết mười hai ly trà sữa, hứa luôn!","Cái đích thứ hai cũng là giả, và lần này nó có cả biển cảm ơn.",12 → 15,HOLD,7,Khung trên là ảnh đứng yên: chưa có clip MC chuyển động (đặt vào mc/001.mp4); Khẩu hình tiếng Việt: khau_hinh.hinh_khop; Đồng bộ tiếng và hình: khau_hinh.hinh_khop,"kich_ban, canh, hinh_game, tieng, khung_mc, ghep-anh",build/001/001.mp4,Trả nợ trà sữa 😱 Nợ trà sữa tập 1,"Nay em trả hết mười hai ly trà sữa, hứa luôn!
+mười lăm ly.",49.93,04 Áo lụa đỏ rượu,"MC, Bi, Tèo","7 thử thách, bối cảnh Tháp dung nham","Xuất phát, Nhảy bậc, Thanh xoay, Gạch rơi, Bóng khổng lồ rượt, Đích giả, Cầu hẹp, Kết | bị loại: Bi","đắc ý, phấn khích, mỉm cười, tập trung, cười lớn, căng thẳng, hoảng hốt, khó hiểu, sợ hãi, thất vọng, hồi hộp, bất lực, tiếc nuối","Tự sinh từ sự kiện (Reaction Engine), hạt giống 14783392","Giọng vais1000, nhạc tự soạn mẫu 1 trên 6, tiếng động theo sự kiện","Nay em trả hết mười hai ly trà sữa, hứa luôn!","Cái đích thứ hai cũng là giả, và lần này nó có cả biển cảm ơn.",12 → 15,HOLD,8,"Claude, người làm ra tập này, xem bằng khung 3-4 hình/giây; chưa có người ngoài xem chấm","Kịch bản và tính giải trí, Giọng đọc",Khung trên là ảnh đứng yên: chưa có clip MC chuyển động (đặt vào mc/001.mp4),"kich_ban, canh, hinh_game, tieng, khung_mc, ghep-anh, ghep-khoi",build/001/001.mp4,Trả nợ trà sữa 😱 Nợ trà sữa tập 1,"Nay em trả hết mười hai ly trà sữa, hứa luôn!
 
 Cái đích thứ hai cũng là giả, và lần này nó có cả biển cảm ơn.
 
@@ -44,7 +44,7 @@ Nó nhớ mặt em luôn!
 Chạy tới đích luôn, nó đẩy kệ nó!
 Thắng thiệt rồi! Cảm ơn cục tuyết!
 Trừ cho em một ly
-ly nhỏ thôi cũng được.",51.9,09 Công chúa xanh trời,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài băng","Xuất phát, Cầu trượt, Búa lắc, Chọn cửa, Bóng khổng lồ rượt, Nhảy bậc, Đèn đỏ đứng im, Đích thật, Kết | bị loại: Bi, Tèo","phan khich, mim cuoi, cuoi lon, tap trung, treu choc, hoi hop, gian doi, binh thuong, hoang hot, cang thang, ngac nhien, so hai, mung thang, dac y","Tự sinh từ sự kiện (Reaction Engine), hạt giống 7326072","Giọng vais1000, nhạc kiểu 1, tiếng động theo sự kiện","Công chúa băng giá vô trận, lạnh mà sang!",Quả cầu tuyết rượt suốt tập hóa ra lại đẩy MC qua đích.,15 → 14,KỊCH BẢN XONG,,,đã đo lời và mốc,,Lâu đài băng 😱 Nợ trà sữa tập 2,"Công chúa băng giá vô trận, lạnh mà sang!
+ly nhỏ thôi cũng được.",51.9,09 Công chúa xanh trời,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài băng","Xuất phát, Cầu trượt, Búa lắc, Chọn cửa, Bóng khổng lồ rượt, Nhảy bậc, Đèn đỏ đứng im, Đích thật, Kết | bị loại: Bi, Tèo","phấn khích, mỉm cười, cười lớn, tập trung, trêu chọc, hồi hộp, giận dỗi, bình thường, hoảng hốt, căng thẳng, ngạc nhiên, sợ hãi, mừng thắng, đắc ý","Tự sinh từ sự kiện (Reaction Engine), hạt giống 7326072","Giọng vais1000, nhạc tự soạn mẫu 2 trên 6, tiếng động theo sự kiện","Công chúa băng giá vô trận, lạnh mà sang!",Quả cầu tuyết rượt suốt tập hóa ra lại đẩy MC qua đích.,15 → 14,HOLD,8,"Claude, người làm ra tập này, xem bằng khung 3-4 hình/giây; chưa có người ngoài xem chấm","Kịch bản và tính giải trí, Giọng đọc",Khung trên là ảnh đứng yên: chưa có clip MC chuyển động (đặt vào mc/002.mp4),"kich_ban, canh, hinh_game, tieng, khung_mc, ghep-anh",build/002/002.mp4,Lâu đài băng 😱 Nợ trà sữa tập 2,"Công chúa băng giá vô trận, lạnh mà sang!
 
 Quả cầu tuyết rượt suốt tập hóa ra lại đẩy MC qua đích.
 
@@ -72,7 +72,7 @@ Dính giày em rồi, cứu!
 Còn một bước nữa thôi là ngon.
 Em rớt vì mải nhìn cái bánh.
 Tính ra em lỗ
-bốn ly. Ngọt ghê.",51.7,08 Công chúa hồng đào,"MC, Bi, Tèo","8 thử thách, bối cảnh Xứ sở bánh kẹo","Xuất phát, Nhặt xu, Mưa đồ vật, Quái rượt, Nệm nhún, Cầu hẹp, Chất lỏng dâng, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","phan khich, mim cuoi, dac y, ngac nhien, hoang hot, so hai, cuoi lon, hoi hop, treu choc, ha mieng, kho hieu, cang thang, tiec nuoi, bat luc, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 2233351","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Vô xứ kẹo, ai đang ăn kiêng thì lướt nha!",Đồng xu khổng lồ hứa trả hết nợ chỉ là tấm bìa các tông.,14 → 18,KỊCH BẢN XONG,,,đã đo lời và mốc,,Xứ kẹo ngọt 😱 Nợ trà sữa tập 3,"Vô xứ kẹo, ai đang ăn kiêng thì lướt nha!
+bốn ly. Ngọt ghê.",51.7,08 Công chúa hồng đào,"MC, Bi, Tèo","8 thử thách, bối cảnh Xứ sở bánh kẹo","Xuất phát, Nhặt xu, Mưa đồ vật, Quái rượt, Nệm nhún, Cầu hẹp, Chất lỏng dâng, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","phấn khích, mỉm cười, đắc ý, ngạc nhiên, hoảng hốt, sợ hãi, cười lớn, hồi hộp, trêu chọc, há miệng, khó hiểu, căng thẳng, tiếc nuối, bất lực, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 2233351","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Vô xứ kẹo, ai đang ăn kiêng thì lướt nha!",Đồng xu khổng lồ hứa trả hết nợ chỉ là tấm bìa các tông.,14 → 18,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Xứ kẹo ngọt 😱 Nợ trà sữa tập 3,"Vô xứ kẹo, ai đang ăn kiêng thì lướt nha!
 
 Đồng xu khổng lồ hứa trả hết nợ chỉ là tấm bìa các tông.
 
@@ -98,7 +98,7 @@ Em là đá, khuấy không tan đâu!
 Hộp quà! Làm ơn là trà sữa đi.
 Trà sữa thiệt nè! Trừ nợ một ly!
 Khoan, chủ quán nhắn
-uống xong trả lại cái ly.",49.6,03 Áo len kem,"MC, Bi, Tèo","7 thử thách, bối cảnh Phố trà sữa","Xuất phát, Nhảy bậc, Bóng khổng lồ rượt, Cổng tia, Chọn cửa, Mưa đồ vật, Thanh xoay, Hộp bí ẩn, Kết | bị loại: Bi, Tèo","dac y, phan khich, tap trung, mim cuoi, ngac nhien, hoang hot, cang thang, hoi hop, cuoi lon, cau may, mung thang, treu choc, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 12989736","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện",Nợ trà sữa thì vô thẳng quán trà sữa mà làm!,"Hộp quà cuối đường có một ly trà sữa thật, nhưng chủ quán đòi lại vỏ ly.",18 → 17,KỊCH BẢN XONG,,,đã đo lời và mốc,,Quán trà sữa bỏ hoang 😱 Nợ trà sữa tập 4,"Nợ trà sữa thì vô thẳng quán trà sữa mà làm!
+uống xong trả lại cái ly.",49.6,03 Áo len kem,"MC, Bi, Tèo","7 thử thách, bối cảnh Phố trà sữa","Xuất phát, Nhảy bậc, Bóng khổng lồ rượt, Cổng tia, Chọn cửa, Mưa đồ vật, Thanh xoay, Hộp bí ẩn, Kết | bị loại: Bi, Tèo","đắc ý, phấn khích, tập trung, mỉm cười, ngạc nhiên, hoảng hốt, căng thẳng, hồi hộp, cười lớn, cau mày, mừng thắng, trêu chọc, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 12989736","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện",Nợ trà sữa thì vô thẳng quán trà sữa mà làm!,"Hộp quà cuối đường có một ly trà sữa thật, nhưng chủ quán đòi lại vỏ ly.",18 → 17,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Quán trà sữa bỏ hoang 😱 Nợ trà sữa tập 4,"Nợ trà sữa thì vô thẳng quán trà sữa mà làm!
 
 Hộp quà cuối đường có một ly trà sữa thật, nhưng chủ quán đòi lại vỏ ly.
 
@@ -126,7 +126,7 @@ Hiện vật rượt khách tham quan!
 Ra tới cửa, không bể cái nào, giỏi chưa!
 Tạm biệt bảo tàng!
 Ủa, tiếng gì loảng xoảng vậy?
-Thêm sáu ly, tiền đền bình.",51.87,06 Sứ hoa lam,"MC, Bi, Tèo","8 thử thách, bối cảnh Bảo tàng gốm sứ","Xuất phát, Mưa đồ vật, Cầu hẹp, Búa lắc, Đèn đỏ đứng im, Gạch rơi, Cầu trượt, Bóng khổng lồ rượt, Đích thật, Kết | bị loại: Bi","binh thuong, tap trung, hoang hot, cang thang, hoi hop, cuoi lon, treu choc, phan khich, ngac nhien, so hai, dac y, mung thang, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 14557011","Giọng vais1000, nhạc kiểu 3, tiếng động theo sự kiện","Bảo tàng cấm chạy, mà game bắt chạy, khổ ghê.",MC né hết bình gốm suốt tập rồi tự quay ra làm vỡ đúng cái ở cửa.,17 → 23,KỊCH BẢN XONG,,,đã đo lời và mốc,,Bảo tàng bình sứ 😱 Nợ trà sữa tập 5,"Bảo tàng cấm chạy, mà game bắt chạy, khổ ghê.
+Thêm sáu ly, tiền đền bình.",51.87,06 Sứ hoa lam,"MC, Bi, Tèo","8 thử thách, bối cảnh Bảo tàng gốm sứ","Xuất phát, Mưa đồ vật, Cầu hẹp, Búa lắc, Đèn đỏ đứng im, Gạch rơi, Cầu trượt, Bóng khổng lồ rượt, Đích thật, Kết | bị loại: Bi","bình thường, tập trung, hoảng hốt, căng thẳng, hồi hộp, cười lớn, trêu chọc, phấn khích, ngạc nhiên, sợ hãi, đắc ý, mừng thắng, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 14557011","Giọng vais1000, nhạc tự soạn mẫu 4 trên 6, tiếng động theo sự kiện","Bảo tàng cấm chạy, mà game bắt chạy, khổ ghê.",MC né hết bình gốm suốt tập rồi tự quay ra làm vỡ đúng cái ở cửa.,17 → 23,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Bảo tàng bình sứ 😱 Nợ trà sữa tập 5,"Bảo tàng cấm chạy, mà game bắt chạy, khổ ghê.
 
 MC né hết bình gốm suốt tập rồi tự quay ra làm vỡ đúng cái ở cửa.
 
@@ -154,7 +154,7 @@ Bi bắt chước khỉ nên té!
 Ra khỏi rừng rồi, đích kìa!
 Con gà dẫn đường chuẩn hơn bản đồ!
 Trừ một ly,
-phần con gà thì trả bằng thóc.",51.73,07 Xanh ngọc,"MC, Bi, Tèo","8 thử thách, bối cảnh Rừng tre","Xuất phát, Nhảy bậc, Quái rượt, Chọn cửa, Thanh xoay, Hộp bí ẩn, Bay bằng bong bóng, Cầu hẹp, Đích thật, Kết | bị loại: Bi, Tèo","mim cuoi, binh thuong, tap trung, dac y, ngac nhien, hoang hot, kho hieu, gian doi, treu choc, hoi hop, phan khich, cang thang, cuoi lon, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 2153746","Giọng vais1000, nhạc kiểu 3, tiếng động theo sự kiện","Rừng tre mát ghê, đi dạo thôi mà, sợ gì.",Con gà trong hộp bí ẩn biết đường ra hơn cả bọn.,23 → 22,KỊCH BẢN XONG,,,đã đo lời và mốc,,Rừng tre lạc lối 😱 Nợ trà sữa tập 6,"Rừng tre mát ghê, đi dạo thôi mà, sợ gì.
+phần con gà thì trả bằng thóc.",51.73,07 Xanh ngọc,"MC, Bi, Tèo","8 thử thách, bối cảnh Rừng tre","Xuất phát, Nhảy bậc, Quái rượt, Chọn cửa, Thanh xoay, Hộp bí ẩn, Bay bằng bong bóng, Cầu hẹp, Đích thật, Kết | bị loại: Bi, Tèo","mỉm cười, bình thường, tập trung, đắc ý, ngạc nhiên, hoảng hốt, khó hiểu, giận dỗi, trêu chọc, hồi hộp, phấn khích, căng thẳng, cười lớn, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 2153746","Giọng vais1000, nhạc tự soạn mẫu 4 trên 6, tiếng động theo sự kiện","Rừng tre mát ghê, đi dạo thôi mà, sợ gì.",Con gà trong hộp bí ẩn biết đường ra hơn cả bọn.,23 → 22,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Rừng tre lạc lối 😱 Nợ trà sữa tập 6,"Rừng tre mát ghê, đi dạo thôi mà, sợ gì.
 
 Con gà trong hộp bí ẩn biết đường ra hơn cả bọn.
 
@@ -182,7 +182,7 @@ Cổng trời mà mở xuống dưới.
 Cục mây này trắng đẹp ghê.
 Đẹp mà không có ruột.
 Từ chín tầng mây
-rớt thẳng xuống hai mươi lăm ly.",51.7,08 Công chúa hồng đào,"MC, Bi, Tèo","8 thử thách, bối cảnh Thành phố trên mây","Xuất phát, Nệm nhún, Nhảy bậc, Bay bằng bong bóng, Mưa đồ vật, Cổng tia, Cầu trượt, Đích giả, Rớt và hồi sinh, Kết | bị loại: Bi","phan khich, mim cuoi, cuoi lon, tap trung, dac y, ngac nhien, treu choc, cang thang, ha mieng, bat luc, binh thuong, tiec nuoi, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1389675","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Lên mây rồi, sóng điện thoại căng đét!","Đám mây cuối cùng là hơi nước thật, bước lên là xuyên qua.",22 → 25,KỊCH BẢN XONG,,,đã đo lời và mốc,,Trên chín tầng mây 😱 Nợ trà sữa tập 7,"Lên mây rồi, sóng điện thoại căng đét!
+rớt thẳng xuống hai mươi lăm ly.",51.7,08 Công chúa hồng đào,"MC, Bi, Tèo","8 thử thách, bối cảnh Thành phố trên mây","Xuất phát, Nệm nhún, Nhảy bậc, Bay bằng bong bóng, Mưa đồ vật, Cổng tia, Cầu trượt, Đích giả, Rớt và hồi sinh, Kết | bị loại: Bi","phấn khích, mỉm cười, cười lớn, tập trung, đắc ý, ngạc nhiên, trêu chọc, căng thẳng, há miệng, bất lực, bình thường, tiếc nuối, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1389675","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Lên mây rồi, sóng điện thoại căng đét!","Đám mây cuối cùng là hơi nước thật, bước lên là xuyên qua.",22 → 25,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Trên chín tầng mây 😱 Nợ trà sữa tập 7,"Lên mây rồi, sóng điện thoại căng đét!
 
 Đám mây cuối cùng là hơi nước thật, bước lên là xuyên qua.
 
@@ -210,7 +210,7 @@ Học sinh giỏi là phải lượm lẹ.
 Cổng trường kìa, tan học rồi!
 Được lên lớp rồi mẹ ơi!
 Cô trừ cho một ly,
-vì có tiến bộ.",51.8,05 Vest tweed hồng,"MC, Bi, Tèo","8 thử thách, bối cảnh Trường học khổng lồ","Xuất phát, Nhảy bậc, Mưa đồ vật, Quái rượt, Cầu hẹp, Đèn đỏ đứng im, Gạch rơi, Nhặt xu, Đích thật, Kết | bị loại: Bi, Tèo","binh thuong, phan khich, tap trung, dac y, hoang hot, cuoi lon, so hai, hoi hop, cang thang, treu choc, mim cuoi, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 5423693","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện",Ai để em tí hon trong lớp học vậy trời?,"Cả lớp trượt, riêng MC đậu vì đứng im không kịp chạy.",25 → 24,KỊCH BẢN XONG,,,đã đo lời và mốc,,Lớp học khổng lồ 😱 Nợ trà sữa tập 8,"Ai để em tí hon trong lớp học vậy trời?
+vì có tiến bộ.",51.8,05 Vest tweed hồng,"MC, Bi, Tèo","8 thử thách, bối cảnh Trường học khổng lồ","Xuất phát, Nhảy bậc, Mưa đồ vật, Quái rượt, Cầu hẹp, Đèn đỏ đứng im, Gạch rơi, Nhặt xu, Đích thật, Kết | bị loại: Bi, Tèo","bình thường, phấn khích, tập trung, đắc ý, hoảng hốt, cười lớn, sợ hãi, hồi hộp, căng thẳng, trêu chọc, mỉm cười, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 5423693","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện",Ai để em tí hon trong lớp học vậy trời?,"Cả lớp trượt, riêng MC đậu vì đứng im không kịp chạy.",25 → 24,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Lớp học khổng lồ 😱 Nợ trà sữa tập 8,"Ai để em tí hon trong lớp học vậy trời?
 
 Cả lớp trượt, riêng MC đậu vì đứng im không kịp chạy.
 
@@ -238,7 +238,7 @@ Em trả mà, em trả dần!
 Trốn vô hẻm này chắc an toàn.
 Hẻm cụt, mà cụt luôn cái sàn.
 Con mèo ghi thêm
-năm ly. Chữ nó đẹp hơn em.",51.8,04 Áo lụa đỏ rượu,"MC, Bi, Tèo","8 thử thách, bối cảnh Chợ đêm","Xuất phát, Đèn đỏ đứng im, Thanh xoay, Nhặt xu, Bóng khổng lồ rượt, Nhảy bậc, Hộp bí ẩn, Quái rượt, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","phan khich, treu choc, tap trung, mim cuoi, kho hieu, cuoi lon, dac y, ngac nhien, hoang hot, hoi hop, so hai, cang thang, bat luc, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1684464","Giọng vais1000, nhạc kiểu 0, tiếng động theo sự kiện","Đi chợ đêm mà quên đem tiền, chuyện thường!","Hộp quà khuyến mãi chứa một con mèo, và con mèo tính tiền.",24 → 29,KỊCH BẢN XONG,,,đã đo lời và mốc,,Chợ đêm vui nhộn 😱 Nợ trà sữa tập 9,"Đi chợ đêm mà quên đem tiền, chuyện thường!
+năm ly. Chữ nó đẹp hơn em.",51.8,04 Áo lụa đỏ rượu,"MC, Bi, Tèo","8 thử thách, bối cảnh Chợ đêm","Xuất phát, Đèn đỏ đứng im, Thanh xoay, Nhặt xu, Bóng khổng lồ rượt, Nhảy bậc, Hộp bí ẩn, Quái rượt, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","phấn khích, trêu chọc, tập trung, mỉm cười, khó hiểu, cười lớn, đắc ý, ngạc nhiên, hoảng hốt, hồi hộp, sợ hãi, căng thẳng, bất lực, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1684464","Giọng vais1000, nhạc tự soạn mẫu 1 trên 6, tiếng động theo sự kiện","Đi chợ đêm mà quên đem tiền, chuyện thường!","Hộp quà khuyến mãi chứa một con mèo, và con mèo tính tiền.",24 → 29,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Chợ đêm vui nhộn 😱 Nợ trà sữa tập 9,"Đi chợ đêm mà quên đem tiền, chuyện thường!
 
 Hộp quà khuyến mãi chứa một con mèo, và con mèo tính tiền.
 
@@ -266,7 +266,7 @@ Cái nơ của em! Ma tốt bụng quá!
 Lối ra kìa, cảm ơn ma nha!
 Ra rồi! Lần sau ma ghé chơi!
 Trừ một ly,
-phần ly kia em mời con ma.",51.67,10 Công chúa tử đằng,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài ma vui vẻ","Xuất phát, Chọn cửa, Quái rượt, Nhảy bậc, Mưa đồ vật, Cầu hẹp, Hộp bí ẩn, Đích thật, Kết | bị loại: Tèo","so hai, cang thang, hoi hop, gian doi, hoang hot, ngac nhien, treu choc, kho hieu, mim cuoi, phan khich, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 4696985","Giọng vais1000, nhạc kiểu 5, tiếng động theo sự kiện",Em không sợ ma. Em nói to cho ma nghe thôi.,Con ma rượt theo chỉ để trả lại cái nơ MC làm rơi.,29 → 28,KỊCH BẢN XONG,,,đã đo lời và mốc,,Lâu đài ma nhút nhát 😱 Nợ trà sữa tập 10,"Em không sợ ma. Em nói to cho ma nghe thôi.
+phần ly kia em mời con ma.",51.67,10 Công chúa tử đằng,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài ma vui vẻ","Xuất phát, Chọn cửa, Quái rượt, Nhảy bậc, Mưa đồ vật, Cầu hẹp, Hộp bí ẩn, Đích thật, Kết | bị loại: Tèo","sợ hãi, căng thẳng, hồi hộp, giận dỗi, hoảng hốt, ngạc nhiên, trêu chọc, khó hiểu, mỉm cười, phấn khích, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 4696985","Giọng vais1000, nhạc tự soạn mẫu 6 trên 6, tiếng động theo sự kiện",Em không sợ ma. Em nói to cho ma nghe thôi.,Con ma rượt theo chỉ để trả lại cái nơ MC làm rơi.,29 → 28,HOLD,8,"Claude, người làm ra tập này, xem bằng khung 3-4 hình/giây; chưa có người ngoài xem chấm","Kịch bản và tính giải trí, Giọng đọc",Khung trên là ảnh đứng yên: chưa có clip MC chuyển động (đặt vào mc/010.mp4),"kich_ban, canh, hinh_game, tieng, khung_mc, ghep-anh",build/010/010.mp4,Lâu đài ma nhút nhát 😱 Nợ trà sữa tập 10,"Em không sợ ma. Em nói to cho ma nghe thôi.
 
 Con ma rượt theo chỉ để trả lại cái nơ MC làm rơi.
 
@@ -294,7 +294,7 @@ Thợ bảo trì đâu rồi trời!
 Khoang về nhà đây rồi, bấm nút!
 Nút xả rác. Em là rác.
 Trôi ngoài vũ trụ mà nợ vẫn theo,
-ba mươi mốt ly.",51.57,10 Công chúa tử đằng,"MC, Bi, Tèo","8 thử thách, bối cảnh Trạm vũ trụ","Xuất phát, Bay bằng bong bóng, Cổng tia, Mưa đồ vật, Nệm nhún, Quái rượt, Chọn cửa, Gạch rơi, Đích giả, Kết | bị loại: Bi","dac y, phan khich, cuoi lon, cang thang, treu choc, hoang hot, ha mieng, ngac nhien, hoi hop, bat luc, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 15138835","Giọng vais1000, nhạc kiểu 4, tiếng động theo sự kiện","Phi hành gia trà sữa báo cáo, sẵn sàng!",Nút khởi động tàu hóa ra là nút xả rác.,28 → 31,KỊCH BẢN XONG,,,đã đo lời và mốc,,Trạm vũ trụ hết xăng 😱 Nợ trà sữa tập 11,"Phi hành gia trà sữa báo cáo, sẵn sàng!
+ba mươi mốt ly.",51.57,10 Công chúa tử đằng,"MC, Bi, Tèo","8 thử thách, bối cảnh Trạm vũ trụ","Xuất phát, Bay bằng bong bóng, Cổng tia, Mưa đồ vật, Nệm nhún, Quái rượt, Chọn cửa, Gạch rơi, Đích giả, Kết | bị loại: Bi","đắc ý, phấn khích, cười lớn, căng thẳng, trêu chọc, hoảng hốt, há miệng, ngạc nhiên, hồi hộp, bất lực, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 15138835","Giọng vais1000, nhạc tự soạn mẫu 5 trên 6, tiếng động theo sự kiện","Phi hành gia trà sữa báo cáo, sẵn sàng!",Nút khởi động tàu hóa ra là nút xả rác.,28 → 31,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Trạm vũ trụ hết xăng 😱 Nợ trà sữa tập 11,"Phi hành gia trà sữa báo cáo, sẵn sàng!
 
 Nút khởi động tàu hóa ra là nút xả rác.
 
@@ -322,7 +322,7 @@ Nó gật đầu kìa, hết giận rồi!
 Dừa tránh đường cho mình qua nè!
 Làm hòa xong là thắng liền!
 Còn ba mươi ly
-đổi qua nước dừa được không?",51.67,02 Áo cherry,"MC, Bi, Tèo","8 thử thách, bối cảnh Đảo biển","Xuất phát, Mưa đồ vật, Nhảy bậc, Cầu trượt, Bóng khổng lồ rượt, Chất lỏng dâng, Chọn cửa, Đèn đỏ đứng im, Đích thật, Kết | bị loại: Bi, Tèo","phan khich, treu choc, ngac nhien, hoang hot, tap trung, dac y, cuoi lon, so hai, cang thang, kho hieu, gian doi, bat luc, mim cuoi, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 12886745","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Ra biển thôi, kem chống nắng đủ rồi!",Muốn qua đảo phải xin lỗi trái dừa bị đá ở đầu tập.,31 → 30,KỊCH BẢN XONG,,,đã đo lời và mốc,,Đảo dừa nổi giận 😱 Nợ trà sữa tập 12,"Ra biển thôi, kem chống nắng đủ rồi!
+đổi qua nước dừa được không?",51.67,02 Áo cherry,"MC, Bi, Tèo","8 thử thách, bối cảnh Đảo biển","Xuất phát, Mưa đồ vật, Nhảy bậc, Cầu trượt, Bóng khổng lồ rượt, Chất lỏng dâng, Chọn cửa, Đèn đỏ đứng im, Đích thật, Kết | bị loại: Bi, Tèo","phấn khích, trêu chọc, ngạc nhiên, hoảng hốt, tập trung, đắc ý, cười lớn, sợ hãi, căng thẳng, khó hiểu, giận dỗi, bất lực, mỉm cười, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 12886745","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Ra biển thôi, kem chống nắng đủ rồi!",Muốn qua đảo phải xin lỗi trái dừa bị đá ở đầu tập.,31 → 30,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Đảo dừa nổi giận 😱 Nợ trà sữa tập 12,"Ra biển thôi, kem chống nắng đủ rồi!
 
 Muốn qua đảo phải xin lỗi trái dừa bị đá ở đầu tập.
 
@@ -350,7 +350,7 @@ Bom hả? Ai cứu kiểu này!
 Chạy khỏi cục bom, lẹ lẹ!
 Chạy khỏi luôn cái nhà.
 Ủa, kia là thang máy hả?
-Ba mươi ba ly cho bài học này.",51.6,01 Áo đen,"MC, Bi, Tèo","8 thử thách, bối cảnh Tháp dung nham","Xuất phát, Chất lỏng dâng, Búa lắc, Nhảy bậc, Thanh xoay, Hộp bí ẩn, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","cang thang, tap trung, hoang hot, phan khich, ngac nhien, treu choc, bat luc, cuoi lon, so hai, hoi hop, ha mieng, tiec nuoi, kho hieu","Tự sinh từ sự kiện (Reaction Engine), hạt giống 8131253","Giọng vais1000, nhạc kiểu 0, tiếng động theo sự kiện","Hôm nay dung nham dâng, không có giờ nghỉ!",Leo hết tầng cao nhất mới biết thang máy ở ngay cửa.,30 → 33,KỊCH BẢN XONG,,,đã đo lời và mốc,,Dung nham dâng tới mông 😱 Nợ trà sữa tập 13,"Hôm nay dung nham dâng, không có giờ nghỉ!
+Ba mươi ba ly cho bài học này.",51.6,01 Áo đen,"MC, Bi, Tèo","8 thử thách, bối cảnh Tháp dung nham","Xuất phát, Chất lỏng dâng, Búa lắc, Nhảy bậc, Thanh xoay, Hộp bí ẩn, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","căng thẳng, tập trung, hoảng hốt, phấn khích, ngạc nhiên, trêu chọc, bất lực, cười lớn, sợ hãi, hồi hộp, há miệng, tiếc nuối, khó hiểu","Tự sinh từ sự kiện (Reaction Engine), hạt giống 8131253","Giọng vais1000, nhạc tự soạn mẫu 1 trên 6, tiếng động theo sự kiện","Hôm nay dung nham dâng, không có giờ nghỉ!",Leo hết tầng cao nhất mới biết thang máy ở ngay cửa.,30 → 33,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Dung nham dâng tới mông 😱 Nợ trà sữa tập 13,"Hôm nay dung nham dâng, không có giờ nghỉ!
 
 Leo hết tầng cao nhất mới biết thang máy ở ngay cửa.
 
@@ -378,7 +378,7 @@ Cửa nào có máy sưởi? Cho em xin.
 Đích kìa, có ai pha trà nóng không!
 Thắng rồi, tay đông cứng mà vẫn thắng!
 Trừ một ly,
-ly nóng, đừng bỏ đá nha.",51.8,06 Sứ hoa lam,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài băng","Xuất phát, Gạch rơi, Nhảy bậc, Đèn đỏ đứng im, Quái rượt, Cầu trượt, Mưa đồ vật, Chọn cửa, Đích thật, Kết | bị loại: Bi, Tèo","binh thuong, tap trung, cang thang, hoang hot, dac y, hoi hop, cuoi lon, ngac nhien, phan khich, treu choc, mim cuoi, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 12733463","Giọng vais1000, nhạc kiểu 1, tiếng động theo sự kiện",Lạnh cỡ này lời nói ra đóng thành đá luôn.,"Đứng im vì đèn đỏ nên bị đóng băng thật, nhờ quái vật hà hơi mới tan.",33 → 32,KỊCH BẢN XONG,,,đã đo lời và mốc,,Ngày lạnh nhất năm 😱 Nợ trà sữa tập 14,"Lạnh cỡ này lời nói ra đóng thành đá luôn.
+ly nóng, đừng bỏ đá nha.",51.8,06 Sứ hoa lam,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài băng","Xuất phát, Gạch rơi, Nhảy bậc, Đèn đỏ đứng im, Quái rượt, Cầu trượt, Mưa đồ vật, Chọn cửa, Đích thật, Kết | bị loại: Bi, Tèo","bình thường, tập trung, căng thẳng, hoảng hốt, đắc ý, hồi hộp, cười lớn, ngạc nhiên, phấn khích, trêu chọc, mỉm cười, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 12733463","Giọng vais1000, nhạc tự soạn mẫu 2 trên 6, tiếng động theo sự kiện",Lạnh cỡ này lời nói ra đóng thành đá luôn.,"Đứng im vì đèn đỏ nên bị đóng băng thật, nhờ quái vật hà hơi mới tan.",33 → 32,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Ngày lạnh nhất năm 😱 Nợ trà sữa tập 14,"Lạnh cỡ này lời nói ra đóng thành đá luôn.
 
 Đứng im vì đèn đỏ nên bị đóng băng thật, nhờ quái vật hà hơi mới tan.
 
@@ -406,7 +406,7 @@ Nghỉ việc, em xin nghỉ việc!
 Cửa xuất xưởng, ra là tự do!
 Họ dán tem em rồi bỏ thùng.
 Thử việc một ngày,
-lỗ bốn ly.",51.83,05 Vest tweed hồng,"MC, Bi, Tèo","8 thử thách, bối cảnh Xứ sở bánh kẹo","Xuất phát, Búa lắc, Cổng tia, Thanh xoay, Nệm nhún, Mưa đồ vật, Nhặt xu, Gạch rơi, Đích giả, Kết | bị loại: Bi, Tèo","phan khich, dac y, tap trung, cuoi lon, cang thang, treu choc, ngac nhien, hoang hot, mim cuoi, hoi hop, that vong, bat luc, tiec nuoi","Tự sinh từ sự kiện (Reaction Engine), hạt giống 3621966","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Xin việc ở nhà máy kẹo, lương trả bằng kẹo!","Nhà máy gắn tem cho MC như một viên kẹo, hạn dùng đến hôm nay.",32 → 36,KỊCH BẢN XONG,,,đã đo lời và mốc,,Nhà máy bánh kẹo 😱 Nợ trà sữa tập 15,"Xin việc ở nhà máy kẹo, lương trả bằng kẹo!
+lỗ bốn ly.",51.83,05 Vest tweed hồng,"MC, Bi, Tèo","8 thử thách, bối cảnh Xứ sở bánh kẹo","Xuất phát, Búa lắc, Cổng tia, Thanh xoay, Nệm nhún, Mưa đồ vật, Nhặt xu, Gạch rơi, Đích giả, Kết | bị loại: Bi, Tèo","phấn khích, đắc ý, tập trung, cười lớn, căng thẳng, trêu chọc, ngạc nhiên, hoảng hốt, mỉm cười, hồi hộp, thất vọng, bất lực, tiếc nuối","Tự sinh từ sự kiện (Reaction Engine), hạt giống 3621966","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Xin việc ở nhà máy kẹo, lương trả bằng kẹo!","Nhà máy gắn tem cho MC như một viên kẹo, hạn dùng đến hôm nay.",32 → 36,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Nhà máy bánh kẹo 😱 Nợ trà sữa tập 15,"Xin việc ở nhà máy kẹo, lương trả bằng kẹo!
 
 Nhà máy gắn tem cho MC như một viên kẹo, hạn dùng đến hôm nay.
 
@@ -434,7 +434,7 @@ Khách ơi ra ban công nhận hàng!
 Tới nhà khách rồi, còn ba giây!
 Khách là Tèo hả? Nãy mới bay mà?
 Nó cho năm sao,
-trừ em hai ly.",51.67,02 Áo cherry,"MC, Bi, Tèo","8 thử thách, bối cảnh Phố trà sữa","Xuất phát, Nhảy bậc, Đèn đỏ đứng im, Thanh xoay, Cầu trượt, Bóng khổng lồ rượt, Chọn cửa, Bay bằng bong bóng, Đích thật, Kết | bị loại: Bi, Tèo","phan khich, tap trung, dac y, cang thang, binh thuong, treu choc, hoang hot, kho hieu, gian doi, cuoi lon, ngac nhien","Tự sinh từ sự kiện (Reaction Engine), hạt giống 3776461","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Em đi giao trà sữa để trừ nợ, hỏa tốc!","Khách đặt hàng chính là Tèo, người bị loại từ đầu tập.",36 → 34,KỊCH BẢN XONG,,,đã đo lời và mốc,,Giao trà sữa hỏa tốc 😱 Nợ trà sữa tập 16,"Em đi giao trà sữa để trừ nợ, hỏa tốc!
+trừ em hai ly.",51.67,02 Áo cherry,"MC, Bi, Tèo","8 thử thách, bối cảnh Phố trà sữa","Xuất phát, Nhảy bậc, Đèn đỏ đứng im, Thanh xoay, Cầu trượt, Bóng khổng lồ rượt, Chọn cửa, Bay bằng bong bóng, Đích thật, Kết | bị loại: Bi, Tèo","phấn khích, tập trung, đắc ý, căng thẳng, bình thường, trêu chọc, hoảng hốt, khó hiểu, giận dỗi, cười lớn, ngạc nhiên","Tự sinh từ sự kiện (Reaction Engine), hạt giống 3776461","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Em đi giao trà sữa để trừ nợ, hỏa tốc!","Khách đặt hàng chính là Tèo, người bị loại từ đầu tập.",36 → 34,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Giao trà sữa hỏa tốc 😱 Nợ trà sữa tập 16,"Em đi giao trà sữa để trừ nợ, hỏa tốc!
 
 Khách đặt hàng chính là Tèo, người bị loại từ đầu tập.
 
@@ -462,7 +462,7 @@ Con vịt? Mày trộm bình làm bồn tắm hả?
 Phá án xong, em đi ra cửa chính.
 Cửa chính chưa xây xong.
 Vịt được thả,
-còn em thêm ba ly.",51.8,06 Sứ hoa lam,"MC, Bi, Tèo","8 thử thách, bối cảnh Bảo tàng gốm sứ","Xuất phát, Nhặt xu, Chọn cửa, Cổng tia, Búa lắc, Cầu hẹp, Bóng khổng lồ rượt, Hộp bí ẩn, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","cau may, gian doi, tap trung, kho hieu, hoi hop, cuoi lon, cang thang, hoang hot, treu choc, ngac nhien, ha mieng, dac y, that vong, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1704082","Giọng vais1000, nhạc kiểu 3, tiếng động theo sự kiện","Mất cái bình cổ, ai cũng nhìn em là sao?",Camera cho thấy thủ phạm trộm bình là con vịt trong hộp.,34 → 37,KỊCH BẢN XONG,,,đã đo lời và mốc,,Kẻ trộm bình hoa lam 😱 Nợ trà sữa tập 17,"Mất cái bình cổ, ai cũng nhìn em là sao?
+còn em thêm ba ly.",51.8,06 Sứ hoa lam,"MC, Bi, Tèo","8 thử thách, bối cảnh Bảo tàng gốm sứ","Xuất phát, Nhặt xu, Chọn cửa, Cổng tia, Búa lắc, Cầu hẹp, Bóng khổng lồ rượt, Hộp bí ẩn, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","cau mày, giận dỗi, tập trung, khó hiểu, hồi hộp, cười lớn, căng thẳng, hoảng hốt, trêu chọc, ngạc nhiên, há miệng, đắc ý, thất vọng, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1704082","Giọng vais1000, nhạc tự soạn mẫu 4 trên 6, tiếng động theo sự kiện","Mất cái bình cổ, ai cũng nhìn em là sao?",Camera cho thấy thủ phạm trộm bình là con vịt trong hộp.,34 → 37,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Kẻ trộm bình hoa lam 😱 Nợ trà sữa tập 17,"Mất cái bình cổ, ai cũng nhìn em là sao?
 
 Camera cho thấy thủ phạm trộm bình là con vịt trong hộp.
 
@@ -490,7 +490,7 @@ Lên thì đẹp, xuống chưa học!
 Cổng tốt nghiệp kìa, con qua nha!
 Đậu rồi! Đai hồng, tại hợp đồ!
 Sư phụ xóa cho hai ly,
-học phí tính sau.",51.47,07 Xanh ngọc,"MC, Bi, Tèo","8 thử thách, bối cảnh Rừng tre","Xuất phát, Nhảy bậc, Búa lắc, Cầu hẹp, Đèn đỏ đứng im, Quái rượt, Thanh xoay, Nệm nhún, Đích thật, Kết | bị loại: Bi, Tèo","dac y, phan khich, tap trung, cang thang, cuoi lon, hoi hop, binh thuong, treu choc, ngac nhien, hoang hot, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 6591977","Giọng vais1000, nhạc kiểu 3, tiếng động theo sự kiện","Con tới xin học võ, học trong một phút thôi!",Sư phụ bí ẩn cho đậu vì MC cúi chào đúng lúc búa bay qua đầu.,37 → 35,KỊCH BẢN XONG,,,đã đo lời và mốc,,Võ đường tre xanh 😱 Nợ trà sữa tập 18,"Con tới xin học võ, học trong một phút thôi!
+học phí tính sau.",51.47,07 Xanh ngọc,"MC, Bi, Tèo","8 thử thách, bối cảnh Rừng tre","Xuất phát, Nhảy bậc, Búa lắc, Cầu hẹp, Đèn đỏ đứng im, Quái rượt, Thanh xoay, Nệm nhún, Đích thật, Kết | bị loại: Bi, Tèo","đắc ý, phấn khích, tập trung, căng thẳng, cười lớn, hồi hộp, bình thường, trêu chọc, ngạc nhiên, hoảng hốt, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 6591977","Giọng vais1000, nhạc tự soạn mẫu 4 trên 6, tiếng động theo sự kiện","Con tới xin học võ, học trong một phút thôi!",Sư phụ bí ẩn cho đậu vì MC cúi chào đúng lúc búa bay qua đầu.,37 → 35,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Võ đường tre xanh 😱 Nợ trà sữa tập 18,"Con tới xin học võ, học trong một phút thôi!
 
 Sư phụ bí ẩn cho đậu vì MC cúi chào đúng lúc búa bay qua đầu.
 
@@ -518,7 +518,7 @@ Khách quý tới đây!
 Cổng vip, đưa vé ra, xòe!
 Hết hạn hôm qua? Sao chữ nhỏ vậy!
 Lên trời còn rớt,
-thêm ba ly tiền vé.",51.77,09 Công chúa xanh trời,"MC, Bi, Tèo","8 thử thách, bối cảnh Thành phố trên mây","Xuất phát, Bay bằng bong bóng, Mưa đồ vật, Đèn đỏ đứng im, Quái rượt, Nệm nhún, Gạch rơi, Cầu trượt, Đích giả, Kết | bị loại: Bi, Tèo","mim cuoi, phan khich, ngac nhien, cuoi lon, hoi hop, binh thuong, hoang hot, cang thang, dac y, bat luc, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 6452479","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Em có vé lên trời nha, vé thiệt đàng hoàng!","Vé vào cổng trời có dòng chữ nhỏ ở mặt sau, hết hạn hôm qua.",35 → 38,KỊCH BẢN XONG,,,đã đo lời và mốc,,Trạm gác cổng trời 😱 Nợ trà sữa tập 19,"Em có vé lên trời nha, vé thiệt đàng hoàng!
+thêm ba ly tiền vé.",51.77,09 Công chúa xanh trời,"MC, Bi, Tèo","8 thử thách, bối cảnh Thành phố trên mây","Xuất phát, Bay bằng bong bóng, Mưa đồ vật, Đèn đỏ đứng im, Quái rượt, Nệm nhún, Gạch rơi, Cầu trượt, Đích giả, Kết | bị loại: Bi, Tèo","mỉm cười, phấn khích, ngạc nhiên, cười lớn, hồi hộp, bình thường, hoảng hốt, căng thẳng, đắc ý, bất lực, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 6452479","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Em có vé lên trời nha, vé thiệt đàng hoàng!","Vé vào cổng trời có dòng chữ nhỏ ở mặt sau, hết hạn hôm qua.",35 → 38,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Trạm gác cổng trời 😱 Nợ trà sữa tập 19,"Em có vé lên trời nha, vé thiệt đàng hoàng!
 
 Vé vào cổng trời có dòng chữ nhỏ ở mặt sau, hết hạn hôm qua.
 
@@ -546,7 +546,7 @@ Gom hết, không chừa ai!
 Vạch đích đây, cả sân đứng dậy nào!
 Huy chương vàng! Tại còn mình em!
 Bán huy chương
-trừ được hai ly.",51.83,03 Áo len kem,"MC, Bi, Tèo","8 thử thách, bối cảnh Trường học khổng lồ","Xuất phát, Nhảy bậc, Bóng khổng lồ rượt, Nệm nhún, Cầu hẹp, Thanh xoay, Mưa đồ vật, Nhặt xu, Đích thật, Kết | bị loại: Bi, Tèo","phan khich, dac y, tap trung, ngac nhien, hoang hot, cuoi lon, cang thang, treu choc, cau may, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 15961627","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Đại hội thể thao, em đại diện lớp lười!",MC thắng vì mọi vận động viên khác đều tự loại mình.,38 → 36,KỊCH BẢN XONG,,,đã đo lời và mốc,,Đại hội thể thao 😱 Nợ trà sữa tập 20,"Đại hội thể thao, em đại diện lớp lười!
+trừ được hai ly.",51.83,03 Áo len kem,"MC, Bi, Tèo","8 thử thách, bối cảnh Trường học khổng lồ","Xuất phát, Nhảy bậc, Bóng khổng lồ rượt, Nệm nhún, Cầu hẹp, Thanh xoay, Mưa đồ vật, Nhặt xu, Đích thật, Kết | bị loại: Bi, Tèo","phấn khích, đắc ý, tập trung, ngạc nhiên, hoảng hốt, cười lớn, căng thẳng, trêu chọc, cau mày, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 15961627","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Đại hội thể thao, em đại diện lớp lười!",MC thắng vì mọi vận động viên khác đều tự loại mình.,38 → 36,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Đại hội thể thao 😱 Nợ trà sữa tập 20,"Đại hội thể thao, em đại diện lớp lười!
 
 MC thắng vì mọi vận động viên khác đều tự loại mình.
 
@@ -574,7 +574,7 @@ Kem mù tạt! Ai chơi ác vậy!
 Chạy đi kiếm ly sữa, lẹ lẹ!
 Em chạy quên nhìn đường.
 Uống hết bốn ly sữa
-cộng luôn vô sổ.",51.9,04 Áo lụa đỏ rượu,"MC, Bi, Tèo","8 thử thách, bối cảnh Chợ đêm","Xuất phát, Mưa đồ vật, Búa lắc, Quái rượt, Cầu trượt, Nhảy bậc, Cổng tia, Hộp bí ẩn, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","dac y, ha mieng, hoang hot, cang thang, tap trung, ngac nhien, so hai, phan khich, cuoi lon, mim cuoi, treu choc, gian doi, tiec nuoi, bat luc, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 2605389","Giọng vais1000, nhạc kiểu 0, tiếng động theo sự kiện","Thử thách ăn cay cấp mười, chuyện nhỏ!",Hộp kem giải cay hóa ra là kem mù tạt.,36 → 40,KỊCH BẢN XONG,,,đã đo lời và mốc,,Xiên que bay 😱 Nợ trà sữa tập 21,"Thử thách ăn cay cấp mười, chuyện nhỏ!
+cộng luôn vô sổ.",51.9,04 Áo lụa đỏ rượu,"MC, Bi, Tèo","8 thử thách, bối cảnh Chợ đêm","Xuất phát, Mưa đồ vật, Búa lắc, Quái rượt, Cầu trượt, Nhảy bậc, Cổng tia, Hộp bí ẩn, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","đắc ý, há miệng, hoảng hốt, căng thẳng, tập trung, ngạc nhiên, sợ hãi, phấn khích, cười lớn, mỉm cười, trêu chọc, giận dỗi, tiếc nuối, bất lực, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 2605389","Giọng vais1000, nhạc tự soạn mẫu 1 trên 6, tiếng động theo sự kiện","Thử thách ăn cay cấp mười, chuyện nhỏ!",Hộp kem giải cay hóa ra là kem mù tạt.,36 → 40,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Xiên que bay 😱 Nợ trà sữa tập 21,"Thử thách ăn cay cấp mười, chuyện nhỏ!
 
 Hộp kem giải cay hóa ra là kem mù tạt.
 
@@ -602,7 +602,7 @@ Lượm trước, sợ sau.
 Lên nhận giải đây, tránh đường!
 Giải nhất! Con quái được giải nhì!
 Bớt một ly,
-nhường con quái ly lớn.",51.1,10 Công chúa tử đằng,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài ma vui vẻ","Xuất phát, Đèn đỏ đứng im, Bóng khổng lồ rượt, Chọn cửa, Quái rượt, Nhảy bậc, Cầu hẹp, Nhặt xu, Đích thật, Kết | bị loại: Bi, Tèo","phan khich, dac y, hoi hop, treu choc, ngac nhien, hoang hot, gian doi, mim cuoi, ha mieng, cang thang, cuoi lon, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1318253","Giọng vais1000, nhạc kiểu 5, tiếng động theo sự kiện","Thi hóa trang, em vô vai công chúa nợ nần!",Con quái đứng nhì cuộc thi hóa trang là quái thật.,40 → 39,KỊCH BẢN XONG,,,đã đo lời và mốc,,Đêm hội bí ngô 😱 Nợ trà sữa tập 22,"Thi hóa trang, em vô vai công chúa nợ nần!
+nhường con quái ly lớn.",51.1,10 Công chúa tử đằng,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài ma vui vẻ","Xuất phát, Đèn đỏ đứng im, Bóng khổng lồ rượt, Chọn cửa, Quái rượt, Nhảy bậc, Cầu hẹp, Nhặt xu, Đích thật, Kết | bị loại: Bi, Tèo","phấn khích, đắc ý, hồi hộp, trêu chọc, ngạc nhiên, hoảng hốt, giận dỗi, mỉm cười, há miệng, căng thẳng, cười lớn, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1318253","Giọng vais1000, nhạc tự soạn mẫu 6 trên 6, tiếng động theo sự kiện","Thi hóa trang, em vô vai công chúa nợ nần!",Con quái đứng nhì cuộc thi hóa trang là quái thật.,40 → 39,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Đêm hội bí ngô 😱 Nợ trà sữa tập 22,"Thi hóa trang, em vô vai công chúa nợ nần!
 
 Con quái đứng nhì cuộc thi hóa trang là quái thật.
 
@@ -630,7 +630,7 @@ Giữ trái chuối, nó mắc lắm!
 Tới quầy thu ngân, em có phiếu!
 Tính tiền theo bước chân hả?
 Biết vậy em lăn,
-thêm ba ly.",51.77,03 Áo len kem,"MC, Bi, Tèo","8 thử thách, bối cảnh Trạm vũ trụ","Xuất phát, Nhặt xu, Thanh xoay, Hộp bí ẩn, Bay bằng bong bóng, Cổng tia, Mưa đồ vật, Gạch rơi, Đích giả, Kết | bị loại: Bi, Tèo","binh thuong, phan khich, dac y, tap trung, cau may, hoi hop, kho hieu, ngac nhien, cuoi lon, cang thang, treu choc, hoang hot, ha mieng, bat luc, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1816662","Giọng vais1000, nhạc kiểu 4, tiếng động theo sự kiện","Siêu thị ngoài vũ trụ, mở cửa xuyên thiên hà.",Máy tính tiền tự động tính tiền theo số bước chân.,39 → 42,KỊCH BẢN XONG,,,đã đo lời và mốc,,Siêu thị không người 😱 Nợ trà sữa tập 23,"Siêu thị ngoài vũ trụ, mở cửa xuyên thiên hà.
+thêm ba ly.",51.77,03 Áo len kem,"MC, Bi, Tèo","8 thử thách, bối cảnh Trạm vũ trụ","Xuất phát, Nhặt xu, Thanh xoay, Hộp bí ẩn, Bay bằng bong bóng, Cổng tia, Mưa đồ vật, Gạch rơi, Đích giả, Kết | bị loại: Bi, Tèo","bình thường, phấn khích, đắc ý, tập trung, cau mày, hồi hộp, khó hiểu, ngạc nhiên, cười lớn, căng thẳng, trêu chọc, hoảng hốt, há miệng, bất lực, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1816662","Giọng vais1000, nhạc tự soạn mẫu 5 trên 6, tiếng động theo sự kiện","Siêu thị ngoài vũ trụ, mở cửa xuyên thiên hà.",Máy tính tiền tự động tính tiền theo số bước chân.,39 → 42,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Siêu thị không người 😱 Nợ trà sữa tập 23,"Siêu thị ngoài vũ trụ, mở cửa xuyên thiên hà.
 
 Máy tính tiền tự động tính tiền theo số bước chân.
 
@@ -658,7 +658,7 @@ Con vịt cao su? Nó ngậm tờ gì kìa?
 Giấy giảm nợ! Đem về đích lẹ!
 Kho báu là tình bạn với con vịt!
 Giảm được hai ly,
-vịt giữ bản gốc.",51.53,02 Áo cherry,"MC, Bi, Tèo","8 thử thách, bối cảnh Đảo biển","Xuất phát, Nhảy bậc, Cầu hẹp, Bóng khổng lồ rượt, Chất lỏng dâng, Nhặt xu, Quái rượt, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","dac y, phan khich, tap trung, mim cuoi, hoi hop, treu choc, ngac nhien, hoang hot, cang thang, that vong, kho hieu, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1942945","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện",Thuyền trưởng trà sữa đi tìm kho báu đây!,"Kho báu là con vịt cao su, nhưng vịt ngậm tờ giấy giảm nợ.",42 → 40,KỊCH BẢN XONG,,,đã đo lời và mốc,,Kho báu cướp biển 😱 Nợ trà sữa tập 24,"Thuyền trưởng trà sữa đi tìm kho báu đây!
+vịt giữ bản gốc.",51.53,02 Áo cherry,"MC, Bi, Tèo","8 thử thách, bối cảnh Đảo biển","Xuất phát, Nhảy bậc, Cầu hẹp, Bóng khổng lồ rượt, Chất lỏng dâng, Nhặt xu, Quái rượt, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","đắc ý, phấn khích, tập trung, mỉm cười, hồi hộp, trêu chọc, ngạc nhiên, hoảng hốt, căng thẳng, thất vọng, khó hiểu, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1942945","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện",Thuyền trưởng trà sữa đi tìm kho báu đây!,"Kho báu là con vịt cao su, nhưng vịt ngậm tờ giấy giảm nợ.",42 → 40,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Kho báu cướp biển 😱 Nợ trà sữa tập 24,"Thuyền trưởng trà sữa đi tìm kho báu đây!
 
 Kho báu là con vịt cao su, nhưng vịt ngậm tờ giấy giảm nợ.
 
@@ -686,7 +686,7 @@ Trả đây! Ủa khoan, nó rượt ngược!
 Lấy được giày rồi, xỏ vô cái đã!
 Cúi xuống là xuống luôn.
 Được chiếc giày,
-mất bốn ly.",51.9,01 Áo đen,"MC, Bi, Tèo","8 thử thách, bối cảnh Tháp dung nham","Xuất phát, Nệm nhún, Gạch rơi, Búa lắc, Đèn đỏ đứng im, Thanh xoay, Nhặt xu, Quái rượt, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","dac y, phan khich, cuoi lon, cang thang, hoang hot, tiec nuoi, binh thuong, tap trung, treu choc, mim cuoi, ngac nhien, gian doi, bat luc, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 4476262","Giọng vais1000, nhạc kiểu 0, tiếng động theo sự kiện","Giày mới mua, hôm nay phải thắng cho xứng!",Quay lại nhặt chiếc giày thì rớt luôn người.,40 → 44,KỊCH BẢN XONG,,,đã đo lời và mốc,,Nửa đường rớt giày 😱 Nợ trà sữa tập 25,"Giày mới mua, hôm nay phải thắng cho xứng!
+mất bốn ly.",51.9,01 Áo đen,"MC, Bi, Tèo","8 thử thách, bối cảnh Tháp dung nham","Xuất phát, Nệm nhún, Gạch rơi, Búa lắc, Đèn đỏ đứng im, Thanh xoay, Nhặt xu, Quái rượt, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","đắc ý, phấn khích, cười lớn, căng thẳng, hoảng hốt, tiếc nuối, bình thường, tập trung, trêu chọc, mỉm cười, ngạc nhiên, giận dỗi, bất lực, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 4476262","Giọng vais1000, nhạc tự soạn mẫu 1 trên 6, tiếng động theo sự kiện","Giày mới mua, hôm nay phải thắng cho xứng!",Quay lại nhặt chiếc giày thì rớt luôn người.,40 → 44,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Nửa đường rớt giày 😱 Nợ trà sữa tập 25,"Giày mới mua, hôm nay phải thắng cho xứng!
 
 Quay lại nhặt chiếc giày thì rớt luôn người.
 
@@ -714,7 +714,7 @@ Có ly trà nóng nè, mời chủ nợ uống!
 Vậy là mình đi qua thôi, nhẹ nhàng.
 Thắng bằng lòng hiếu khách!
 Xóa ba ly,
-mùa đông sau ổng quay lại.",51.57,09 Công chúa xanh trời,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài băng","Xuất phát, Cầu trượt, Quái rượt, Chọn cửa, Nhảy bậc, Đèn đỏ đứng im, Bóng khổng lồ rượt, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","so hai, cang thang, phan khich, dac y, ngac nhien, hoang hot, hoi hop, cuoi lon, mim cuoi, treu choc, mung thang, tiec nuoi","Tự sinh từ sự kiện (Reaction Engine), hạt giống 15567822","Giọng vais1000, nhạc kiểu 1, tiếng động theo sự kiện","Chủ nợ hôm nay là người tuyết, nói chuyện lạnh lắm.",Người tuyết chủ nợ tan chảy vì được mời uống đồ nóng.,44 → 41,KỊCH BẢN XONG,,,đã đo lời và mốc,,Người tuyết đòi nợ 😱 Nợ trà sữa tập 26,"Chủ nợ hôm nay là người tuyết, nói chuyện lạnh lắm.
+mùa đông sau ổng quay lại.",51.57,09 Công chúa xanh trời,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài băng","Xuất phát, Cầu trượt, Quái rượt, Chọn cửa, Nhảy bậc, Đèn đỏ đứng im, Bóng khổng lồ rượt, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","sợ hãi, căng thẳng, phấn khích, đắc ý, ngạc nhiên, hoảng hốt, hồi hộp, cười lớn, mỉm cười, trêu chọc, mừng thắng, tiếc nuối","Tự sinh từ sự kiện (Reaction Engine), hạt giống 15567822","Giọng vais1000, nhạc tự soạn mẫu 2 trên 6, tiếng động theo sự kiện","Chủ nợ hôm nay là người tuyết, nói chuyện lạnh lắm.",Người tuyết chủ nợ tan chảy vì được mời uống đồ nóng.,44 → 41,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Người tuyết đòi nợ 😱 Nợ trà sữa tập 26,"Chủ nợ hôm nay là người tuyết, nói chuyện lạnh lắm.
 
 Người tuyết chủ nợ tan chảy vì được mời uống đồ nóng.
 
@@ -742,7 +742,7 @@ Chừng này đền được cái vá.
 Lối thoát hiểm kìa, chạy!
 Lối đó ra cái khuôn bánh.
 Đền bốn ly,
-khuyến mãi cái bánh bằng cái nhà.",51.7,08 Công chúa hồng đào,"MC, Bi, Tèo","8 thử thách, bối cảnh Xứ sở bánh kẹo","Xuất phát, Chất lỏng dâng, Nệm nhún, Mưa đồ vật, Thanh xoay, Gạch rơi, Nhặt xu, Đích giả, Kết | bị loại: Bi, Tèo","phan khich, kho hieu, ngac nhien, hoang hot, cang thang, treu choc, tap trung, cau may, cuoi lon, so hai, bat luc, tiec nuoi, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1818661","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Lớp dạy làm bánh, công thức một muỗng bột nở!",Bột nở cho nhầm một ký thay vì một muỗng.,41 → 45,KỊCH BẢN XONG,,,đã đo lời và mốc,,Tiệm bánh nổ tung 😱 Nợ trà sữa tập 27,"Lớp dạy làm bánh, công thức một muỗng bột nở!
+khuyến mãi cái bánh bằng cái nhà.",51.7,08 Công chúa hồng đào,"MC, Bi, Tèo","8 thử thách, bối cảnh Xứ sở bánh kẹo","Xuất phát, Chất lỏng dâng, Nệm nhún, Mưa đồ vật, Thanh xoay, Gạch rơi, Nhặt xu, Đích giả, Kết | bị loại: Bi, Tèo","phấn khích, khó hiểu, ngạc nhiên, hoảng hốt, căng thẳng, trêu chọc, tập trung, cau mày, cười lớn, sợ hãi, bất lực, tiếc nuối, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1818661","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Lớp dạy làm bánh, công thức một muỗng bột nở!",Bột nở cho nhầm một ký thay vì một muỗng.,41 → 45,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Tiệm bánh nổ tung 😱 Nợ trà sữa tập 27,"Lớp dạy làm bánh, công thức một muỗng bột nở!
 
 Bột nở cho nhầm một ký thay vì một muỗng.
 
@@ -770,7 +770,7 @@ Lách qua, váy không cháy!
 Ly khổng lồ kìa, em tới đây!
 Hạng nhất, được uống trước!
 Hút hoài không lên,
-ống hút em cắm ngược.",51.77,01 Áo đen,"MC, Bi, Tèo","8 thử thách, bối cảnh Phố trà sữa","Xuất phát, Nhảy bậc, Búa lắc, Bay bằng bong bóng, Đèn đỏ đứng im, Bóng khổng lồ rượt, Cầu hẹp, Cổng tia, Đích thật, Kết | bị loại: Bi, Tèo","dac y, phan khich, tap trung, mim cuoi, cuoi lon, hoi hop, binh thuong, ngac nhien, hoang hot, cang thang, mung thang, kho hieu","Tự sinh từ sự kiện (Reaction Engine), hạt giống 2876636","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Thi chạy tới ly trà sữa, ai tới trước uống trước!",Đối thủ chưa ai kịp uống vì mải cười ống hút bị ngược.,45 → 43,KỊCH BẢN XONG,,,đã đo lời và mốc,,Thi uống nhanh nhất 😱 Nợ trà sữa tập 28,"Thi chạy tới ly trà sữa, ai tới trước uống trước!
+ống hút em cắm ngược.",51.77,01 Áo đen,"MC, Bi, Tèo","8 thử thách, bối cảnh Phố trà sữa","Xuất phát, Nhảy bậc, Búa lắc, Bay bằng bong bóng, Đèn đỏ đứng im, Bóng khổng lồ rượt, Cầu hẹp, Cổng tia, Đích thật, Kết | bị loại: Bi, Tèo","đắc ý, phấn khích, tập trung, mỉm cười, cười lớn, hồi hộp, bình thường, ngạc nhiên, hoảng hốt, căng thẳng, mừng thắng, khó hiểu","Tự sinh từ sự kiện (Reaction Engine), hạt giống 2876636","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Thi chạy tới ly trà sữa, ai tới trước uống trước!",Đối thủ chưa ai kịp uống vì mải cười ống hút bị ngược.,45 → 43,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Thi uống nhanh nhất 😱 Nợ trà sữa tập 28,"Thi chạy tới ly trà sữa, ai tới trước uống trước!
 
 Đối thủ chưa ai kịp uống vì mải cười ống hút bị ngược.
 
@@ -798,7 +798,7 @@ Quả báo lăn tới rồi nha Bi!
 Lại biển. Chữ này không phải chữ Bi.
 Chữ Tèo.
 Bốn ly này
-hai đứa nó trả.",51.33,05 Vest tweed hồng,"MC, Bi, Tèo","8 thử thách, bối cảnh Bảo tàng gốm sứ","Xuất phát, Rớt và hồi sinh, Chọn cửa, Nhặt xu, Thanh xoay, Mưa đồ vật, Cầu hẹp, Bóng khổng lồ rượt, Đích giả, Kết | bị loại: Bi, Tèo","mim cuoi, binh thuong, dac y, gian doi, kho hieu, cau may, hoi hop, cang thang, phan khich, ngac nhien, treu choc, tap trung, cuoi lon, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 6368258","Giọng vais1000, nhạc kiểu 3, tiếng động theo sự kiện","Có biển ghi lối an toàn nè, yên tâm đi theo!",Biển chỉ dẫn ghi lối an toàn đều do Bi viết bậy.,43 → 47,KỊCH BẢN XONG,,,đã đo lời và mốc,,Một mét vuông mười cái bẫy 😱 Nợ trà sữa tập 29,"Có biển ghi lối an toàn nè, yên tâm đi theo!
+hai đứa nó trả.",51.33,05 Vest tweed hồng,"MC, Bi, Tèo","8 thử thách, bối cảnh Bảo tàng gốm sứ","Xuất phát, Rớt và hồi sinh, Chọn cửa, Nhặt xu, Thanh xoay, Mưa đồ vật, Cầu hẹp, Bóng khổng lồ rượt, Đích giả, Kết | bị loại: Bi, Tèo","mỉm cười, bình thường, đắc ý, giận dỗi, khó hiểu, cau mày, hồi hộp, căng thẳng, phấn khích, ngạc nhiên, trêu chọc, tập trung, cười lớn, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 6368258","Giọng vais1000, nhạc tự soạn mẫu 4 trên 6, tiếng động theo sự kiện","Có biển ghi lối an toàn nè, yên tâm đi theo!",Biển chỉ dẫn ghi lối an toàn đều do Bi viết bậy.,43 → 47,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Một mét vuông mười cái bẫy 😱 Nợ trà sữa tập 29,"Có biển ghi lối an toàn nè, yên tâm đi theo!
 
 Biển chỉ dẫn ghi lối an toàn đều do Bi viết bậy.
 
@@ -826,7 +826,7 @@ Không đụng cái nào, êm ru.
 Tới đích rồi, không ai thức hết.
 Thắng rồi! Thắng rồi cả rừng ơi!
 Ủa, sao gấu nhìn em?
-Trừ hai ly rồi chuồn.",49.4,07 Xanh ngọc,"MC, Bi, Tèo","8 thử thách, bối cảnh Rừng tre","Xuất phát, Cầu hẹp, Nhảy bậc, Đèn đỏ đứng im, Gạch rơi, Hộp bí ẩn, Cầu trượt, Búa lắc, Đích thật, Kết | bị loại: Bi, Tèo","binh thuong, hoi hop, cang thang, tap trung, mim cuoi, treu choc, hoang hot, kho hieu, cuoi lon, dac y, mung thang, ngac nhien, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 15004166","Giọng vais1000, nhạc kiểu 3, tiếng động theo sự kiện","Suỵt, nói nhỏ thôi, rừng đang ngủ.",Cả bọn đi rón rén suốt tập rồi MC reo mừng đánh thức hết rừng.,47 → 45,KỊCH BẢN XONG,,,đã đo lời và mốc,,Gấu trúc mất ngủ 😱 Nợ trà sữa tập 30,"Suỵt, nói nhỏ thôi, rừng đang ngủ.
+Trừ hai ly rồi chuồn.",49.4,07 Xanh ngọc,"MC, Bi, Tèo","8 thử thách, bối cảnh Rừng tre","Xuất phát, Cầu hẹp, Nhảy bậc, Đèn đỏ đứng im, Gạch rơi, Hộp bí ẩn, Cầu trượt, Búa lắc, Đích thật, Kết | bị loại: Bi, Tèo","bình thường, hồi hộp, căng thẳng, tập trung, mỉm cười, trêu chọc, hoảng hốt, khó hiểu, cười lớn, đắc ý, mừng thắng, ngạc nhiên, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 15004166","Giọng vais1000, nhạc tự soạn mẫu 4 trên 6, tiếng động theo sự kiện","Suỵt, nói nhỏ thôi, rừng đang ngủ.",Cả bọn đi rón rén suốt tập rồi MC reo mừng đánh thức hết rừng.,47 → 45,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Gấu trúc mất ngủ 😱 Nợ trà sữa tập 30,"Suỵt, nói nhỏ thôi, rừng đang ngủ.
 
 Cả bọn đi rón rén suốt tập rồi MC reo mừng đánh thức hết rừng.
 
@@ -854,7 +854,7 @@ Cầu thoát hiểm nè, chắc hạ cánh rồi!
 Ủa, sao chưa thấy mặt đất?
 Vé chỉ bao chiều lên.
 Chiều về tự túc,
-thêm ba ly phụ phí.",51.47,09 Công chúa xanh trời,"MC, Bi, Tèo","8 thử thách, bối cảnh Thành phố trên mây","Xuất phát, Bay bằng bong bóng, Mưa đồ vật, Nhảy bậc, Cổng tia, Quái rượt, Nệm nhún, Cầu trượt, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","phan khich, dac y, ngac nhien, bat luc, treu choc, tap trung, cau may, cang thang, hoang hot, cuoi lon, mim cuoi, kho hieu, tiec nuoi, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 9310425","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Săn được vé máy bay không đồng, bà con ơi!",Vé giá rẻ chỉ bao gồm chiều bay lên.,45 → 48,KỊCH BẢN XONG,,,đã đo lời và mốc,,Chuyến bay giá rẻ 😱 Nợ trà sữa tập 31,"Săn được vé máy bay không đồng, bà con ơi!
+thêm ba ly phụ phí.",51.47,09 Công chúa xanh trời,"MC, Bi, Tèo","8 thử thách, bối cảnh Thành phố trên mây","Xuất phát, Bay bằng bong bóng, Mưa đồ vật, Nhảy bậc, Cổng tia, Quái rượt, Nệm nhún, Cầu trượt, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","phấn khích, đắc ý, ngạc nhiên, bất lực, trêu chọc, tập trung, cau mày, căng thẳng, hoảng hốt, cười lớn, mỉm cười, khó hiểu, tiếc nuối, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 9310425","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Săn được vé máy bay không đồng, bà con ơi!",Vé giá rẻ chỉ bao gồm chiều bay lên.,45 → 48,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Chuyến bay giá rẻ 😱 Nợ trà sữa tập 31,"Săn được vé máy bay không đồng, bà con ơi!
 
 Vé giá rẻ chỉ bao gồm chiều bay lên.
 
@@ -882,7 +882,7 @@ Con ngoan nhất lớp đó.
 Trống rồi, hết giờ, cô chạy trước!
 Sống sót qua ngày đầu tiên!
 Lương trừ được hai ly,
-mai xin nghỉ.",51.47,07 Xanh ngọc,"MC, Bi, Tèo","8 thử thách, bối cảnh Trường học khổng lồ","Xuất phát, Mưa đồ vật, Đèn đỏ đứng im, Nhảy bậc, Bóng khổng lồ rượt, Chọn cửa, Quái rượt, Nhặt xu, Đích thật, Kết | bị loại: Bi, Tèo","dac y, cau may, ngac nhien, hoang hot, treu choc, tap trung, mim cuoi, hoi hop, so hai, phan khich, mung thang, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 10733918","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Hôm nay em làm cô giáo, cả lớp đứng!",Học trò ngoan nhất lớp là con quái vật.,48 → 46,KỊCH BẢN XONG,,,đã đo lời và mốc,,Ngày đầu đi dạy 😱 Nợ trà sữa tập 32,"Hôm nay em làm cô giáo, cả lớp đứng!
+mai xin nghỉ.",51.47,07 Xanh ngọc,"MC, Bi, Tèo","8 thử thách, bối cảnh Trường học khổng lồ","Xuất phát, Mưa đồ vật, Đèn đỏ đứng im, Nhảy bậc, Bóng khổng lồ rượt, Chọn cửa, Quái rượt, Nhặt xu, Đích thật, Kết | bị loại: Bi, Tèo","đắc ý, cau mày, ngạc nhiên, hoảng hốt, trêu chọc, tập trung, mỉm cười, hồi hộp, sợ hãi, phấn khích, mừng thắng, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 10733918","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Hôm nay em làm cô giáo, cả lớp đứng!",Học trò ngoan nhất lớp là con quái vật.,48 → 46,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Ngày đầu đi dạy 😱 Nợ trà sữa tập 32,"Hôm nay em làm cô giáo, cả lớp đứng!
 
 Học trò ngoan nhất lớp là con quái vật.
 
@@ -910,7 +910,7 @@ Chui vô nón lại giùm em!
 Trò cuối, em sẽ biến mất, ba, hai!
 Cái sàn biến mất trước.
 Bồi thường sân khấu
-thêm bốn ly, tròn năm chục.",51.93,04 Áo lụa đỏ rượu,"MC, Bi, Tèo","8 thử thách, bối cảnh Chợ đêm","Xuất phát, Hộp bí ẩn, Thanh xoay, Đèn đỏ đứng im, Bay bằng bong bóng, Búa lắc, Nhặt xu, Quái rượt, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","dac y, phan khich, ngac nhien, tap trung, cuoi lon, hoi hop, treu choc, mim cuoi, cang thang, hoang hot, bat luc, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 11732661","Giọng vais1000, nhạc kiểu 0, tiếng động theo sự kiện","Kính chào quý vị, em là ảo thuật gia trà sữa!","Trò biến mất thành công, nhưng thứ biến mất là cái sàn.",46 → 50,KỊCH BẢN XONG,,,đã đo lời và mốc,,Ảo thuật gia chợ đêm 😱 Nợ trà sữa tập 33,"Kính chào quý vị, em là ảo thuật gia trà sữa!
+thêm bốn ly, tròn năm chục.",51.93,04 Áo lụa đỏ rượu,"MC, Bi, Tèo","8 thử thách, bối cảnh Chợ đêm","Xuất phát, Hộp bí ẩn, Thanh xoay, Đèn đỏ đứng im, Bay bằng bong bóng, Búa lắc, Nhặt xu, Quái rượt, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","đắc ý, phấn khích, ngạc nhiên, tập trung, cười lớn, hồi hộp, trêu chọc, mỉm cười, căng thẳng, hoảng hốt, bất lực, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 11732661","Giọng vais1000, nhạc tự soạn mẫu 1 trên 6, tiếng động theo sự kiện","Kính chào quý vị, em là ảo thuật gia trà sữa!","Trò biến mất thành công, nhưng thứ biến mất là cái sàn.",46 → 50,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Ảo thuật gia chợ đêm 😱 Nợ trà sữa tập 33,"Kính chào quý vị, em là ảo thuật gia trà sữa!
 
 Trò biến mất thành công, nhưng thứ biến mất là cái sàn.
 
@@ -938,7 +938,7 @@ Hóa đơn trà sữa! Sợ nhất, nhận luôn!
 Tuyển xong, cô chủ đi về!
 Công ty ma chính thức mở cửa!
 Nhân viên góp lại
-trả giùm em ba ly.",51.47,10 Công chúa tử đằng,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài ma vui vẻ","Xuất phát, Quái rượt, Mưa đồ vật, Chọn cửa, Gạch rơi, Đèn đỏ đứng im, Bóng khổng lồ rượt, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","binh thuong, dac y, hoang hot, kho hieu, treu choc, hoi hop, gian doi, cang thang, cuoi lon, ngac nhien, so hai, phan khich, mung thang, mim cuoi","Tự sinh từ sự kiện (Reaction Engine), hạt giống 3348185","Giọng vais1000, nhạc kiểu 5, tiếng động theo sự kiện","Em phỏng vấn ma, ai hù em sợ thì được nhận.","MC chấm thi hù ma, và ứng viên đáng sợ nhất là tờ hóa đơn.",50 → 47,KỊCH BẢN XONG,,,đã đo lời và mốc,,Ma xin việc 😱 Nợ trà sữa tập 34,"Em phỏng vấn ma, ai hù em sợ thì được nhận.
+trả giùm em ba ly.",51.47,10 Công chúa tử đằng,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài ma vui vẻ","Xuất phát, Quái rượt, Mưa đồ vật, Chọn cửa, Gạch rơi, Đèn đỏ đứng im, Bóng khổng lồ rượt, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","bình thường, đắc ý, hoảng hốt, khó hiểu, trêu chọc, hồi hộp, giận dỗi, căng thẳng, cười lớn, ngạc nhiên, sợ hãi, phấn khích, mừng thắng, mỉm cười","Tự sinh từ sự kiện (Reaction Engine), hạt giống 3348185","Giọng vais1000, nhạc tự soạn mẫu 6 trên 6, tiếng động theo sự kiện","Em phỏng vấn ma, ai hù em sợ thì được nhận.","MC chấm thi hù ma, và ứng viên đáng sợ nhất là tờ hóa đơn.",50 → 47,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Ma xin việc 😱 Nợ trà sữa tập 34,"Em phỏng vấn ma, ai hù em sợ thì được nhận.
 
 MC chấm thi hù ma, và ứng viên đáng sợ nhất là tờ hóa đơn.
 
@@ -966,7 +966,7 @@ Bạn chỉ vô miệng bạn!
 Sao Hỏa kìa, đúng đường rồi!
 Cái bảng quảng cáo sao Hỏa.
 Ủa, em cầm bản đồ ngược hả?
-Năm mươi mốt ly, xuôi hay ngược cũng vậy.",51.57,08 Công chúa hồng đào,"MC, Bi, Tèo","8 thử thách, bối cảnh Trạm vũ trụ","Xuất phát, Nhảy bậc, Nệm nhún, Mưa đồ vật, Chọn cửa, Bay bằng bong bóng, Cổng tia, Quái rượt, Đích giả, Kết | bị loại: Bi, Tèo","dac y, tap trung, kho hieu, phan khich, hoang hot, treu choc, gian doi, binh thuong, mim cuoi, cang thang, cuoi lon, ngac nhien, that vong, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 4861452","Giọng vais1000, nhạc kiểu 4, tiếng động theo sự kiện","Có bản đồ sao rồi, khỏi lạc nha!",Cầm bản đồ ngược nên đi đúng một vòng về chỗ cũ.,47 → 51,KỊCH BẢN XONG,,,đã đo lời và mốc,,Lạc đường về sao Hỏa 😱 Nợ trà sữa tập 35,"Có bản đồ sao rồi, khỏi lạc nha!
+Năm mươi mốt ly, xuôi hay ngược cũng vậy.",51.57,08 Công chúa hồng đào,"MC, Bi, Tèo","8 thử thách, bối cảnh Trạm vũ trụ","Xuất phát, Nhảy bậc, Nệm nhún, Mưa đồ vật, Chọn cửa, Bay bằng bong bóng, Cổng tia, Quái rượt, Đích giả, Kết | bị loại: Bi, Tèo","đắc ý, tập trung, khó hiểu, phấn khích, hoảng hốt, trêu chọc, giận dỗi, bình thường, mỉm cười, căng thẳng, cười lớn, ngạc nhiên, thất vọng, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 4861452","Giọng vais1000, nhạc tự soạn mẫu 5 trên 6, tiếng động theo sự kiện","Có bản đồ sao rồi, khỏi lạc nha!",Cầm bản đồ ngược nên đi đúng một vòng về chỗ cũ.,47 → 51,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Lạc đường về sao Hỏa 😱 Nợ trà sữa tập 35,"Có bản đồ sao rồi, khỏi lạc nha!
 
 Cầm bản đồ ngược nên đi đúng một vòng về chỗ cũ.
 
@@ -994,7 +994,7 @@ Bay qua đầu ca nô luôn bà con!
 Sóng đẩy thẳng vô đích kìa!
 Dép thắng ca nô! Đặt tượng cho đôi dép!
 Trừ hai ly,
-dép không bán.",50.17,02 Áo cherry,"MC, Bi, Tèo","8 thử thách, bối cảnh Đảo biển","Xuất phát, Cầu trượt, Chất lỏng dâng, Nhảy bậc, Bóng khổng lồ rượt, Cầu hẹp, Thanh xoay, Nệm nhún, Đích thật, Kết | bị loại: Bi, Tèo","phan khich, dac y, cuoi lon, ngac nhien, treu choc, tap trung, hoang hot, hoi hop, cang thang, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 14188377","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Hết tiền thuê ván, em lướt bằng dép!",Con sóng lớn nhất lại đưa MC về đích trước cả ca nô.,51 → 49,KỊCH BẢN XONG,,,đã đo lời và mốc,,Lướt sóng bằng dép 😱 Nợ trà sữa tập 36,"Hết tiền thuê ván, em lướt bằng dép!
+dép không bán.",50.17,02 Áo cherry,"MC, Bi, Tèo","8 thử thách, bối cảnh Đảo biển","Xuất phát, Cầu trượt, Chất lỏng dâng, Nhảy bậc, Bóng khổng lồ rượt, Cầu hẹp, Thanh xoay, Nệm nhún, Đích thật, Kết | bị loại: Bi, Tèo","phấn khích, đắc ý, cười lớn, ngạc nhiên, trêu chọc, tập trung, hoảng hốt, hồi hộp, căng thẳng, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 14188377","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Hết tiền thuê ván, em lướt bằng dép!",Con sóng lớn nhất lại đưa MC về đích trước cả ca nô.,51 → 49,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Lướt sóng bằng dép 😱 Nợ trà sữa tập 36,"Hết tiền thuê ván, em lướt bằng dép!
 
 Con sóng lớn nhất lại đưa MC về đích trước cả ca nô.
 
@@ -1022,7 +1022,7 @@ Em hoàn phí cho mình.
 Nút thoát hiểm, xanh lè kìa!
 Thoát hiểm của cái bẫy, không phải của em.
 Thẻ hội viên
-bốn ly một tháng.",51.87,01 Áo đen,"MC, Bi, Tèo","8 thử thách, bối cảnh Tháp dung nham","Xuất phát, Cổng tia, Chọn cửa, Búa lắc, Gạch rơi, Bóng khổng lồ rượt, Nhảy bậc, Nhặt xu, Đích giả, Kết | bị loại: Bi, Tèo","cang thang, hoi hop, phan khich, treu choc, tap trung, kho hieu, cuoi lon, ngac nhien, hoang hot, bat luc, mim cuoi, dac y, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 11521947","Giọng vais1000, nhạc kiểu 0, tiếng động theo sự kiện",Tầng hầm này không có trong bản đồ nha.,Nút thoát hiểm dẫn tới phòng tập của bẫy.,49 → 53,KỊCH BẢN XONG,,,đã đo lời và mốc,,Tầng hầm số không 😱 Nợ trà sữa tập 37,"Tầng hầm này không có trong bản đồ nha.
+bốn ly một tháng.",51.87,01 Áo đen,"MC, Bi, Tèo","8 thử thách, bối cảnh Tháp dung nham","Xuất phát, Cổng tia, Chọn cửa, Búa lắc, Gạch rơi, Bóng khổng lồ rượt, Nhảy bậc, Nhặt xu, Đích giả, Kết | bị loại: Bi, Tèo","căng thẳng, hồi hộp, phấn khích, trêu chọc, tập trung, khó hiểu, cười lớn, ngạc nhiên, hoảng hốt, bất lực, mỉm cười, đắc ý, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 11521947","Giọng vais1000, nhạc tự soạn mẫu 1 trên 6, tiếng động theo sự kiện",Tầng hầm này không có trong bản đồ nha.,Nút thoát hiểm dẫn tới phòng tập của bẫy.,49 → 53,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Tầng hầm số không 😱 Nợ trà sữa tập 37,"Tầng hầm này không có trong bản đồ nha.
 
 Nút thoát hiểm dẫn tới phòng tập của bẫy.
 
@@ -1050,7 +1050,7 @@ Bông gì mà cứng như đá!
 Đích kìa, làm sao dừng đây!
 Nhất rồi! Mà xe vẫn đang chạy!
 Giải thưởng ba ly,
-phanh bán riêng.",49.4,06 Sứ hoa lam,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài băng","Xuất phát, Cầu trượt, Nhảy bậc, Bóng khổng lồ rượt, Đèn đỏ đứng im, Nệm nhún, Mưa đồ vật, Đích thật, Kết | bị loại: Bi, Tèo","phan khich, hoang hot, cuoi lon, cang thang, ngac nhien, cau may, hoi hop, mung thang, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 16221517","Giọng vais1000, nhạc kiểu 1, tiếng động theo sự kiện","Đua xe trượt tuyết, em số một, mà chưa có phanh!",Xe trượt không có phanh nên về nhất luôn ba vòng.,53 → 50,KỊCH BẢN XONG,,,đã đo lời và mốc,,Cuộc đua xe trượt 😱 Nợ trà sữa tập 38,"Đua xe trượt tuyết, em số một, mà chưa có phanh!
+phanh bán riêng.",49.4,06 Sứ hoa lam,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài băng","Xuất phát, Cầu trượt, Nhảy bậc, Bóng khổng lồ rượt, Đèn đỏ đứng im, Nệm nhún, Mưa đồ vật, Đích thật, Kết | bị loại: Bi, Tèo","phấn khích, hoảng hốt, cười lớn, căng thẳng, ngạc nhiên, cau mày, hồi hộp, mừng thắng, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 16221517","Giọng vais1000, nhạc tự soạn mẫu 2 trên 6, tiếng động theo sự kiện","Đua xe trượt tuyết, em số một, mà chưa có phanh!",Xe trượt không có phanh nên về nhất luôn ba vòng.,53 → 50,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Cuộc đua xe trượt 😱 Nợ trà sữa tập 38,"Đua xe trượt tuyết, em số một, mà chưa có phanh!
 
 Xe trượt không có phanh nên về nhất luôn ba vòng.
 
@@ -1080,7 +1080,7 @@ Nó đưa em đi đâu vậy trời!
 Đừng nổ, đừng nổ nha bóng.
 Nổ đúng lúc em xin.
 Bốn ly,
-gỡ tóc tính riêng.",51.83,05 Vest tweed hồng,"MC, Bi, Tèo","9 thử thách, bối cảnh Xứ sở bánh kẹo","Xuất phát, Gạch rơi, Cầu hẹp, Nệm nhún, Bóng khổng lồ rượt, Thanh xoay, Chọn cửa, Chất lỏng dâng, Bay bằng bong bóng, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","cau may, gian doi, cang thang, hoang hot, hoi hop, treu choc, phan khich, bat luc, ngac nhien, so hai, tap trung, ha mieng, tiec nuoi","Tự sinh từ sự kiện (Reaction Engine), hạt giống 2434293","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện",Ai nhả kẹo cao su giữa đường vậy trời!,Cục kẹo cao su khổng lồ cuối cùng thổi MC bay đi mất.,50 → 54,KỊCH BẢN XONG,,,đã đo lời và mốc,,Kẹo cao su dính 😱 Nợ trà sữa tập 39,"Ai nhả kẹo cao su giữa đường vậy trời!
+gỡ tóc tính riêng.",51.83,05 Vest tweed hồng,"MC, Bi, Tèo","9 thử thách, bối cảnh Xứ sở bánh kẹo","Xuất phát, Gạch rơi, Cầu hẹp, Nệm nhún, Bóng khổng lồ rượt, Thanh xoay, Chọn cửa, Chất lỏng dâng, Bay bằng bong bóng, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","cau mày, giận dỗi, căng thẳng, hoảng hốt, hồi hộp, trêu chọc, phấn khích, bất lực, ngạc nhiên, sợ hãi, tập trung, há miệng, tiếc nuối","Tự sinh từ sự kiện (Reaction Engine), hạt giống 2434293","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện",Ai nhả kẹo cao su giữa đường vậy trời!,Cục kẹo cao su khổng lồ cuối cùng thổi MC bay đi mất.,50 → 54,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Kẹo cao su dính 😱 Nợ trà sữa tập 39,"Ai nhả kẹo cao su giữa đường vậy trời!
 
 Cục kẹo cao su khổng lồ cuối cùng thổi MC bay đi mất.
 
@@ -1108,7 +1108,7 @@ Có một dòng, đừng cho Bi pha.
 Mở hàng, mời cả phòng uống thử!
 Bán được ba ly rồi!
 Trừ ba ly,
-một ly Bi uống lén.",48.8,03 Áo len kem,"MC, Bi, Tèo","8 thử thách, bối cảnh Phố trà sữa","Xuất phát, Nhặt xu, Thanh xoay, Mưa đồ vật, Chất lỏng dâng, Cầu trượt, Cổng tia, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","dac y, phan khich, tap trung, mim cuoi, cau may, ngac nhien, cuoi lon, hoang hot, cang thang, treu choc, hoi hop, kho hieu, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 291121","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Tự pha trà sữa trả nợ, thông minh chưa!","Công thức bí truyền chỉ có một dòng, đừng cho Bi pha.",54 → 51,KỊCH BẢN XONG,,,đã đo lời và mốc,,Học pha trà sữa 😱 Nợ trà sữa tập 40,"Tự pha trà sữa trả nợ, thông minh chưa!
+một ly Bi uống lén.",48.8,03 Áo len kem,"MC, Bi, Tèo","8 thử thách, bối cảnh Phố trà sữa","Xuất phát, Nhặt xu, Thanh xoay, Mưa đồ vật, Chất lỏng dâng, Cầu trượt, Cổng tia, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","đắc ý, phấn khích, tập trung, mỉm cười, cau mày, ngạc nhiên, cười lớn, hoảng hốt, căng thẳng, trêu chọc, hồi hộp, khó hiểu, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 291121","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Tự pha trà sữa trả nợ, thông minh chưa!","Công thức bí truyền chỉ có một dòng, đừng cho Bi pha.",54 → 51,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Học pha trà sữa 😱 Nợ trà sữa tập 40,"Tự pha trà sữa trả nợ, thông minh chưa!
 
 Công thức bí truyền chỉ có một dòng, đừng cho Bi pha.
 
@@ -1136,7 +1136,7 @@ Lỡ bể thêm ông thần nữa là chết.
 Ước ba, cho con hết nợ! Cổng hiện ra kìa!
 Hết chỗ đứng chứ hết nợ gì.
 Thần tính phí ước,
-bốn ly.",51.63,06 Sứ hoa lam,"MC, Bi, Tèo","8 thử thách, bối cảnh Bảo tàng gốm sứ","Xuất phát, Mưa đồ vật, Bay bằng bong bóng, Nhảy bậc, Quái rượt, Búa lắc, Chọn cửa, Cầu hẹp, Đích giả, Kết | bị loại: Bi, Tèo","phan khich, dac y, hoang hot, cau may, bat luc, tap trung, mim cuoi, ngac nhien, cuoi lon, cang thang, gian doi, hoi hop, treu choc, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 13994057","Giọng vais1000, nhạc kiểu 3, tiếng động theo sự kiện","Chà cái bình này, ra ông thần cho ba điều ước!",Thần trong bình cho ba điều ước nhưng hiểu sai cả ba.,51 → 55,KỊCH BẢN XONG,,,đã đo lời và mốc,,Cái bình biết nói 😱 Nợ trà sữa tập 41,"Chà cái bình này, ra ông thần cho ba điều ước!
+bốn ly.",51.63,06 Sứ hoa lam,"MC, Bi, Tèo","8 thử thách, bối cảnh Bảo tàng gốm sứ","Xuất phát, Mưa đồ vật, Bay bằng bong bóng, Nhảy bậc, Quái rượt, Búa lắc, Chọn cửa, Cầu hẹp, Đích giả, Kết | bị loại: Bi, Tèo","phấn khích, đắc ý, hoảng hốt, cau mày, bất lực, tập trung, mỉm cười, ngạc nhiên, cười lớn, căng thẳng, giận dỗi, hồi hộp, trêu chọc, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 13994057","Giọng vais1000, nhạc tự soạn mẫu 4 trên 6, tiếng động theo sự kiện","Chà cái bình này, ra ông thần cho ba điều ước!",Thần trong bình cho ba điều ước nhưng hiểu sai cả ba.,51 → 55,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Cái bình biết nói 😱 Nợ trà sữa tập 41,"Chà cái bình này, ra ông thần cho ba điều ước!
 
 Thần trong bình cho ba điều ước nhưng hiểu sai cả ba.
 
@@ -1164,7 +1164,7 @@ Trái chuối! Chiêu vỏ chuối hả thầy?
 Tới đích mà chưa ai phát hiện!
 Đậu thủ khoa tàng hình!
 Mà sao không ai phát bằng?
-Họ không thấy em thiệt. Thôi, trừ ba ly.",51.63,01 Áo đen,"MC, Bi, Tèo","8 thử thách, bối cảnh Rừng tre","Xuất phát, Đèn đỏ đứng im, Nhảy bậc, Cổng tia, Búa lắc, Cầu trượt, Quái rượt, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","hoi hop, tap trung, treu choc, dac y, cang thang, phan khich, cuoi lon, so hai, hoang hot, kho hieu, mung thang, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 8687759","Giọng vais1000, nhạc kiểu 3, tiếng động theo sự kiện","Kỳ thi ninja, em tới trễ, lẻn vô nha.",MC tàng hình giỏi tới mức ban giám khảo quên chấm điểm.,55 → 52,KỊCH BẢN XONG,,,đã đo lời và mốc,,Ninja đi trễ 😱 Nợ trà sữa tập 42,"Kỳ thi ninja, em tới trễ, lẻn vô nha.
+Họ không thấy em thiệt. Thôi, trừ ba ly.",51.63,01 Áo đen,"MC, Bi, Tèo","8 thử thách, bối cảnh Rừng tre","Xuất phát, Đèn đỏ đứng im, Nhảy bậc, Cổng tia, Búa lắc, Cầu trượt, Quái rượt, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","hồi hộp, tập trung, trêu chọc, đắc ý, căng thẳng, phấn khích, cười lớn, sợ hãi, hoảng hốt, khó hiểu, mừng thắng, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 8687759","Giọng vais1000, nhạc tự soạn mẫu 4 trên 6, tiếng động theo sự kiện","Kỳ thi ninja, em tới trễ, lẻn vô nha.",MC tàng hình giỏi tới mức ban giám khảo quên chấm điểm.,55 → 52,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Ninja đi trễ 😱 Nợ trà sữa tập 42,"Kỳ thi ninja, em tới trễ, lẻn vô nha.
 
 MC tàng hình giỏi tới mức ban giám khảo quên chấm điểm.
 
@@ -1192,7 +1192,7 @@ Tới rồi, nó sáng quá!
 Sao ơi, cho em hết nợ!
 Nó cho em một sao, chê thái độ.
 Một sao,
-cộng bốn ly.",51.97,07 Xanh ngọc,"MC, Bi, Tèo","8 thử thách, bối cảnh Thành phố trên mây","Xuất phát, Mưa đồ vật, Nệm nhún, Nhặt xu, Gạch rơi, Thanh xoay, Cầu trượt, Nhảy bậc, Đích giả, Kết | bị loại: Bi, Tèo","mim cuoi, phan khich, hoang hot, cuoi lon, tap trung, dac y, cang thang, treu choc, that vong, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1371656","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Đêm nay sao rụng, ai hốt đủ thì hết nợ!","Ngôi sao cuối là ngôi sao đánh giá, và nó chỉ cho một sao.",52 → 56,KỊCH BẢN XONG,,,đã đo lời và mốc,,Mùa sao rụng 😱 Nợ trà sữa tập 43,"Đêm nay sao rụng, ai hốt đủ thì hết nợ!
+cộng bốn ly.",51.97,07 Xanh ngọc,"MC, Bi, Tèo","8 thử thách, bối cảnh Thành phố trên mây","Xuất phát, Mưa đồ vật, Nệm nhún, Nhặt xu, Gạch rơi, Thanh xoay, Cầu trượt, Nhảy bậc, Đích giả, Kết | bị loại: Bi, Tèo","mỉm cười, phấn khích, hoảng hốt, cười lớn, tập trung, đắc ý, căng thẳng, trêu chọc, thất vọng, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 1371656","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Đêm nay sao rụng, ai hốt đủ thì hết nợ!","Ngôi sao cuối là ngôi sao đánh giá, và nó chỉ cho một sao.",52 → 56,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Mùa sao rụng 😱 Nợ trà sữa tập 43,"Đêm nay sao rụng, ai hốt đủ thì hết nợ!
 
 Ngôi sao cuối là ngôi sao đánh giá, và nó chỉ cho một sao.
 
@@ -1220,7 +1220,7 @@ Trong game thôi, ngoài đời đi cầu thang.
 Căn tin kìa, cô ơi để lại cho con!
 Kịp rồi! Ổ cuối của em!
 Ủa, con mèo cắn trước rồi?
-Cô thương, trừ cho ba ly.",51.8,02 Áo cherry,"MC, Bi, Tèo","8 thử thách, bối cảnh Trường học khổng lồ","Xuất phát, Nhảy bậc, Đèn đỏ đứng im, Quái rượt, Chọn cửa, Mưa đồ vật, Bóng khổng lồ rượt, Cầu hẹp, Đích thật, Kết | bị loại: Bi, Tèo","phan khich, cang thang, tap trung, dac y, cau may, treu choc, ngac nhien, hoang hot, hoi hop, cuoi lon, mung thang","Tự sinh từ sự kiện (Reaction Engine), hạt giống 16024852","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Trống ra chơi, còn đúng một ổ bánh mì!",Ổ bánh mì cuối cùng thuộc về con mèo của cô căn tin.,56 → 53,KỊCH BẢN XONG,,,đã đo lời và mốc,,Căn tin giờ ra chơi 😱 Nợ trà sữa tập 44,"Trống ra chơi, còn đúng một ổ bánh mì!
+Cô thương, trừ cho ba ly.",51.8,02 Áo cherry,"MC, Bi, Tèo","8 thử thách, bối cảnh Trường học khổng lồ","Xuất phát, Nhảy bậc, Đèn đỏ đứng im, Quái rượt, Chọn cửa, Mưa đồ vật, Bóng khổng lồ rượt, Cầu hẹp, Đích thật, Kết | bị loại: Bi, Tèo","phấn khích, căng thẳng, tập trung, đắc ý, cau mày, trêu chọc, ngạc nhiên, hoảng hốt, hồi hộp, cười lớn, mừng thắng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 16024852","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Trống ra chơi, còn đúng một ổ bánh mì!",Ổ bánh mì cuối cùng thuộc về con mèo của cô căn tin.,56 → 53,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Căn tin giờ ra chơi 😱 Nợ trà sữa tập 44,"Trống ra chơi, còn đúng một ổ bánh mì!
 
 Ổ bánh mì cuối cùng thuộc về con mèo của cô căn tin.
 
@@ -1248,7 +1248,7 @@ Sổ nợ bản in màu, sang dữ!
 Coi ai gọi mà lì vậy, số em hả?
 Báo thức! Em tự nhắc nợ mình.
 Phí dọa chính mình,
-năm ly.",51.77,10 Công chúa tử đằng,"MC, Bi, Tèo","8 thử thách, bối cảnh Chợ đêm","Xuất phát, Thanh xoay, Bóng khổng lồ rượt, Cổng tia, Nhảy bậc, Đèn đỏ đứng im, Quái rượt, Hộp bí ẩn, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","so hai, cang thang, hoang hot, phan khich, treu choc, tap trung, cau may, hoi hop, cuoi lon, kho hieu, ngac nhien, gian doi, bat luc, that vong","Tự sinh từ sự kiện (Reaction Engine), hạt giống 16312629","Giọng vais1000, nhạc kiểu 0, tiếng động theo sự kiện","Điện thoại reo hoài, chắc chủ nợ gọi.",Cuộc gọi đòi nợ liên tục tới từ số của chính MC hẹn giờ.,53 → 58,KỊCH BẢN XONG,,,đã đo lời và mốc,,Đường dây nóng đòi nợ 😱 Nợ trà sữa tập 45,"Điện thoại reo hoài, chắc chủ nợ gọi.
+năm ly.",51.77,10 Công chúa tử đằng,"MC, Bi, Tèo","8 thử thách, bối cảnh Chợ đêm","Xuất phát, Thanh xoay, Bóng khổng lồ rượt, Cổng tia, Nhảy bậc, Đèn đỏ đứng im, Quái rượt, Hộp bí ẩn, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","sợ hãi, căng thẳng, hoảng hốt, phấn khích, trêu chọc, tập trung, cau mày, hồi hộp, cười lớn, khó hiểu, ngạc nhiên, giận dỗi, bất lực, thất vọng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 16312629","Giọng vais1000, nhạc tự soạn mẫu 1 trên 6, tiếng động theo sự kiện","Điện thoại reo hoài, chắc chủ nợ gọi.",Cuộc gọi đòi nợ liên tục tới từ số của chính MC hẹn giờ.,53 → 58,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Đường dây nóng đòi nợ 😱 Nợ trà sữa tập 45,"Điện thoại reo hoài, chắc chủ nợ gọi.
 
 Cuộc gọi đòi nợ liên tục tới từ số của chính MC hẹn giờ.
 
@@ -1276,7 +1276,7 @@ Ma cười kìa, lần đầu thấy!
 Tới nhà rồi, bàn giao nguyên vẹn!
 Xong nhiệm vụ, lương bốn ly!
 Nó hẹn mai đi tiếp,
-mà em cũng sợ tối.",51.83,04 Áo lụa đỏ rượu,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài ma vui vẻ","Xuất phát, Cầu hẹp, Mưa đồ vật, Búa lắc, Quái rượt, Thanh xoay, Đèn đỏ đứng im, Cầu trượt, Đích thật, Kết | bị loại: Bi, Tèo","dac y, phan khich, tap trung, hoi hop, ngac nhien, treu choc, hoang hot, cang thang, cuoi lon, mim cuoi, mung thang, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 12331772","Giọng vais1000, nhạc kiểu 5, tiếng động theo sự kiện","Ma thuê em làm vệ sĩ, nó sợ bóng tối!","Con ma thuê vệ sĩ vì sợ bóng tối, và trả lương rất cao.",58 → 54,KỊCH BẢN XONG,,,đã đo lời và mốc,,Vệ sĩ của con ma 😱 Nợ trà sữa tập 46,"Ma thuê em làm vệ sĩ, nó sợ bóng tối!
+mà em cũng sợ tối.",51.83,04 Áo lụa đỏ rượu,"MC, Bi, Tèo","8 thử thách, bối cảnh Lâu đài ma vui vẻ","Xuất phát, Cầu hẹp, Mưa đồ vật, Búa lắc, Quái rượt, Thanh xoay, Đèn đỏ đứng im, Cầu trượt, Đích thật, Kết | bị loại: Bi, Tèo","đắc ý, phấn khích, tập trung, hồi hộp, ngạc nhiên, trêu chọc, hoảng hốt, căng thẳng, cười lớn, mỉm cười, mừng thắng, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 12331772","Giọng vais1000, nhạc tự soạn mẫu 6 trên 6, tiếng động theo sự kiện","Ma thuê em làm vệ sĩ, nó sợ bóng tối!","Con ma thuê vệ sĩ vì sợ bóng tối, và trả lương rất cao.",58 → 54,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Vệ sĩ của con ma 😱 Nợ trà sữa tập 46,"Ma thuê em làm vệ sĩ, nó sợ bóng tối!
 
 Con ma thuê vệ sĩ vì sợ bóng tối, và trả lương rất cao.
 
@@ -1304,7 +1304,7 @@ Nó có giấy phép lăn!
 Tới cửa rồi, không cười cái nào!
 Cửa nghiêm túc! Đặt tên gì kỳ vậy!
 Phạt năm ly,
-đáng, rất đáng.",51.4,05 Vest tweed hồng,"MC, Bi, Tèo","8 thử thách, bối cảnh Trạm vũ trụ","Xuất phát, Đèn đỏ đứng im, Hộp bí ẩn, Mưa đồ vật, Nhảy bậc, Nệm nhún, Gạch rơi, Bóng khổng lồ rượt, Đích giả, Kết | bị loại: Bi, Tèo","binh thuong, cau may, cang thang, tap trung, hoang hot, dac y, cuoi lon, treu choc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 8132608","Giọng vais1000, nhạc kiểu 4, tiếng động theo sự kiện","Hành tinh này cấm cười, mặt lạnh hết nha.","Cả tập nhịn cười thành công, rồi bật cười vì chính luật cấm cười.",54 → 59,KỊCH BẢN XONG,,,đã đo lời và mốc,,Hành tinh cấm cười 😱 Nợ trà sữa tập 47,"Hành tinh này cấm cười, mặt lạnh hết nha.
+đáng, rất đáng.",51.4,05 Vest tweed hồng,"MC, Bi, Tèo","8 thử thách, bối cảnh Trạm vũ trụ","Xuất phát, Đèn đỏ đứng im, Hộp bí ẩn, Mưa đồ vật, Nhảy bậc, Nệm nhún, Gạch rơi, Bóng khổng lồ rượt, Đích giả, Kết | bị loại: Bi, Tèo","bình thường, cau mày, căng thẳng, tập trung, hoảng hốt, đắc ý, cười lớn, trêu chọc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 8132608","Giọng vais1000, nhạc tự soạn mẫu 5 trên 6, tiếng động theo sự kiện","Hành tinh này cấm cười, mặt lạnh hết nha.","Cả tập nhịn cười thành công, rồi bật cười vì chính luật cấm cười.",54 → 59,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Hành tinh cấm cười 😱 Nợ trà sữa tập 47,"Hành tinh này cấm cười, mặt lạnh hết nha.
 
 Cả tập nhịn cười thành công, rồi bật cười vì chính luật cấm cười.
 
@@ -1332,7 +1332,7 @@ Vịt của chị! Ủa, còn nguyên đàn nữa!
 Cả đàn kéo em về bờ luôn!
 Đi một con, về một đàn!
 Cho thuê phao,
-trừ liền bốn ly.",50.33,08 Công chúa hồng đào,"MC, Bi, Tèo","8 thử thách, bối cảnh Đảo biển","Xuất phát, Nhảy bậc, Búa lắc, Bay bằng bong bóng, Chất lỏng dâng, Quái rượt, Nệm nhún, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","hoang hot, cang thang, tap trung, cuoi lon, phan khich, tiec nuoi, treu choc, ngac nhien, gian doi, hoi hop, mung thang, dac y","Tự sinh từ sự kiện (Reaction Engine), hạt giống 11567471","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện",Phao vịt của em trôi ra khơi rồi!,"Phao vịt trôi ra khơi không phải vì gió, nó đi thăm đàn vịt.",59 → 55,KỊCH BẢN XONG,,,đã đo lời và mốc,,Giải cứu chiếc phao vịt 😱 Nợ trà sữa tập 48,"Phao vịt của em trôi ra khơi rồi!
+trừ liền bốn ly.",50.33,08 Công chúa hồng đào,"MC, Bi, Tèo","8 thử thách, bối cảnh Đảo biển","Xuất phát, Nhảy bậc, Búa lắc, Bay bằng bong bóng, Chất lỏng dâng, Quái rượt, Nệm nhún, Hộp bí ẩn, Đích thật, Kết | bị loại: Bi, Tèo","hoảng hốt, căng thẳng, tập trung, cười lớn, phấn khích, tiếc nuối, trêu chọc, ngạc nhiên, giận dỗi, hồi hộp, mừng thắng, đắc ý","Tự sinh từ sự kiện (Reaction Engine), hạt giống 11567471","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện",Phao vịt của em trôi ra khơi rồi!,"Phao vịt trôi ra khơi không phải vì gió, nó đi thăm đàn vịt.",59 → 55,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Giải cứu chiếc phao vịt 😱 Nợ trà sữa tập 48,"Phao vịt của em trôi ra khơi rồi!
 
 Phao vịt trôi ra khơi không phải vì gió, nó đi thăm đàn vịt.
 
@@ -1360,7 +1360,7 @@ Bi, Tèo, nhìn chị nè!
 Thấy quán rồi, thấy hai đứa nó vẫy tay kìa!
 Tụi nó ngồi uống trà sữa nãy giờ!
 Uống năm ly,
-ghi tên em.",51.53,03 Áo len kem,"MC, Bi, Tèo","8 thử thách, bối cảnh Tháp dung nham","Xuất phát, Thanh xoay, Búa lắc, Chất lỏng dâng, Chọn cửa, Bóng khổng lồ rượt, Gạch rơi, Cầu hẹp, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","dac y, phan khich, tap trung, ngac nhien, cau may, bat luc, cang thang, hoang hot, kho hieu, gian doi, so hai, hoi hop, ha mieng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 12884230","Giọng vais1000, nhạc kiểu 0, tiếng động theo sự kiện","Chặng áp chót, ba đứa mình sống chết có nhau!","Hai đồng đội bị loại từ đầu, hóa ra đang ngồi ở quán chờ sẵn.",55 → 60,KỊCH BẢN XONG,,,đã đo lời và mốc,,Một mình giữ sòng 😱 Nợ trà sữa tập 49,"Chặng áp chót, ba đứa mình sống chết có nhau!
+ghi tên em.",51.53,03 Áo len kem,"MC, Bi, Tèo","8 thử thách, bối cảnh Tháp dung nham","Xuất phát, Thanh xoay, Búa lắc, Chất lỏng dâng, Chọn cửa, Bóng khổng lồ rượt, Gạch rơi, Cầu hẹp, Rớt và hồi sinh, Kết | bị loại: Bi, Tèo","đắc ý, phấn khích, tập trung, ngạc nhiên, cau mày, bất lực, căng thẳng, hoảng hốt, khó hiểu, giận dỗi, sợ hãi, hồi hộp, há miệng","Tự sinh từ sự kiện (Reaction Engine), hạt giống 12884230","Giọng vais1000, nhạc tự soạn mẫu 1 trên 6, tiếng động theo sự kiện","Chặng áp chót, ba đứa mình sống chết có nhau!","Hai đồng đội bị loại từ đầu, hóa ra đang ngồi ở quán chờ sẵn.",55 → 60,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Một mình giữ sòng 😱 Nợ trà sữa tập 49,"Chặng áp chót, ba đứa mình sống chết có nhau!
 
 Hai đồng đội bị loại từ đầu, hóa ra đang ngồi ở quán chờ sẵn.
 
@@ -1388,7 +1388,7 @@ Thật! Lần này thật rồi!
 Mở hộp ăn mừng nào cả nhà!
 Vui quá, hôm nay em bao cả phòng!
 Ủa, ai tính tiền?
-Dạ, mở sổ mới giùm em.",51.8,09 Công chúa xanh trời,"MC, Bi, Tèo","8 thử thách, bối cảnh Phố trà sữa","Xuất phát, Nhảy bậc, Bóng khổng lồ rượt, Thanh xoay, Quái rượt, Gạch rơi, Bay bằng bong bóng, Đích thật, Hộp bí ẩn, Kết | bị loại: Bi, Tèo","phan khich, tap trung, dac y, cang thang, cuoi lon, ngac nhien, mim cuoi, hoi hop, mung thang, bat luc","Tự sinh từ sự kiện (Reaction Engine), hạt giống 9426135","Giọng vais1000, nhạc kiểu 2, tiếng động theo sự kiện","Tập năm mươi, hôm nay em trả hết sáu mươi ly!","Trả hết sáu mươi ly xong, MC mời cả phòng và lại nợ từ đầu.",60 → 0,KỊCH BẢN XONG,,,đã đo lời và mốc,,Ngày trả hết nợ 😱 Nợ trà sữa tập 50,"Tập năm mươi, hôm nay em trả hết sáu mươi ly!
+Dạ, mở sổ mới giùm em.",51.8,09 Công chúa xanh trời,"MC, Bi, Tèo","8 thử thách, bối cảnh Phố trà sữa","Xuất phát, Nhảy bậc, Bóng khổng lồ rượt, Thanh xoay, Quái rượt, Gạch rơi, Bay bằng bong bóng, Đích thật, Hộp bí ẩn, Kết | bị loại: Bi, Tèo","phấn khích, tập trung, đắc ý, căng thẳng, cười lớn, ngạc nhiên, mỉm cười, hồi hộp, mừng thắng, bất lực","Tự sinh từ sự kiện (Reaction Engine), hạt giống 9426135","Giọng vais1000, nhạc tự soạn mẫu 3 trên 6, tiếng động theo sự kiện","Tập năm mươi, hôm nay em trả hết sáu mươi ly!","Trả hết sáu mươi ly xong, MC mời cả phòng và lại nợ từ đầu.",60 → 0,KỊCH BẢN XONG,,,,,đã đo lời và mốc,,Ngày trả hết nợ 😱 Nợ trà sữa tập 50,"Tập năm mươi, hôm nay em trả hết sáu mươi ly!
 
 Trả hết sáu mươi ly xong, MC mời cả phòng và lại nợ từ đầu.
 
