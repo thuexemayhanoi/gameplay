@@ -4,6 +4,8 @@ Shorts chia hình: trên là nữ MC, dưới là game khối tự làm. Toàn b
 
 | Thư mục | Nội dung |
 |---|---|
+| [`studio/`](studio/README.md) | xưởng tự động: 50 kịch bản, một lệnh ra MP4, phụ đề, thumbnail, SEO và QA |
+| [`mc/`](mc/README.md) | chỗ đặt clip MC tự dựng cho từng tập |
 | [`game/`](game/README.md) | máy quay màn game, phụ đề, trộn tiếng, ghép với ảnh MC |
 | `tap/<tên tập>/` | lời, giọng và mốc thời gian của từng tập |
 | `anh-mc/` | 10 bộ đồ của MC, cùng một góc ngồi |
