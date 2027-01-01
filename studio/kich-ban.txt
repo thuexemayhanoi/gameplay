@@ -1,0 +1,701 @@
+// 50 kịch bản. Dòng đầu tập: # mã | tên | chủ đề | bộ đồ | nợ trước > nợ sau
+// Mỗi nhịp: mô-đun[:biến thể] | cảm xúc | câu trước sự kiện | cảm xúc | câu sau sự kiện
+
+# 001 | Trả nợ trà sữa | dung_nham | 04 | 12 > 15
+loai: ĐÍCH GIẢ LẦN HAI
+twist: Cái đích thứ hai cũng là giả, và lần này nó có cả biển cảm ơn.
+bd | dac_y | Nay em trả hết mười hai ly trà sữa, hứa luôn! | phan_khich | Đi thôi!
+nhay:3 | mim_cuoi | Nhảy qua ba cục này là xong, dễ mà! | dac_y | Thấy chưa, chuyên nghiệp!
+thanh:bi | tap_trung | Cái thanh này hôm bữa quật em nè. | cuoi_lon | Nó đổi khẩu vị sang Bi rồi!
+gach | cang_thang | Gạch này nhìn là biết không có bảo hành. | hoang_hot | Chân em lọt xuống rồi trời ơi!
+bong | kho_hieu | Ủa, ai lăn đá vậy? | so_hai | Đá ơi, mình nói chuyện đàng hoàng được không!
+gia | phan_khich | Đích kìa, hết nợ rồi cả nhà ơi! | that_vong | Lại đích giả. Em ghim cái game này rồi nha.
+cau | hoi_hop | Lần này em đi chậm, không tin ai hết. | cang_thang | Đừng ai thở mạnh!
+gia:ĐÍCH THẬT | dac_y | Nó ghi đích thật, chữ to vậy sao giả được! | bat_luc | Dạ, em mù chữ.
+ket:buon | bat_luc | Ghi sổ giùm em | tiec_nuoi | mười lăm ly.
+
+# 002 | Lâu đài băng | bang | 09 | 15 > 14
+loai: CÁ CƯỢC VỚI TUYẾT
+twist: Quả cầu tuyết rượt suốt tập hóa ra lại đẩy MC qua đích.
+bd | phan_khich | Công chúa băng giá vô trận, lạnh mà sang! | mim_cuoi | Đi nào!
+truot | phan_khich | Cầu tuột nè, hồi nhỏ em là trùm khu phố! | cuoi_lon | Đã quá, cho em chơi lại!
+bua:teo | tap_trung | Ba cây búa. Đếm nhịp nha, một, hai. | treu_choc | Tèo đếm sai nhịp rồi!
+cua:sai | hoi_hop | Cửa đỏ hay cửa xanh? Em theo linh cảm. | gian_doi | Linh cảm em bị cảm lạnh rồi!
+bong | binh_thuong | Ủa, sao tuyết lăn theo mình? | hoang_hot | Nó to gấp ba cái nhà em luôn!
+nhay:3 | cang_thang | Nhảy lẹ, băng trơn lắm! | mim_cuoi | Giày cao gót mà vẫn đáp đẹp nha.
+den:bi | hoi_hop | Đèn đỏ là đứng im nghen mấy đứa. | cuoi_lon | Bi ơi, hắt xì cũng tính là nhúc nhích!
+bong | ngac_nhien | Khoan, cục tuyết hồi nãy quay lại hả? | so_hai | Nó nhớ mặt em luôn!
+dich | phan_khich | Chạy tới đích luôn, nó đẩy kệ nó! | mung_thang | Thắng thiệt rồi! Cảm ơn cục tuyết!
+ket:vui | dac_y | Trừ cho em một ly | treu_choc | ly nhỏ thôi cũng được.
+
+# 003 | Xứ kẹo ngọt | keo | 08 | 14 > 18
+loai: XU KHỔNG LỒ
+twist: Đồng xu khổng lồ hứa trả hết nợ chỉ là tấm bìa các tông.
+bd | phan_khich | Vô xứ kẹo, ai đang ăn kiêng thì lướt nha! | mim_cuoi | Chạy!
+xu | dac_y | Xu rơi đầy đường, của em hết! | phan_khich | Leng keng, nghe là thấy ngọt!
+mua | ngac_nhien | Ơ, trời đổ mưa kẹo kìa! | hoang_hot | Kẹo gì cứng như cục gạch vậy!
+quai:teo | so_hai | Con gì màu hồng đứng sau lưng em vậy? | hoang_hot | Nó nhai luôn cái nón của Tèo rồi!
+bat | phan_khich | Nệm kẹo dẻo, bật một phát coi! | cuoi_lon | Em thấy được nóc nhà mình luôn!
+cau:bi | hoi_hop | Cây kẹo này nhỏ xíu, giữ thăng bằng nha. | treu_choc | Bi cúi xuống liếm là té liền!
+xu:gia | ha_mieng | Trời ơi, đồng xu bự bằng cái mâm! | kho_hieu | Bìa các tông hả? Ai rảnh vậy?
+dang | cang_thang | Siro dâu đang dâng lên kìa, leo lẹ! | hoang_hot | Dính giày em rồi, cứu!
+rot | dac_y | Còn một bước nữa thôi là ngon. | tiec_nuoi | Em rớt vì mải nhìn cái bánh.
+ket:buon | bat_luc | Tính ra em lỗ | that_vong | bốn ly. Ngọt ghê.
+
+# 004 | Quán trà sữa bỏ hoang | tra_sua | 03 | 18 > 17
+loai: TRÂN CHÂU RƯỢT
+twist: Hộp quà cuối đường có một ly trà sữa thật, nhưng chủ quán đòi lại vỏ ly.
+bd | dac_y | Nợ trà sữa thì vô thẳng quán trà sữa mà làm! | phan_khich | Mở cửa!
+nhay:4 | tap_trung | Nhảy lên nắp ly, đừng đạp trúng ống hút. | mim_cuoi | Bốn nắp, không đổ giọt nào!
+bong:bi | ngac_nhien | Cái gì đen thui lăn tới vậy? | hoang_hot | Trân châu! Trân châu khổng lồ rượt em!
+dien | cang_thang | Máy dán ly mà bắn tia la-de hả? | phan_khich | Lọt rồi, không bị dán miệng!
+cua:dung:teo | hoi_hop | Một bên ít đường, một bên đầy đường. | cuoi_lon | Tèo chọn đầy đường nên bay xa dữ!
+mua | ngac_nhien | Topping rớt từ trên trời xuống! | cau_may | Ai gọi thêm trân châu thì tự ra nhặt nha!
+thanh | tap_trung | Cái muỗng khuấy này quay hơi hăng. | dac_y | Em là đá, khuấy không tan đâu!
+hop:tra | hoi_hop | Hộp quà! Làm ơn là trà sữa đi. | mung_thang | Trà sữa thiệt nè! Trừ nợ một ly!
+ket:cuoi | treu_choc | Khoan, chủ quán nhắn | bat_luc | uống xong trả lại cái ly.
+
+# 005 | Bảo tàng bình sứ | su | 06 | 17 > 23
+loai: CẤM CHẠM VÀO
+twist: MC né hết bình gốm suốt tập rồi tự quay ra làm vỡ đúng cái ở cửa.
+bd | binh_thuong | Bảo tàng cấm chạy, mà game bắt chạy, khổ ghê. | tap_trung | Chạy nhẹ thôi!
+mua | hoang_hot | Bình sứ rơi! Cái nào cũng mắc hơn nhà em! | cang_thang | Đừng vỡ, đừng vỡ, em xin!
+cau | hoi_hop | Cầu này mỏng như cái đĩa luôn. | tap_trung | Đi kiểu người mẫu, hít vô!
+bua:bi | tap_trung | Búa trong bảo tàng, ai duyệt vậy trời? | cuoi_lon | Bi thành hiện vật luôn rồi!
+den | hoi_hop | Chú bảo vệ nhìn kìa, đứng im! | treu_choc | Em là tượng, em không thở.
+gach | cang_thang | Sàn gốm nha, nhẹ chân thôi. | hoang_hot | Sao nó nứt theo dáng chân em vậy!
+truot | phan_khich | Tay vịn cầu thang, tuột luôn cho lẹ! | cuoi_lon | Chú bảo vệ ơi cháu xin lỗi!
+bong | ngac_nhien | Cái bình tròn kia đang lăn hả? | so_hai | Hiện vật rượt khách tham quan!
+dich:CỬA RA | dac_y | Ra tới cửa, không bể cái nào, giỏi chưa! | mung_thang | Tạm biệt bảo tàng!
+ket:chi | ngac_nhien | Ủa, tiếng gì loảng xoảng vậy? | bat_luc | Thêm sáu ly, tiền đền bình.
+
+# 006 | Rừng tre lạc lối | rung_tre | 07 | 23 > 22
+loai: HỎI ĐƯỜNG CON GÀ
+twist: Con gà trong hộp bí ẩn biết đường ra hơn cả bọn.
+bd | mim_cuoi | Rừng tre mát ghê, đi dạo thôi mà, sợ gì. | binh_thuong | Lối này nha!
+nhay:3 | tap_trung | Gốc tre làm bậc thang, tiện ghê. | dac_y | Em nhẹ như lá tre luôn.
+quai | ngac_nhien | Ủa, bụi tre kia có răng hả? | hoang_hot | Không phải bụi tre! Chạy!
+cua:sai | kho_hieu | Hai lối mòn, không có bản đồ. | gian_doi | Rồi, lối này có chủ!
+thanh:teo | tap_trung | Cây tre quay vòng vòng, ai đẩy vậy? | treu_choc | Tèo đi đường hàng không rồi!
+hop:ga | hoi_hop | Mở hộp này coi có bản đồ không. | kho_hieu | Con gà? Gà ơi, ra đường lớn lối nào?
+canh | ngac_nhien | Nó chỉ lên trời thiệt nè! | phan_khich | Gà ơi em tin gà nhất đời!
+cau:bi | cang_thang | Cầu khỉ đúng nghĩa luôn, run quá. | cuoi_lon | Bi bắt chước khỉ nên té!
+dich | phan_khich | Ra khỏi rừng rồi, đích kìa! | mung_thang | Con gà dẫn đường chuẩn hơn bản đồ!
+ket:vui | dac_y | Trừ một ly, | treu_choc | phần con gà thì trả bằng thóc.
+
+# 007 | Trên chín tầng mây | tren_may | 08 | 22 > 25
+loai: MÂY CŨNG RỚT
+twist: Đám mây cuối cùng là hơi nước thật, bước lên là xuyên qua.
+bd | phan_khich | Lên mây rồi, sóng điện thoại căng đét! | mim_cuoi | Bay nào!
+bat | phan_khich | Mây này nhún được kìa! | cuoi_lon | Chào máy bay nha!
+nhay:3 | tap_trung | Nhảy qua mây, nhớ chọn cục đặc. | dac_y | Cục này đặc, cục này đặc, chuẩn!
+canh | ngac_nhien | Bong bóng ở đâu cho không vậy? | phan_khich | Nhẹ hều, chắc tại bóp ví xẹp!
+mua:bi | ngac_nhien | Sao rơi kìa, ước lẹ đi! | treu_choc | Bi ước được đi ngủ, toại nguyện rồi!
+dien | cang_thang | Mây đen có điện, coi chừng xù tóc. | phan_khich | Qua rồi, tóc vẫn suôn!
+truot | phan_khich | Cầu vồng làm cầu tuột, sang chưa! | cuoi_lon | Trôi qua bảy màu luôn!
+gia:CỔNG TRỜI | ha_mieng | Cổng trời kìa, chắc có phát trà sữa! | bat_luc | Cổng trời mà mở xuống dưới.
+rot | binh_thuong | Cục mây này trắng đẹp ghê. | tiec_nuoi | Đẹp mà không có ruột.
+ket:buon | that_vong | Từ chín tầng mây | bat_luc | rớt thẳng xuống hai mươi lăm ly.
+
+# 008 | Lớp học khổng lồ | truong | 05 | 25 > 24
+loai: BÀI KIỂM TRA BẤT NGỜ
+twist: Cả lớp trượt, riêng MC đậu vì đứng im không kịp chạy.
+bd | binh_thuong | Ai để em tí hon trong lớp học vậy trời? | phan_khich | Chạy trước khi trống đánh!
+nhay:4 | tap_trung | Leo lên chồng sách, học thuộc bằng chân. | dac_y | Lên lớp thiệt luôn rồi!
+mua:teo | hoang_hot | Sách rơi! Kiến thức nặng quá! | cuoi_lon | Tèo bị môn Toán đè!
+quai | so_hai | Con gì cầm sổ đầu bài vậy? | hoang_hot | Em làm bài rồi mà! Để quên ở nhà thôi!
+cau | hoi_hop | Cây thước kẻ này dài ba chục phân. | cang_thang | Đừng lệch, lệch là trừ điểm!
+den:bi | hoi_hop | Kiểm tra bất ngờ, ai cũng đứng im! | treu_choc | Bi quay cóp nên bay khỏi lớp!
+gach | cang_thang | Bảng cửu chương mà rớt từng ô hả? | phan_khich | Em nhớ tới bảng năm là đủ qua!
+xu | mim_cuoi | Điểm cộng rơi đầy đất kìa! | dac_y | Học sinh giỏi là phải lượm lẹ.
+dich:TAN HỌC | phan_khich | Cổng trường kìa, tan học rồi! | mung_thang | Được lên lớp rồi mẹ ơi!
+ket:vui | dac_y | Cô trừ cho một ly, | treu_choc | vì có tiến bộ.
+
+# 009 | Chợ đêm vui nhộn | cho_dem | 04 | 24 > 29
+loai: MUA MỘT TRẢ NĂM
+twist: Hộp quà khuyến mãi chứa một con mèo, và con mèo tính tiền.
+bd | phan_khich | Đi chợ đêm mà quên đem tiền, chuyện thường! | treu_choc | Ngắm thôi nha!
+den | tap_trung | Qua đường phải nhìn đèn nha mấy đứa. | mim_cuoi | Em chấp hành luật rất tốt.
+thanh:bi | kho_hieu | Xiên nướng gì mà quay bự vậy? | cuoi_lon | Bi tự ướp mình luôn rồi!
+xu | phan_khich | Ai làm rớt tiền lẻ nè! | dac_y | Lượm giùm thôi, lát trả.
+bong:teo | ngac_nhien | Lồng đèn khổng lồ tuột dây kìa! | hoang_hot | Nó lăn xuống dốc, tránh ra!
+nhay:3 | tap_trung | Nhảy qua mấy sạp hàng, xin lỗi cô chú. | mim_cuoi | Không đổ tô bún nào hết!
+hop:meo | hoi_hop | Hộp may mắn, mở thử miễn phí. | ngac_nhien | Con mèo? Sao nó chìa hóa đơn ra?
+quai | hoang_hot | Chủ sạp mập ú rượt em kìa! | so_hai | Em trả mà, em trả dần!
+rot | cang_thang | Trốn vô hẻm này chắc an toàn. | bat_luc | Hẻm cụt, mà cụt luôn cái sàn.
+ket:buon | bat_luc | Con mèo ghi thêm | that_vong | năm ly. Chữ nó đẹp hơn em.
+
+# 010 | Lâu đài ma nhút nhát | nha_ma | 10 | 29 > 28
+loai: MA SỢ NGƯỜI
+twist: Con ma rượt theo chỉ để trả lại cái nơ MC làm rơi.
+bd | so_hai | Em không sợ ma. Em nói to cho ma nghe thôi. | cang_thang | Đi lẹ lên!
+cua:sai | hoi_hop | Hai cánh cửa cũ, cái nào cũng kẽo kẹt. | gian_doi | Ma gì mà đấm như võ sĩ vậy!
+quai | so_hai | Ai thở sau gáy em vậy? | hoang_hot | Má ơi, trắng bóc luôn!
+nhay:3 | cang_thang | Nhảy, đừng nhìn xuống, đừng nhìn lại. | hoang_hot | Em lỡ nhìn lại rồi!
+mua:teo | ngac_nhien | Bí ngô rơi, tới mùa rồi hả? | treu_choc | Tèo đội bí ngô hợp ghê!
+cau | hoi_hop | Cầu gỗ mục, đi nhón thôi. | cang_thang | Kẽo kẹt hoài, nó đang chê em mập hả?
+quai | ngac_nhien | Con ma quay lại, tay cầm cái gì kìa! | so_hai | Đừng đưa em, em không mua!
+hop:no | kho_hieu | Nó để lại cái hộp, chắc có bẫy. | mim_cuoi | Cái nơ của em! Ma tốt bụng quá!
+dich:LỐI RA | phan_khich | Lối ra kìa, cảm ơn ma nha! | mung_thang | Ra rồi! Lần sau ma ghé chơi!
+ket:vui | treu_choc | Trừ một ly, | mim_cuoi | phần ly kia em mời con ma.
+
+# 011 | Trạm vũ trụ hết xăng | vu_tru | 10 | 28 > 31
+loai: XUỐNG XE ĐẨY BỘ
+twist: Nút khởi động tàu hóa ra là nút xả rác.
+bd | dac_y | Phi hành gia trà sữa báo cáo, sẵn sàng! | phan_khich | Ba, hai, một!
+canh | phan_khich | Không trọng lượng nha, khỏi cần ăn kiêng! | cuoi_lon | Bơi giữa trời luôn nè!
+dien:bi | cang_thang | Cửa an ninh bắn tia, canh nhịp nha. | treu_choc | Bi quẹt thẻ bằng cái mông!
+mua | hoang_hot | Mưa sao băng, mà sao nhắm em hoài vậy! | phan_khich | Né bằng kỹ năng, không phải hên!
+bat | phan_khich | Trọng lực yếu, bật nhẹ thôi! | ha_mieng | Nhẹ của em là ra tới sao Hỏa hả?
+quai | ngac_nhien | Có người ngoài hành tinh xin đi nhờ! | hoang_hot | Nó xin đi nhờ trong bụng nó!
+cua:dung | hoi_hop | Nút đỏ hay nút xanh để về nhà? | dac_y | Xanh. Em thông minh đột xuất.
+gach | cang_thang | Hành lang tróc từng miếng kìa! | hoang_hot | Thợ bảo trì đâu rồi trời!
+gia:VỀ NHÀ | phan_khich | Khoang về nhà đây rồi, bấm nút! | bat_luc | Nút xả rác. Em là rác.
+ket:buon | that_vong | Trôi ngoài vũ trụ mà nợ vẫn theo, | bat_luc | ba mươi mốt ly.
+
+# 012 | Đảo dừa nổi giận | bien | 02 | 31 > 30
+loai: DỪA CŨNG BIẾT GIẬN
+twist: Muốn qua đảo phải xin lỗi trái dừa bị đá ở đầu tập.
+bd | phan_khich | Ra biển thôi, kem chống nắng đủ rồi! | treu_choc | Đá trái dừa cái chơi!
+mua | ngac_nhien | Ủa, dừa rụng đúng chỗ em đứng hoài? | hoang_hot | Nó giận thiệt rồi!
+nhay:3 | tap_trung | Nhảy qua mấy cái phao, đừng ướt váy. | dac_y | Khô ráo, sang chảnh.
+truot:teo | phan_khich | Cầu tuột nước, hai tay giơ lên! | cuoi_lon | Tèo giơ luôn hai chân!
+bong | ngac_nhien | Trái dừa bự nhất đảo kìa! | so_hai | Dừa ơi, chị đá nhẹ thôi mà!
+dang:bi | hoang_hot | Nước lên, nước lên! Leo lẹ! | cang_thang | Bi ơi, giờ này đừng có tắm!
+cua:sai | kho_hieu | Hai cái chòi, chòi nào bán nước? | gian_doi | Chòi này bán đấm!
+den | bat_luc | Thôi em đứng im, em xin lỗi dừa. | mim_cuoi | Nó gật đầu kìa, hết giận rồi!
+dich | phan_khich | Dừa tránh đường cho mình qua nè! | mung_thang | Làm hòa xong là thắng liền!
+ket:vui | dac_y | Còn ba mươi ly | treu_choc | đổi qua nước dừa được không?
+
+# 013 | Dung nham dâng tới mông | dung_nham | 01 | 30 > 33
+loai: NÓNG QUÁ TRỜI
+twist: Leo hết tầng cao nhất mới biết thang máy ở ngay cửa.
+bd | cang_thang | Hôm nay dung nham dâng, không có giờ nghỉ! | tap_trung | Leo!
+dang | hoang_hot | Nó lên tới gót giày em rồi! | cang_thang | Nhảy nữa đi, đừng đứng ngắm!
+bua | tap_trung | Mệt muốn xỉu mà còn búa! | phan_khich | Lách qua kẽ búa, đẹp!
+dang:teo | ngac_nhien | Khoan, nó dâng nữa hả? | treu_choc | Tèo ngồi nghỉ sai chỗ rồi!
+nhay:4 | cang_thang | Còn bốn bậc nữa, cố lên đôi giò! | bat_luc | Giò em xin nghỉ phép.
+thanh:bi | tap_trung | Thanh xoay tầng thượng, đúng lúc ghê. | cuoi_lon | Bi xuống bằng đường tắt!
+dang | so_hai | Lần thứ ba! Ai vặn nhỏ lửa giùm! | hoang_hot | Mông em ấm lên rồi đó!
+hop:bom | hoi_hop | Hộp cứu hộ, chắc có bình chữa cháy. | ha_mieng | Bom hả? Ai cứu kiểu này!
+rot | cang_thang | Chạy khỏi cục bom, lẹ lẹ! | tiec_nuoi | Chạy khỏi luôn cái nhà.
+ket:chi | kho_hieu | Ủa, kia là thang máy hả? | bat_luc | Ba mươi ba ly cho bài học này.
+
+# 014 | Ngày lạnh nhất năm | bang | 06 | 33 > 32
+loai: ĐÓNG BĂNG TẠI CHỖ
+twist: Đứng im vì đèn đỏ nên bị đóng băng thật, nhờ quái vật hà hơi mới tan.
+bd | binh_thuong | Lạnh cỡ này lời nói ra đóng thành đá luôn. | tap_trung | Chạy cho ấm!
+gach | cang_thang | Băng mỏng lắm, nghe rắc rắc chưa? | hoang_hot | Rắc là em, không phải băng!
+nhay:3 | tap_trung | Nhảy qua tảng băng trôi, tập trung. | dac_y | Chim cánh cụt phải gọi em bằng chị.
+den:bi | hoi_hop | Đèn đỏ giữa trời âm độ, ác quá. | cuoi_lon | Bi run quá nên bị loại!
+quai | ngac_nhien | Con gì lông xù to vậy? | phan_khich | Nó hà hơi ấm ghê, mà hôi!
+truot | phan_khich | Mượn con dốc này chuồn lẹ! | cuoi_lon | Nhanh hơn đi xe máy!
+mua:teo | ngac_nhien | Mưa đá cỡ trái banh luôn! | treu_choc | Tèo há miệng hứng, ai dạy vậy!
+cua:dung | hoi_hop | Cửa nào có máy sưởi? Cho em xin. | mim_cuoi | Ấm rồi, đúng cửa rồi!
+dich | phan_khich | Đích kìa, có ai pha trà nóng không! | mung_thang | Thắng rồi, tay đông cứng mà vẫn thắng!
+ket:vui | mim_cuoi | Trừ một ly, | treu_choc | ly nóng, đừng bỏ đá nha.
+
+# 015 | Nhà máy bánh kẹo | keo | 05 | 32 > 36
+loai: THÀNH KẸO LUÔN
+twist: Nhà máy gắn tem cho MC như một viên kẹo, hạn dùng đến hôm nay.
+bd | phan_khich | Xin việc ở nhà máy kẹo, lương trả bằng kẹo! | dac_y | Nhận luôn!
+bua:bi | tap_trung | Máy đập kẹo, đi đúng nhịp nha. | cuoi_lon | Bi dẹp lép như bánh tráng!
+dien | cang_thang | Máy quét sản phẩm lỗi kìa. | dac_y | Em không lỗi, em hàng tuyển!
+thanh | tap_trung | Cây đánh trứng quay, né cho khéo. | phan_khich | Tóc chưa dính miếng kem nào!
+bat:teo | phan_khich | Lên lò nướng bằng cái nệm này hả? | treu_choc | Tèo lên hơi lố, qua khu đóng gói rồi!
+mua | ngac_nhien | Xả kẹo! Xả kẹo giờ hành chính! | hoang_hot | Trúng đầu em, mà cũng hơi ngon!
+xu | mim_cuoi | Lương về rồi, lượm lẹ! | dac_y | Xu sô-cô-la cũng là tiền.
+gach | cang_thang | Băng chuyền hỏng, chạy ngược luôn! | hoang_hot | Nghỉ việc, em xin nghỉ việc!
+gia:XUẤT XƯỞNG | hoi_hop | Cửa xuất xưởng, ra là tự do! | that_vong | Họ dán tem em rồi bỏ thùng.
+ket:buon | bat_luc | Thử việc một ngày, | tiec_nuoi | lỗ bốn ly.
+
+# 016 | Giao trà sữa hỏa tốc | tra_sua | 02 | 36 > 34
+loai: GIAO TRỄ LÀ ĐỀN
+twist: Khách đặt hàng chính là Tèo, người bị loại từ đầu tập.
+bd | phan_khich | Em đi giao trà sữa để trừ nợ, hỏa tốc! | tap_trung | Bấm giờ!
+nhay:3 | tap_trung | Cầm ly phải nhảy êm, đừng sóng. | dac_y | Không đổ giọt nào, năm sao!
+den | cang_thang | Đèn đỏ! Giao gấp cũng phải dừng. | binh_thuong | Shipper gương mẫu là em đó.
+thanh:teo | tap_trung | Cái chắn tàu này quay ngang hả? | treu_choc | Tèo khỏi giao luôn rồi!
+truot | phan_khich | Đường tắt, đổ dốc cho lẹ! | hoang_hot | Giữ ly! Bỏ em được, đừng bỏ ly!
+bong:bi | hoang_hot | Trân châu của khách rớt ra rượt em! | cang_thang | Chạy trước đơn hàng của mình luôn!
+cua:sai | kho_hieu | Số nhà mờ quá, gõ đại một cửa. | gian_doi | Dạ xin lỗi, nhầm nhà!
+canh | phan_khich | Hết cách, giao bằng đường hàng không! | cuoi_lon | Khách ơi ra ban công nhận hàng!
+dich:NHÀ KHÁCH | phan_khich | Tới nhà khách rồi, còn ba giây! | ngac_nhien | Khách là Tèo hả? Nãy mới bay mà?
+ket:cuoi | cuoi_lon | Nó cho năm sao, | dac_y | trừ em hai ly.
+
+# 017 | Kẻ trộm bình hoa lam | su | 06 | 34 > 37
+loai: OAN QUÁ TRỜI
+twist: Camera cho thấy thủ phạm trộm bình là con vịt trong hộp.
+bd | cau_may | Mất cái bình cổ, ai cũng nhìn em là sao? | gian_doi | Để em đi bắt trộm!
+xu | tap_trung | Dấu vết đây, toàn xu rơi. | kho_hieu | Trộm gì mà làm rớt tiền hoài vậy?
+cua:dung:bi | hoi_hop | Hai phòng, trộm trốn phòng nào? | cuoi_lon | Bi mở trúng phòng có bẫy!
+dien | cang_thang | Hệ thống chống trộm bật lên rồi! | hoang_hot | Em là người tốt mà bắn em chi!
+bua:teo | tap_trung | Lối vô kho có ba cây búa. | treu_choc | Tèo ngất rồi, khỏi lấy lời khai!
+cau | hoi_hop | Rón rén qua xà nhà, suỵt. | cang_thang | Ai cười đó, lộ hết bây giờ!
+bong | ngac_nhien | Cái bình cổ kìa! Sao nó tự lăn? | hoang_hot | Nó rượt thám tử luôn!
+hop:vit | hoi_hop | Mở hộp này là biết trộm là ai. | ha_mieng | Con vịt? Mày trộm bình làm bồn tắm hả?
+rot | dac_y | Phá án xong, em đi ra cửa chính. | that_vong | Cửa chính chưa xây xong.
+ket:buon | bat_luc | Vịt được thả, | gian_doi | còn em thêm ba ly.
+
+# 018 | Võ đường tre xanh | rung_tre | 07 | 37 > 35
+loai: HỌC VÕ CẤP TỐC
+twist: Sư phụ bí ẩn cho đậu vì MC cúi chào đúng lúc búa bay qua đầu.
+bd | dac_y | Con tới xin học võ, học trong một phút thôi! | phan_khich | Khai chiêu!
+nhay:4 | tap_trung | Bài một, khinh công trên cọc tre. | dac_y | Con học từ trong phim đó sư phụ!
+bua:teo | cang_thang | Bài hai, né cọc gỗ. | cuoi_lon | Tèo đỡ bằng mặt, sai kỹ thuật!
+cau | hoi_hop | Bài ba, đứng tấn trên cây sào. | cang_thang | Tấn này gọi là tấn run.
+den:bi | binh_thuong | Bài bốn, ngồi thiền, cấm nhúc nhích. | treu_choc | Bi gãi mũi, rớt môn!
+quai | ngac_nhien | Bài năm là con gì vậy sư phụ? | hoang_hot | Chiêu cuối của con là chạy!
+thanh | tap_trung | Cây côn quay tới, cúi chào sư phụ! | phan_khich | Chào một cái mà né được luôn!
+bat | phan_khich | Tung cước đây, nhìn nha! | cuoi_lon | Lên thì đẹp, xuống chưa học!
+dich:TỐT NGHIỆP | phan_khich | Cổng tốt nghiệp kìa, con qua nha! | mung_thang | Đậu rồi! Đai hồng, tại hợp đồ!
+ket:vui | dac_y | Sư phụ xóa cho hai ly, | treu_choc | học phí tính sau.
+
+# 019 | Trạm gác cổng trời | tren_may | 09 | 35 > 38
+loai: QUÊN ĐEM VÉ
+twist: Vé vào cổng trời có dòng chữ nhỏ ở mặt sau, hết hạn hôm qua.
+bd | mim_cuoi | Em có vé lên trời nha, vé thiệt đàng hoàng! | phan_khich | Lên!
+canh | phan_khich | Dịch vụ đưa đón bằng bong bóng, xịn ghê! | mim_cuoi | Gió mát, không kẹt xe.
+mua:teo | ngac_nhien | Sao rớt như ai phủi bụi vậy? | cuoi_lon | Tèo ôm ngôi sao đi luôn!
+den | hoi_hop | Trạm soát vé, đứng im cho họ coi. | binh_thuong | Em cười giống hình trong vé mà.
+quai:bi | ngac_nhien | Chú bảo vệ cổng trời hơi bự nha. | hoang_hot | Chú ơi, vé em trong túi, từ từ!
+bat | cang_thang | Nhún qua hàng rào cho lẹ! | phan_khich | Trốn vé mà đẹp dữ!
+gach | hoang_hot | Mây tan từng cục kìa! | cang_thang | Chạy trước khi trời nắng!
+truot | phan_khich | Tuột cầu vồng vô thẳng cổng luôn! | cuoi_lon | Khách quý tới đây!
+gia:CỔNG VIP | dac_y | Cổng vip, đưa vé ra, xòe! | ngac_nhien | Hết hạn hôm qua? Sao chữ nhỏ vậy!
+ket:buon | bat_luc | Lên trời còn rớt, | that_vong | thêm ba ly tiền vé.
+
+# 020 | Đại hội thể thao | truong | 03 | 38 > 36
+loai: HUY CHƯƠNG GÌ KỲ
+twist: MC thắng vì mọi vận động viên khác đều tự loại mình.
+bd | phan_khich | Đại hội thể thao, em đại diện lớp lười! | dac_y | Vào vị trí!
+nhay:5 | tap_trung | Môn đầu, nhảy rào năm chặng. | phan_khich | Năm chặng, không rớt thanh nào!
+bong | ngac_nhien | Môn bóng lăn, mà bóng đuổi người hả? | hoang_hot | Trọng tài ơi, ai đặt luật vậy!
+bat:bi | phan_khich | Nhảy cao, lấy đà bằng nệm! | cuoi_lon | Bi nhảy cao nhất, mà ra khỏi sân!
+cau | tap_trung | Thăng bằng, giữ nụ cười cho ban giám khảo. | cang_thang | Cười mà chân run như cầy sấy.
+thanh:teo | tap_trung | Né thanh xoay, môn này em luyện rồi. | treu_choc | Tèo thì luyện môn bay!
+mua | ngac_nhien | Khán giả ném sách cổ vũ hả? | cau_may | Cổ vũ nhẹ tay thôi bà con!
+xu | phan_khich | Chạy nước rút, xu là điểm thưởng! | dac_y | Gom hết, không chừa ai!
+dich:VỀ NHẤT | phan_khich | Vạch đích đây, cả sân đứng dậy nào! | mung_thang | Huy chương vàng! Tại còn mình em!
+ket:mung | mung_thang | Bán huy chương | treu_choc | trừ được hai ly.
+
+# 021 | Xiên que bay | cho_dem | 04 | 36 > 40
+loai: CAY TỚI ÓC
+twist: Hộp kem giải cay hóa ra là kem mù tạt.
+bd | dac_y | Thử thách ăn cay cấp mười, chuyện nhỏ! | ha_mieng | Nước! Nước đâu!
+mua | hoang_hot | Ớt rơi hay lồng đèn rơi, em không thấy rõ! | cang_thang | Mắt em cay tới nỗi thấy hai mặt trăng!
+bua | tap_trung | Cối giã ớt kìa, đừng vô đó. | hoang_hot | Nó giã sát gót em!
+quai:teo | ngac_nhien | Trái ớt có chân rượt mình hả? | so_hai | Nó chọn Tèo vì Tèo nhạt!
+truot | phan_khich | Tuột máng nước cho hạ hỏa! | cuoi_lon | Mát được đúng hai giây!
+nhay:3 | tap_trung | Nhảy qua mấy chảo dầu, cẩn thận. | mim_cuoi | Chín tái, chưa chín hẳn.
+dien:bi | cang_thang | Lò nướng hồng ngoại, canh lúc nó nguội. | treu_choc | Bi lật mặt đều chưa?
+hop:kem | phan_khich | Kem! Cứu tinh của đời em! | gian_doi | Kem mù tạt! Ai chơi ác vậy!
+rot | hoang_hot | Chạy đi kiếm ly sữa, lẹ lẹ! | tiec_nuoi | Em chạy quên nhìn đường.
+ket:buon | bat_luc | Uống hết bốn ly sữa | that_vong | cộng luôn vô sổ.
+
+# 022 | Đêm hội bí ngô | nha_ma | 10 | 40 > 39
+loai: HÓA TRANG QUÁ GIỐNG
+twist: Con quái đứng nhì cuộc thi hóa trang là quái thật.
+bd | phan_khich | Thi hóa trang, em vô vai công chúa nợ nần! | dac_y | Khỏi hóa trang luôn!
+den:teo | hoi_hop | Phần thi tượng sáp, không ai nhúc nhích. | treu_choc | Tượng Tèo biết ngứa kìa!
+bong | ngac_nhien | Trái bí ngô này trang trí kỹ ghê. | hoang_hot | Nó lăn theo em, mắt còn sáng nữa!
+cua:sai | hoi_hop | Cho kẹo hay bị ghẹo? Gõ cửa nè. | gian_doi | Họ chọn ghẹo!
+quai | mim_cuoi | Bộ đồ quái vật này may ở đâu đẹp vậy? | ha_mieng | Khoan. Không thấy khóa kéo.
+nhay:3 | hoang_hot | Đồ thiệt! Con quái thiệt! Nhảy! | cang_thang | Nó còn vỗ tay cho em nữa!
+cau:bi | cang_thang | Qua cầu lẹ, đừng nhìn đèn bí ngô. | cuoi_lon | Bi chào cái đèn nên té!
+xu | phan_khich | Kẹo với xu rơi đầy sân! | mim_cuoi | Lượm trước, sợ sau.
+dich:SÂN KHẤU | phan_khich | Lên nhận giải đây, tránh đường! | mung_thang | Giải nhất! Con quái được giải nhì!
+ket:vui | treu_choc | Bớt một ly, | cuoi_lon | nhường con quái ly lớn.
+
+# 023 | Siêu thị không người | vu_tru | 03 | 39 > 42
+loai: MUA HÀNG NGOÀI KHÔNG GIAN
+twist: Máy tính tiền tự động tính tiền theo số bước chân.
+bd | binh_thuong | Siêu thị ngoài vũ trụ, mở cửa xuyên thiên hà. | phan_khich | Vô mua mắm!
+xu | phan_khich | Xu giảm giá trôi lơ lửng kìa! | dac_y | Gom phiếu là nghề của em.
+thanh | tap_trung | Cửa xoay mà xoay kiểu này hả? | cau_may | Siêu thị gì như máy giặt!
+hop:chuoi | hoi_hop | Hàng khuyến mãi bí mật, khui! | kho_hieu | Một trái chuối. Giá bằng cái tàu.
+canh | ngac_nhien | Xe đẩy biết bay hả trời? | cuoi_lon | Khỏi sợ kẹt lối đi!
+dien:bi | cang_thang | Cổng chống trộm, em chưa lấy gì hết nha! | treu_choc | Bi nhét chuối trong áo!
+mua:teo | ngac_nhien | Hàng trên kệ rơi xuống rồi! | cuoi_lon | Tèo được giao hàng tận đầu!
+gach | cang_thang | Lối ra rớt từng viên kìa! | hoang_hot | Giữ trái chuối, nó mắc lắm!
+gia:THU NGÂN | dac_y | Tới quầy thu ngân, em có phiếu! | ha_mieng | Tính tiền theo bước chân hả?
+ket:buon | bat_luc | Biết vậy em lăn, | that_vong | thêm ba ly.
+
+# 024 | Kho báu cướp biển | bien | 02 | 42 > 40
+loai: RƯƠNG BÁU KÊU QUẠC
+twist: Kho báu là con vịt cao su, nhưng vịt ngậm tờ giấy giảm nợ.
+bd | dac_y | Thuyền trưởng trà sữa đi tìm kho báu đây! | phan_khich | Nhổ neo!
+nhay:3 | tap_trung | Nhảy qua boong tàu, coi chừng cá mập. | mim_cuoi | Cá mập chê em nhiều nợ.
+cau:teo | hoi_hop | Đi trên ván, kiểu cướp biển đó. | treu_choc | Tèo diễn sâu quá, xuống biển thiệt!
+bong | ngac_nhien | Đại bác bắn trái dừa hả? | hoang_hot | Bắn dở mà lăn giỏi!
+dang | hoang_hot | Thủy triều lên, leo cột buồm! | cang_thang | Ướt giày rồi, giày mới!
+xu:gia | phan_khich | Xu vàng! Giàu rồi bà con ơi! | that_vong | Xu giấy. Cướp biển cũng nghèo.
+quai:bi | ngac_nhien | Con cua canh kho báu to dữ. | hoang_hot | Nó kẹp, nó kẹp, chạy ngang đi!
+hop:vit | hoi_hop | Rương báu đây rồi, mở ra là hết nợ! | kho_hieu | Con vịt cao su? Nó ngậm tờ gì kìa?
+dich | phan_khich | Giấy giảm nợ! Đem về đích lẹ! | mung_thang | Kho báu là tình bạn với con vịt!
+ket:vui | dac_y | Giảm được hai ly, | treu_choc | vịt giữ bản gốc.
+
+# 025 | Nửa đường rớt giày | dung_nham | 01 | 40 > 44
+loai: MẤT CHIẾC GIÀY
+twist: Quay lại nhặt chiếc giày thì rớt luôn người.
+bd | dac_y | Giày mới mua, hôm nay phải thắng cho xứng! | phan_khich | Xuất phát!
+bat | phan_khich | Thử độ nảy của giày nè! | cuoi_lon | Giày xịn, bay cao hơn hẳn!
+gach:bi | cang_thang | Chạy lẹ, nóng chân quá! | hoang_hot | Ơ, chiếc giày! Chiếc giày của em!
+bua | tiec_nuoi | Đi một chiếc thôi, cà nhắc cũng được. | cang_thang | Cà nhắc vậy mà né chuẩn nha!
+den | binh_thuong | Đèn đỏ, tranh thủ nhìn lại coi giày đâu. | tiec_nuoi | Nó nằm đó, nó đang nhìn em.
+thanh:teo | tap_trung | Tập trung, quên chiếc giày đi. | treu_choc | Tèo bay mà vẫn đủ hai chiếc!
+xu | mim_cuoi | Gom tiền mua đôi khác vậy. | tiec_nuoi | Mà đôi đó giảm giá mới mua được.
+quai | ngac_nhien | Con quái mang chiếc giày của em kìa! | gian_doi | Trả đây! Ủa khoan, nó rượt ngược!
+rot | phan_khich | Lấy được giày rồi, xỏ vô cái đã! | bat_luc | Cúi xuống là xuống luôn.
+ket:buon | tiec_nuoi | Được chiếc giày, | that_vong | mất bốn ly.
+
+# 026 | Người tuyết đòi nợ | bang | 09 | 44 > 41
+loai: CHỦ NỢ LẠNH LÙNG
+twist: Người tuyết chủ nợ tan chảy vì được mời uống đồ nóng.
+bd | so_hai | Chủ nợ hôm nay là người tuyết, nói chuyện lạnh lắm. | cang_thang | Trốn!
+truot | phan_khich | Tuột xuống đây là nó không theo kịp! | dac_y | Người tuyết không có đầu gối mà!
+quai | ngac_nhien | Nó lăn xuống theo luôn hả? | hoang_hot | Dạ em trả, cuối tháng em trả!
+cua:dung:teo | hoi_hop | Trốn vô cửa nào đây? | cuoi_lon | Tèo trốn đúng nhà chủ nợ!
+nhay:4 | cang_thang | Nhảy qua hồ băng, khẽ thôi. | mim_cuoi | Không một tiếng động.
+den:bi | hoi_hop | Nó đang nhìn, giả làm cột đèn! | treu_choc | Cột đèn Bi biết chớp mắt!
+bong | hoang_hot | Nó ném cục tuyết bằng cái nhà! | so_hai | Lãi suất gì mà nặng vậy!
+hop:tra | phan_khich | Có ly trà nóng nè, mời chủ nợ uống! | ngac_nhien | Ổng tan rồi! Tan trong hạnh phúc!
+dich | dac_y | Vậy là mình đi qua thôi, nhẹ nhàng. | mung_thang | Thắng bằng lòng hiếu khách!
+ket:mung | phan_khich | Xóa ba ly, | tiec_nuoi | mùa đông sau ổng quay lại.
+
+# 027 | Tiệm bánh nổ tung | keo | 08 | 41 > 45
+loai: BÁNH NỞ QUÁ ĐÀ
+twist: Bột nở cho nhầm một ký thay vì một muỗng.
+bd | phan_khich | Lớp dạy làm bánh, công thức một muỗng bột nở! | kho_hieu | Hay một ký ta?
+dang | ngac_nhien | Bột nở lên kìa, sao lẹ vậy? | hoang_hot | Nó nuốt cái bếp rồi, leo!
+bat | cang_thang | Nhún trên ổ bánh mì cho lẹ! | phan_khich | Mềm, thơm, và đang đuổi theo em!
+mua:bi | hoang_hot | Nho khô rơi, trứng rơi, cái gì cũng rơi! | treu_choc | Bi thành nhân bánh luôn!
+thanh | tap_trung | Máy đánh kem còn đang chạy! | cau_may | Ai để số mười vậy!
+gach:teo | cang_thang | Sàn bánh quy, giòn lắm nha. | cuoi_lon | Tèo chấm sữa luôn rồi!
+dang | so_hai | Nó nở đợt hai! Một ký mà! | hoang_hot | Cả nhà có ai đói không, cứu!
+xu | bat_luc | Gom xu đền tiệm đây. | tiec_nuoi | Chừng này đền được cái vá.
+gia:LỐI THOÁT | phan_khich | Lối thoát hiểm kìa, chạy! | bat_luc | Lối đó ra cái khuôn bánh.
+ket:buon | that_vong | Đền bốn ly, | treu_choc | khuyến mãi cái bánh bằng cái nhà.
+
+# 028 | Thi uống nhanh nhất | tra_sua | 01 | 45 > 43
+loai: ỐNG HÚT BỰ NHẤT
+twist: Đối thủ chưa ai kịp uống vì mải cười ống hút bị ngược.
+bd | dac_y | Thi chạy tới ly trà sữa, ai tới trước uống trước! | phan_khich | Của em!
+nhay:3 | tap_trung | Trân châu nổi, nhảy lên từng viên. | mim_cuoi | Dẻo mà chắc, hàng ngon.
+bua:bi | tap_trung | Ba cái nắp đập lên đập xuống. | cuoi_lon | Bi bị dán màng rồi!
+canh | phan_khich | Ống hút thổi ngược, bay luôn! | cuoi_lon | Ai đang thổi đó, thổi nữa đi!
+den | hoi_hop | Trọng tài thổi còi, đứng im hết. | binh_thuong | Ly kia cũng đứng im, chờ em đó.
+bong:teo | ngac_nhien | Ủa, ai cắn rồi nhả ra viên bự vậy? | hoang_hot | Dính nước miếng nữa, chạy!
+cau | hoi_hop | Ống hút bắc cầu, trơn quá. | cang_thang | Uống chưa được mà muốn té vô ly!
+dien | cang_thang | Chặng cuối có tia, căng dữ. | phan_khich | Lách qua, váy không cháy!
+dich:LY KHỔNG LỒ | phan_khich | Ly khổng lồ kìa, em tới đây! | mung_thang | Hạng nhất, được uống trước!
+ket:cuoi | kho_hieu | Hút hoài không lên, | cuoi_lon | ống hút em cắm ngược.
+
+# 029 | Một mét vuông mười cái bẫy | su | 05 | 43 > 47
+loai: TIN NGƯỜI LÀ DỞ
+twist: Biển chỉ dẫn ghi lối an toàn đều do Bi viết bậy.
+bd | mim_cuoi | Có biển ghi lối an toàn nè, yên tâm đi theo! | binh_thuong | Theo biển!
+rot | dac_y | Biển ghi bước tới, đất rất cứng. | gian_doi | Cứng chỗ nào!
+cua:sai | kho_hieu | Biển ghi cửa này có bánh. | cau_may | Bánh bao sắt hả!
+xu:gia | hoi_hop | Biển ghi xu thật một trăm phần trăm. | gian_doi | Ai viết mấy cái biển này!
+thanh | cang_thang | Không tin nữa, né bằng mắt mình. | phan_khich | Thấy chưa, tin bản thân là sống!
+mua:teo | ngac_nhien | Biển ghi trời nắng đẹp. | treu_choc | Tèo tin nên không đội nón!
+cau | tap_trung | Biển ghi cầu rộng ba mét. | cang_thang | Ba gang thì có!
+bong:bi | gian_doi | A, thằng Bi cầm bút lông kìa! | cuoi_lon | Quả báo lăn tới rồi nha Bi!
+gia:ĐÍCH THẬT NÈ | cau_may | Lại biển. Chữ này không phải chữ Bi. | bat_luc | Chữ Tèo.
+ket:buon | bat_luc | Bốn ly này | gian_doi | hai đứa nó trả.
+
+# 030 | Gấu trúc mất ngủ | rung_tre | 07 | 47 > 45
+loai: SUỴT ĐỪNG ỒN
+twist: Cả bọn đi rón rén suốt tập rồi MC reo mừng đánh thức hết rừng.
+bd | binh_thuong | Suỵt, nói nhỏ thôi, rừng đang ngủ. | hoi_hop | Đi nhẹ.
+cau | hoi_hop | Cầu tre kêu cót két, nhón chân. | cang_thang | Ai đói bụng kêu rột rột vậy?
+nhay:3 | tap_trung | Đáp nhẹ như lông hồng nè. | mim_cuoi | Êm như ru.
+den:teo | hoi_hop | Con gấu trở mình, đứng im. | treu_choc | Tèo ngáy trước con gấu luôn!
+gach | cang_thang | Lá khô, giẫm là rộp rộp. | hoang_hot | Rộp to quá, chạy lẹ trong im lặng!
+hop:meo | kho_hieu | Cái hộp này kêu gừ gừ. | mim_cuoi | Con mèo. Suỵt, ngủ tiếp đi em.
+truot:bi | hoi_hop | Tuột xuống, cấm la nha. | cuoi_lon | Bi la bằng mắt kìa!
+bua | tap_trung | Ba cây cọc, đi sát bên phải. | dac_y | Không đụng cái nào, êm ru.
+dich | hoi_hop | Tới đích rồi, không ai thức hết. | mung_thang | Thắng rồi! Thắng rồi cả rừng ơi!
+ket:chi | ngac_nhien | Ủa, sao gấu nhìn em? | bat_luc | Trừ hai ly rồi chuồn.
+
+# 031 | Chuyến bay giá rẻ | tren_may | 09 | 45 > 48
+loai: GHẾ NGỒI TỰ TÚC
+twist: Vé giá rẻ chỉ bao gồm chiều bay lên.
+bd | phan_khich | Săn được vé máy bay không đồng, bà con ơi! | dac_y | Lên máy bay!
+canh:vay | ngac_nhien | Máy bay đâu? Chùm bong bóng hả? | bat_luc | Đúng là tiền nào của nấy.
+mua:bi | ngac_nhien | Suất ăn trên không thả từ trên xuống! | treu_choc | Bi ăn nguyên khay vô mặt!
+nhay:4 | tap_trung | Quá cảnh bốn đám mây, tự nhảy. | cau_may | Hành lý xách tay là cái thân em!
+dien | cang_thang | Cửa soi an ninh, tháo giày chưa? | phan_khich | Qua! Mà kêu bíp bíp là sao?
+quai | ngac_nhien | Tiếp viên trưởng nhìn hơi dữ. | hoang_hot | Em không mua hàng miễn thuế!
+bat:teo | cang_thang | Ghế phóng khẩn cấp đâu, nhún đại! | cuoi_lon | Tèo đổi hạng ghế lên sao luôn!
+truot | phan_khich | Cầu thoát hiểm nè, chắc hạ cánh rồi! | mim_cuoi | Êm, cho phi công năm sao.
+rot | kho_hieu | Ủa, sao chưa thấy mặt đất? | tiec_nuoi | Vé chỉ bao chiều lên.
+ket:buon | bat_luc | Chiều về tự túc, | that_vong | thêm ba ly phụ phí.
+
+# 032 | Ngày đầu đi dạy | truong | 07 | 48 > 46
+loai: CÔ GIÁO BẤT ĐẮC DĨ
+twist: Học trò ngoan nhất lớp là con quái vật.
+bd | dac_y | Hôm nay em làm cô giáo, cả lớp đứng! | cau_may | Không được chạy!
+mua | ngac_nhien | Ai ném sách đó, đứng dậy coi! | hoang_hot | Cả lớp đứng dậy ném luôn!
+den:bi | cau_may | Im lặng, nhìn lên bảng! | treu_choc | Bi nói chuyện riêng, mời ra ngoài!
+nhay:3 | tap_trung | Cô viết bài trên cao, phải leo sách. | mim_cuoi | Lâu lâu vận động cho giãn lưng.
+bong:teo | ngac_nhien | Trái địa cầu rớt khỏi bàn kìa! | hoang_hot | Cả thế giới rượt theo cô!
+cua:dung | hoi_hop | Phòng giáo viên là cửa nào ta? | mim_cuoi | Có máy lạnh, đúng rồi!
+quai | so_hai | Học sinh mới vô lớp, hơi cao. | ngac_nhien | Nó rượt theo để nộp bài tập!
+xu | phan_khich | Nó tặng cô điểm thưởng luôn! | mim_cuoi | Con ngoan nhất lớp đó.
+dich:HẾT GIỜ | phan_khich | Trống rồi, hết giờ, cô chạy trước! | mung_thang | Sống sót qua ngày đầu tiên!
+ket:vui | bat_luc | Lương trừ được hai ly, | treu_choc | mai xin nghỉ.
+
+# 033 | Ảo thuật gia chợ đêm | cho_dem | 04 | 46 > 50
+loai: BIẾN MẤT LUÔN
+twist: Trò biến mất thành công, nhưng thứ biến mất là cái sàn.
+bd | dac_y | Kính chào quý vị, em là ảo thuật gia trà sữa! | phan_khich | Úm ba la!
+hop:ga | dac_y | Cái hộp này trống trơn nha quý vị. | ngac_nhien | Có con gà thiệt kìa, em không biết luôn!
+thanh:bi | tap_trung | Đũa thần quay, mọi người lùi lại. | cuoi_lon | Biến! Bi biến mất rồi, hay chưa!
+den | hoi_hop | Trò tiếp theo, thôi miên đèn đỏ. | treu_choc | Nhìn vô mắt em, xanh đi, xanh đi.
+canh | phan_khich | Trò bay lên không dây! | mim_cuoi | Đừng ai nhìn lên mấy trái bóng nha.
+bua:teo | cang_thang | Trò cưa đôi người, cần một bạn. | treu_choc | Tèo tình nguyện mà không biết!
+xu | phan_khich | Khán giả thưởng xu kìa! | dac_y | Cảm ơn, cảm ơn, ném nhẹ thôi.
+quai | ngac_nhien | Ủa, em đâu có gọi con này ra? | hoang_hot | Chui vô nón lại giùm em!
+rot | dac_y | Trò cuối, em sẽ biến mất, ba, hai! | bat_luc | Cái sàn biến mất trước.
+ket:buon | treu_choc | Bồi thường sân khấu | that_vong | thêm bốn ly, tròn năm chục.
+
+# 034 | Ma xin việc | nha_ma | 10 | 50 > 47
+loai: HỒ SƠ XIN HÙ
+twist: MC chấm thi hù ma, và ứng viên đáng sợ nhất là tờ hóa đơn.
+bd | binh_thuong | Em phỏng vấn ma, ai hù em sợ thì được nhận. | dac_y | Mời ứng viên một!
+quai | binh_thuong | Ứng viên một, răng hơi nhiều. | hoang_hot | Được, được, nhận, đừng lại gần!
+mua:bi | kho_hieu | Ứng viên hai là mưa bí ngô hả? | treu_choc | Chỉ hù được mình Bi thôi!
+cua:sai | hoi_hop | Ứng viên ba nấp sau cửa. | gian_doi | Phỏng vấn chứ không phải đấu võ!
+gach | cang_thang | Ứng viên bốn, cái sàn biết rớt. | hoang_hot | Có năng lực, rất có năng lực!
+den:teo | hoi_hop | Ứng viên năm tắt đèn hết luôn. | cuoi_lon | Tèo tự sợ tiếng mình!
+bong | ngac_nhien | Còn trái bí này nộp hồ sơ trễ. | so_hai | Trễ mà chạy lẹ dữ!
+hop:giay | hoi_hop | Ứng viên cuối chỉ gửi một cái hộp. | so_hai | Hóa đơn trà sữa! Sợ nhất, nhận luôn!
+dich | phan_khich | Tuyển xong, cô chủ đi về! | mung_thang | Công ty ma chính thức mở cửa!
+ket:cuoi | dac_y | Nhân viên góp lại | mim_cuoi | trả giùm em ba ly.
+
+# 035 | Lạc đường về sao Hỏa | vu_tru | 08 | 47 > 51
+loai: BẢN ĐỒ LỘN NGƯỢC
+twist: Cầm bản đồ ngược nên đi đúng một vòng về chỗ cũ.
+bd | dac_y | Có bản đồ sao rồi, khỏi lạc nha! | tap_trung | Rẽ trái!
+nhay:3 | tap_trung | Qua ba thiên thạch là tới trạm xăng. | kho_hieu | Trạm xăng đâu? Có cục đá không.
+bat | phan_khich | Chắc ở trên kia, bật lên coi! | kho_hieu | Trên này cũng không có.
+mua:teo | hoang_hot | Bản đồ đâu có ghi mưa sao băng! | treu_choc | Tèo bị sao chiếu mạng!
+cua:sai | kho_hieu | Bản đồ nói cửa bên này. | gian_doi | Bản đồ muốn hại em!
+canh | binh_thuong | Thôi thả trôi, tới đâu thì tới. | mim_cuoi | Cảnh đẹp thiệt, lạc cũng đáng.
+dien:bi | cang_thang | Trạm kiểm soát, xin hỏi đường chút. | cuoi_lon | Họ trả lời bằng cách bắn Bi!
+quai | ngac_nhien | Hỏi bạn xanh kia coi có biết không. | hoang_hot | Bạn chỉ vô miệng bạn!
+gia:SAO HỎA | phan_khich | Sao Hỏa kìa, đúng đường rồi! | that_vong | Cái bảng quảng cáo sao Hỏa.
+ket:chi | ngac_nhien | Ủa, em cầm bản đồ ngược hả? | bat_luc | Năm mươi mốt ly, xuôi hay ngược cũng vậy.
+
+# 036 | Lướt sóng bằng dép | bien | 02 | 51 > 49
+loai: VÁN LƯỚT HẾT TIỀN THUÊ
+twist: Con sóng lớn nhất lại đưa MC về đích trước cả ca nô.
+bd | phan_khich | Hết tiền thuê ván, em lướt bằng dép! | dac_y | Dép tổ ong nha!
+truot | phan_khich | Sóng đầu tiên, đứng lên nào! | cuoi_lon | Ngồi cũng tính là lướt!
+dang:teo | ngac_nhien | Sóng gì cao hơn nhà em vậy! | treu_choc | Tèo uống giùm bớt nước đi!
+nhay:3 | tap_trung | Nhảy qua ba cái phao, giữ dép. | dac_y | Dép còn nguyên, đẳng cấp.
+bong | ngac_nhien | Banh bãi biển ai bơm căng quá vậy? | hoang_hot | Né ra, nó không có thắng!
+cau | hoi_hop | Cầu cảng còn một tấm ván. | cang_thang | Trơn như da cá luôn!
+thanh:bi | tap_trung | Mái chèo quay vòng, cúi xuống. | cuoi_lon | Bi được chèo ra khơi rồi!
+bat | phan_khich | Sóng lớn nhất nè, lên luôn! | phan_khich | Bay qua đầu ca nô luôn bà con!
+dich | phan_khich | Sóng đẩy thẳng vô đích kìa! | mung_thang | Dép thắng ca nô! Đặt tượng cho đôi dép!
+ket:mung | dac_y | Trừ hai ly, | treu_choc | dép không bán.
+
+# 037 | Tầng hầm số không | dung_nham | 01 | 49 > 53
+loai: THANG MÁY ĐI NGANG
+twist: Nút thoát hiểm dẫn tới phòng tập của bẫy.
+bd | cang_thang | Tầng hầm này không có trong bản đồ nha. | hoi_hop | Xuống coi thử.
+dien | cang_thang | Hành lang tia đỏ, hít vô thật sâu. | phan_khich | Ra rồi! Thở được rồi!
+cua:dung:bi | hoi_hop | Cửa một có tiếng gầm, cửa hai im re. | treu_choc | Bi tò mò nên chọn cửa gầm!
+bua | tap_trung | Mấy cây búa này đang khởi động kìa. | kho_hieu | Ủa, bẫy cũng tập thể dục hả?
+gach:teo | cang_thang | Sàn đang tập rớt, chạy giùm nó! | cuoi_lon | Tèo làm bao cát cho nó tập!
+bong | ngac_nhien | Cục đá kia đang tập lăn hả? | hoang_hot | Đừng lấy em làm mốc đích!
+nhay:3 | cang_thang | Nhảy khỏi phòng gym này lẹ! | bat_luc | Em ghét tập thể dục từ nhỏ.
+xu | mim_cuoi | Ít ra có xu, chắc phí hội viên. | dac_y | Em hoàn phí cho mình.
+gia:THOÁT HIỂM | phan_khich | Nút thoát hiểm, xanh lè kìa! | that_vong | Thoát hiểm của cái bẫy, không phải của em.
+ket:buon | bat_luc | Thẻ hội viên | that_vong | bốn ly một tháng.
+
+# 038 | Cuộc đua xe trượt | bang | 06 | 53 > 50
+loai: PHANH ĐÂU RỒI
+twist: Xe trượt không có phanh nên về nhất luôn ba vòng.
+bd | phan_khich | Đua xe trượt tuyết, em số một, mà chưa có phanh! | hoang_hot | Chưa có phanh hả!
+truot:teo | phan_khich | Khúc cua đầu, nghiêng người! | cuoi_lon | Tèo nghiêng lố!
+nhay:3 | cang_thang | Xe bay qua ba mô tuyết! | phan_khich | Đáp êm, tài xế chuẩn!
+truot | hoang_hot | Dốc nữa hả? Ai thiết kế đường đua vậy! | cang_thang | Ôm cua, ôm cua, ôm luôn cái cây!
+bong:bi | ngac_nhien | Xe sau vượt lên, mà là cục tuyết! | hoang_hot | Nó có bằng lái không vậy!
+den | cau_may | Đèn đỏ giữa đường đua, vô lý! | hoi_hop | Cả trường đua đứng hình.
+bat | phan_khich | Mô nhảy cuối, nhắm mắt lại! | cuoi_lon | Mở mắt ra thấy mây!
+mua | ngac_nhien | Khán giả ném bông tuyết chúc mừng! | cau_may | Bông gì mà cứng như đá!
+dich:VỀ ĐÍCH | phan_khich | Đích kìa, làm sao dừng đây! | mung_thang | Nhất rồi! Mà xe vẫn đang chạy!
+ket:cuoi | cuoi_lon | Giải thưởng ba ly, | bat_luc | phanh bán riêng.
+
+# 039 | Kẹo cao su dính | keo | 05 | 50 > 54
+loai: DÍNH RỒI KHỎI GỠ
+twist: Cục kẹo cao su khổng lồ cuối cùng thổi MC bay đi mất.
+bd | cau_may | Ai nhả kẹo cao su giữa đường vậy trời! | gian_doi | Bước thấy ghét!
+gach | cang_thang | Gạch dính, nhấc chân không nổi! | hoang_hot | Nó rớt mà còn kéo dép em theo!
+cau:teo | hoi_hop | Sợi kẹo căng ngang, đi được không ta? | treu_choc | Tèo thành nhân kẹo kéo!
+bat | phan_khich | Nệm kẹo nè, nhún thử! | bat_luc | Lên được, mà kẹo lên theo.
+bong:bi | ngac_nhien | Cục kẹo ai nhai rồi vo tròn vậy? | so_hai | Nó gom người nữa kìa, chạy!
+thanh | tap_trung | Cây que quay, dính nữa là xong. | phan_khich | Lách được, tóc còn nguyên!
+cua:sai | hoi_hop | Kiếm cửa nào bán nước rửa. | gian_doi | Cửa này bán cú đấm vị bạc hà!
+dang | hoang_hot | Kẹo chảy lên kìa, leo lẹ! | cang_thang | Mỗi bước nặng thêm nửa ký!
+canh | ngac_nhien | Ủa, ai thổi bong bóng kẹo to vậy? | ha_mieng | Nó đưa em đi đâu vậy trời!
+rot | so_hai | Đừng nổ, đừng nổ nha bóng. | tiec_nuoi | Nổ đúng lúc em xin.
+ket:buon | bat_luc | Bốn ly, | gian_doi | gỡ tóc tính riêng.
+
+# 040 | Học pha trà sữa | tra_sua | 03 | 54 > 51
+loai: CÔNG THỨC THẤT TRUYỀN
+twist: Công thức bí truyền chỉ có một dòng, đừng cho Bi pha.
+bd | dac_y | Tự pha trà sữa trả nợ, thông minh chưa! | phan_khich | Vô bếp!
+xu | tap_trung | Bước một, lượm đường viên. | mim_cuoi | Ngọt vừa, đừng có tham.
+thanh | tap_trung | Bước hai, lắc trà cho đều. | cau_may | Lắc trà chứ ai lắc em!
+mua:teo | ngac_nhien | Bước ba, cho trân châu vô. | cuoi_lon | Cho vô ly chứ không phải vô Tèo!
+dang | hoang_hot | Nước sôi rồi, trào kìa! | cang_thang | Tắt bếp, ai tắt bếp đi!
+truot:bi | phan_khich | Rót xuống ly nè, chảy êm ghê! | treu_choc | Bi rót luôn chính mình!
+dien | cang_thang | Máy dán nắp, tay để xa ra. | phan_khich | Dán xong, đẹp như ngoài tiệm!
+hop:giay | hoi_hop | Hộp công thức bí truyền đây. | kho_hieu | Có một dòng, đừng cho Bi pha.
+dich:MỞ QUÁN | phan_khich | Mở hàng, mời cả phòng uống thử! | mung_thang | Bán được ba ly rồi!
+ket:vui | dac_y | Trừ ba ly, | treu_choc | một ly Bi uống lén.
+
+# 041 | Cái bình biết nói | su | 06 | 51 > 55
+loai: BÌNH THẦN NHÂY
+twist: Thần trong bình cho ba điều ước nhưng hiểu sai cả ba.
+bd | phan_khich | Chà cái bình này, ra ông thần cho ba điều ước! | dac_y | Trúng mánh rồi!
+mua | dac_y | Ước một, cho con thật nhiều bình quý! | hoang_hot | Ý con là để bàn, không phải đội đầu!
+canh | cau_may | Ước hai, cho con đi nhẹ nhàng thôi. | bat_luc | Nhẹ quá, bay luôn rồi thần ơi!
+nhay:3 | tap_trung | Khoan ước nữa, nhảy cái đã. | mim_cuoi | Tự thân vận động là chắc nhất.
+quai:teo | ngac_nhien | Con này là điều ước của ai? | cuoi_lon | Tèo ước có bạn mới nè!
+bua | cang_thang | Bi ước được búa xua luôn hả! | gian_doi | Búa xua không phải ba cây búa!
+cua:dung:bi | hoi_hop | Cửa nào có thần đang ngủ? | treu_choc | Bi đánh thức ổng rồi!
+cau | hoi_hop | Đi khẽ qua kệ bình nha. | cang_thang | Lỡ bể thêm ông thần nữa là chết.
+gia:HẾT NỢ | phan_khich | Ước ba, cho con hết nợ! Cổng hiện ra kìa! | that_vong | Hết chỗ đứng chứ hết nợ gì.
+ket:buon | bat_luc | Thần tính phí ước, | gian_doi | bốn ly.
+
+# 042 | Ninja đi trễ | rung_tre | 01 | 55 > 52
+loai: KHÔNG AI THẤY EM
+twist: MC tàng hình giỏi tới mức ban giám khảo quên chấm điểm.
+bd | hoi_hop | Kỳ thi ninja, em tới trễ, lẻn vô nha. | tap_trung | Không ai thấy!
+den:bi | hoi_hop | Chiêu đầu, hóa thành khúc gỗ. | treu_choc | Khúc gỗ Bi biết cười!
+nhay:4 | tap_trung | Chiêu hai, phi thân trên ngọn tre. | dac_y | Gió còn không hay em đi qua.
+dien | cang_thang | Dây bẫy đỏ, uốn người qua. | phan_khich | Mềm như bún, không chạm sợi nào!
+bua:teo | tap_trung | Chiêu ba, né ám khí. | cuoi_lon | Tèo bắt ám khí bằng trán!
+truot | phan_khich | Rút lui bằng đường trượt bí mật! | cuoi_lon | Ninja không được la, mà vui quá!
+quai | so_hai | Trưởng làng ninja hơi có nanh. | hoang_hot | Khói đâu, ném khói, em quên mua khói!
+hop:chuoi | kho_hieu | Cuộn bí kíp trong hộp này nè. | cuoi_lon | Trái chuối! Chiêu vỏ chuối hả thầy?
+dich | dac_y | Tới đích mà chưa ai phát hiện! | mung_thang | Đậu thủ khoa tàng hình!
+ket:chi | kho_hieu | Mà sao không ai phát bằng? | bat_luc | Họ không thấy em thiệt. Thôi, trừ ba ly.
+
+# 043 | Mùa sao rụng | tren_may | 07 | 52 > 56
+loai: ƯỚC NHẦM NGÔI SAO
+twist: Ngôi sao cuối là ngôi sao đánh giá, và nó chỉ cho một sao.
+bd | mim_cuoi | Đêm nay sao rụng, ai hốt đủ thì hết nợ! | phan_khich | Hốt!
+mua | phan_khich | Rụng rồi, rụng rồi, đưa áo hứng! | hoang_hot | Nặng vậy trời, sao làm bằng sắt hả!
+bat:bi | phan_khich | Nhảy lên bắt ngôi sáng nhất! | cuoi_lon | Bi bắt được sao, sao bắt luôn Bi!
+xu | tap_trung | Bụi sao cũng lượm, không chê. | dac_y | Góp gió thành bão, góp bụi thành ly.
+gach | cang_thang | Mây rã rồi, chạy trước đã! | hoang_hot | Giữ túi sao, rớt mất hai cục!
+thanh:teo | tap_trung | Cây chổi quét sao quay kìa. | treu_choc | Tèo bị quét vô ngân hà!
+truot | phan_khich | Dải ngân hà tuột được luôn! | cuoi_lon | Sữa thiệt không ta, liếm thử coi!
+nhay:3 | tap_trung | Còn ba đám mây tới ngôi sao lớn. | phan_khich | Tới rồi, nó sáng quá!
+gia:NGÔI SAO ƯỚC | phan_khich | Sao ơi, cho em hết nợ! | that_vong | Nó cho em một sao, chê thái độ.
+ket:buon | bat_luc | Một sao, | that_vong | cộng bốn ly.
+
+# 044 | Căn tin giờ ra chơi | truong | 02 | 56 > 53
+loai: CÒN MỘT Ổ CUỐI
+twist: Ổ bánh mì cuối cùng thuộc về con mèo của cô căn tin.
+bd | phan_khich | Trống ra chơi, còn đúng một ổ bánh mì! | cang_thang | Chạy!
+nhay:3 | tap_trung | Nhảy qua ba dãy bàn cho lẹ. | dac_y | Kỷ lục trường là em giữ.
+den:teo | cau_may | Giám thị! Đi bộ, đi bộ tự nhiên. | treu_choc | Tèo đi bộ tay chân cùng bên!
+quai | ngac_nhien | Anh lớp trên cũng đói kìa! | hoang_hot | Ảnh không cần bánh mì, ảnh nhìn em!
+cua:dung | hoi_hop | Lối tắt qua nhà xe là cửa nào? | phan_khich | Chuẩn, rút ngắn nửa đường!
+mua | ngac_nhien | Ai thả sách từ lầu hai! | cau_may | Đọc xong rồi hãy thả chứ!
+bong:bi | ngac_nhien | Trái banh đội tuyển trường sút lố! | cuoi_lon | Bi đỡ bằng cả thân người!
+cau | cang_thang | Lan can này đi được, mà đừng bắt chước nha! | hoi_hop | Trong game thôi, ngoài đời đi cầu thang.
+dich:CĂN TIN | phan_khich | Căn tin kìa, cô ơi để lại cho con! | mung_thang | Kịp rồi! Ổ cuối của em!
+ket:cuoi | ngac_nhien | Ủa, con mèo cắn trước rồi? | cuoi_lon | Cô thương, trừ cho ba ly.
+
+# 045 | Đường dây nóng đòi nợ | cho_dem | 10 | 53 > 58
+loai: ALO EM ĐANG CHẠY
+twist: Cuộc gọi đòi nợ liên tục tới từ số của chính MC hẹn giờ.
+bd | so_hai | Điện thoại reo hoài, chắc chủ nợ gọi. | cang_thang | Chạy cái đã!
+thanh | hoang_hot | Alo, dạ em đang né thanh xoay ạ! | phan_khich | Dạ né được rồi, hẹn gọi lại sau!
+bong | hoang_hot | Alo, dạ lồng đèn đang rượt em! | so_hai | Dạ không, em không bịa!
+dien:teo | cang_thang | Lại reo, đang né tia mà trời! | treu_choc | Tèo nghe máy giùm đi, ủa bay rồi!
+nhay:3 | tap_trung | Nhảy mà cũng rung trong túi. | cau_may | Rung theo nhịp nhảy luôn mới ghê!
+den:bi | hoi_hop | Đứng im, đừng nghe máy. | cuoi_lon | Chuông Bi kêu! Nhạc gì sến vậy!
+quai | so_hai | Chủ nợ tới tận nơi rồi hả! | hoang_hot | Anh ơi, tháng này em kẹt!
+hop:giay | kho_hieu | Ảnh để lại hộp giấy gì kìa. | ngac_nhien | Sổ nợ bản in màu, sang dữ!
+rot | gian_doi | Coi ai gọi mà lì vậy, số em hả? | bat_luc | Báo thức! Em tự nhắc nợ mình.
+ket:buon | that_vong | Phí dọa chính mình, | bat_luc | năm ly.
+
+# 046 | Vệ sĩ của con ma | nha_ma | 04 | 58 > 54
+loai: MA SỢ BÓNG TỐI
+twist: Con ma thuê vệ sĩ vì sợ bóng tối, và trả lương rất cao.
+bd | dac_y | Ma thuê em làm vệ sĩ, nó sợ bóng tối! | phan_khich | Theo chị!
+cau | tap_trung | Chị đi trước dò đường cho. | hoi_hop | Đừng bấu áo chị, rách bây giờ.
+mua:bi | ngac_nhien | Bí ngô rơi, núp sau lưng chị! | treu_choc | Bi núp sau lưng ma luôn!
+bua | tap_trung | Ba cây búa, nhắm mắt chị dắt qua. | dac_y | Xong, mở mắt ra đi em.
+quai:teo | ngac_nhien | Ai rượt thân chủ của chị đó! | hoang_hot | To quá, vệ sĩ cũng chạy!
+thanh | cang_thang | Cúi xuống, ma không cần cúi, quên! | cuoi_lon | Nó xuyên qua luôn, khỏe ghê!
+den | hoi_hop | Tắt đèn rồi, nắm tay chị, đứng im. | mim_cuoi | Nó ngủ gật trên vai em luôn.
+truot | phan_khich | Lối này về nhà em nó nè! | cuoi_lon | Ma cười kìa, lần đầu thấy!
+dich:NHÀ MA | phan_khich | Tới nhà rồi, bàn giao nguyên vẹn! | mung_thang | Xong nhiệm vụ, lương bốn ly!
+ket:vui | mim_cuoi | Nó hẹn mai đi tiếp, | bat_luc | mà em cũng sợ tối.
+
+# 047 | Hành tinh cấm cười | vu_tru | 05 | 54 > 59
+loai: CƯỜI LÀ BỊ PHẠT
+twist: Cả tập nhịn cười thành công, rồi bật cười vì chính luật cấm cười.
+bd | binh_thuong | Hành tinh này cấm cười, mặt lạnh hết nha. | cau_may | Nghiêm túc.
+den | binh_thuong | Chào lính gác, mặt em bình thường. | cang_thang | Đừng nhìn Tèo, đừng nhìn Tèo.
+hop:vit | cau_may | Kiểm tra hành lý, cứ mở. | cang_thang | Con vịt. Em không cười. Em ổn.
+mua:teo | tap_trung | Sao băng thôi, chuyện thường. | cang_thang | Tèo bị trúng mông. Nhịn, nhịn.
+nhay:3 | tap_trung | Nhảy một cách trang nghiêm. | binh_thuong | Thưa quý vị, em đã nhảy.
+bat:bi | cau_may | Nệm nhún công vụ, xin phép. | cang_thang | Bi bay kêu cái tiếng đó. Nhịn nha.
+gach | cang_thang | Sàn sập đúng quy trình. | hoang_hot | Em la được chứ không được cười nha!
+bong | binh_thuong | Quả cầu này có giấy phép chưa? | hoang_hot | Nó có giấy phép lăn!
+gia:CỬA NGHIÊM TÚC | dac_y | Tới cửa rồi, không cười cái nào! | cuoi_lon | Cửa nghiêm túc! Đặt tên gì kỳ vậy!
+ket:cuoi | cuoi_lon | Phạt năm ly, | treu_choc | đáng, rất đáng.
+
+# 048 | Giải cứu chiếc phao vịt | bien | 08 | 59 > 55
+loai: PHAO ƠI ĐỪNG ĐI
+twist: Phao vịt trôi ra khơi không phải vì gió, nó đi thăm đàn vịt.
+bd | hoang_hot | Phao vịt của em trôi ra khơi rồi! | cang_thang | Đợi chị!
+nhay:4 | tap_trung | Nhảy theo mấy cục đá ngầm. | cang_thang | Nó nhìn lại em rồi trôi tiếp!
+bua:bi | tap_trung | Mỏ neo đong đưa, né nha. | cuoi_lon | Bi được neo lại bến!
+canh | phan_khich | Đuổi bằng đường không! | tiec_nuoi | Vịt ơi, về đi, chị bơm thêm hơi!
+dang:teo | hoang_hot | Nước dâng, nó trôi lẹ hơn nữa! | treu_choc | Tèo trôi cùng chiều, mà không cứu!
+quai | ngac_nhien | Con cua chặn đường, tránh ra! | gian_doi | Chị đang gấp việc gia đình!
+bat | phan_khich | Nhún một phát tới chỗ nó! | phan_khich | Thấy rồi, thấy cái mỏ cam rồi!
+hop:vit | hoi_hop | Nó chui vô đây nè, ra đi em. | mung_thang | Vịt của chị! Ủa, còn nguyên đàn nữa!
+dich | phan_khich | Cả đàn kéo em về bờ luôn! | mung_thang | Đi một con, về một đàn!
+ket:mung | dac_y | Cho thuê phao, | treu_choc | trừ liền bốn ly.
+
+# 049 | Một mình giữ sòng | dung_nham | 03 | 55 > 60
+loai: KHÔNG CÓ ĐỒNG ĐỘI
+twist: Hai đồng đội bị loại từ đầu, hóa ra đang ngồi ở quán chờ sẵn.
+bd | dac_y | Chặng áp chót, ba đứa mình sống chết có nhau! | phan_khich | Đi!
+thanh:bi | tap_trung | Khởi động nhẹ thôi, thanh xoay. | ngac_nhien | Ủa Bi, mới hai giây mà?
+bua:teo | cau_may | Còn hai đứa, đoàn kết nha Tèo. | bat_luc | Rồi, còn mình em với em.
+dang | cang_thang | Một mình cũng leo được, sợ gì. | hoang_hot | Sợ! Sợ chớ sao không!
+cua:sai | kho_hieu | Hỏi ý kiến đồng đội, à quên. | gian_doi | Đồng đội đâu, đỡ giùm một cú!
+bong | so_hai | Chạy một mình thấy đường dài ghê. | hoang_hot | Có cục đá này chịu đi cùng em thôi!
+gach | cang_thang | Ráng chút nữa, vì hai đứa nó! | hoang_hot | Trả thù cho đồng đội!
+cau | hoi_hop | Chặng cuối, tim đập như trống. | tap_trung | Bi, Tèo, nhìn chị nè!
+rot | phan_khich | Thấy quán rồi, thấy hai đứa nó vẫy tay kìa! | ha_mieng | Tụi nó ngồi uống trà sữa nãy giờ!
+ket:buon | gian_doi | Uống năm ly, | bat_luc | ghi tên em.
+
+# 050 | Ngày trả hết nợ | tra_sua | 09 | 60 > 0
+loai: HẾT NỢ THẬT RỒI
+twist: Trả hết sáu mươi ly xong, MC mời cả phòng và lại nợ từ đầu.
+bd | phan_khich | Tập năm mươi, hôm nay em trả hết sáu mươi ly! | tap_trung | Nghiêm túc đó!
+nhay:5 | tap_trung | Năm bậc, mỗi bậc mười ly. | phan_khich | Năm chục ly bay màu!
+bong | dac_y | Trân châu cũ, gặp lại nhau rồi. | cang_thang | Lần này em không sợ mày nữa!
+thanh:teo | tap_trung | Thanh xoay quen mặt, chào anh. | cuoi_lon | Tèo vẫn bị như ngày đầu!
+quai:bi | ngac_nhien | Con quái đem theo cây bút hả? | ngac_nhien | Nó xin chữ ký! Bi ký bằng mặt!
+gach | cang_thang | Gạch ơi, ráng thêm năm giây. | phan_khich | Qua rồi, chân còn đủ hai chiếc giày!
+canh | phan_khich | Bay qua chặng cuối luôn bà con! | mim_cuoi | Cảm ơn mấy trái bóng đi cùng em tới đây.
+dich:HẾT NỢ | hoi_hop | Cổng này ghi hết nợ. Em không dám tin. | mung_thang | Thật! Lần này thật rồi!
+hop:tra | phan_khich | Mở hộp ăn mừng nào cả nhà! | dac_y | Vui quá, hôm nay em bao cả phòng!
+ket:chi | ngac_nhien | Ủa, ai tính tiền? | bat_luc | Dạ, mở sổ mới giùm em.

@@ -1,0 +1,8 @@
+numpy==2.5.3
+scipy==1.18.1
+pillow==13.0.0
+onnxruntime==1.29.0
+onnx==1.24.0
+piper-tts==1.9.3
+sherpa-onnx==2.0.4
+openpyxl==3.1.5
