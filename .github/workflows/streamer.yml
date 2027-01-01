@@ -1,0 +1,59 @@
+name: Streamer motion
+on:
+  workflow_dispatch:
+    inputs:
+      image:
+        description: 'PNG trong repo (để trống để kiểm tra máy)'
+        type: string
+      gameplay:
+        description: 'Video game trong repo (tùy chọn)'
+        type: string
+      voice:
+        description: 'Giọng trong repo (tùy chọn)'
+        type: string
+      timeline:
+        description: 'Kịch bản chuyển động'
+        default: 'motion/demo.json'
+        type: string
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: node motion/test.mjs
+      - name: Render
+        shell: bash
+        env:
+          IMAGE: ${{ inputs.image }}
+          GAME: ${{ inputs.gameplay }}
+          VOICE: ${{ inputs.voice }}
+          PLAN: ${{ inputs.timeline }}
+        run: |
+          set -euo pipefail
+          for f in "$IMAGE" "$GAME" "$VOICE" "$PLAN"; do
+            if [[ -n "$f" ]]; then
+              [[ "$(realpath -e -- "$f")" == "$GITHUB_WORKSPACE/"* && -f "$f" ]]
+              git --literal-pathspecs ls-files --error-unmatch -- "$f" >/dev/null
+            fi
+          done
+          if [[ -z "$IMAGE" ]]; then
+            ffmpeg -v error -f lavfi -i testsrc2=size=1024x652 -threads 1 -frames:v 1 "$RUNNER_TEMP/test.png"
+            IMAGE="$RUNNER_TEMP/test.png"
+          fi
+          node motion/render.mjs "$IMAGE" "$RUNNER_TEMP/result.mp4" "$PLAN" "${GAME:--}" "$VOICE"
+          ffprobe -v error -show_streams "$RUNNER_TEMP/result.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: streamer
+          path: ${{ runner.temp }}/result.mp4
+          retention-days: 3
+          if-no-files-found: error
