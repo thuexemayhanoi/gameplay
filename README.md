@@ -9,6 +9,7 @@ Shorts chia hình: trên là nữ MC, dưới là game khối tự làm. Toàn b
 | `anh-mc/` | 10 bộ đồ của MC, cùng một góc ngồi |
 | `kho/` | phần kho khối 3D và âm thanh chép từ repo `bi-video` |
 | [`motion/`](motion/README.md) | bộ thử chuyển động trên ảnh, có từ trước |
+| [`motion/live/`](motion/live/README.md) | Dựng MC Tháp dung nham từ MP4 đã ghép, giữ game và tiếng gốc |
 
 Tập đã có: **Tháp dung nham** (`thap-dung-nham`), 23,6 giây.
 
