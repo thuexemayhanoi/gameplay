@@ -1,0 +1,4 @@
+{
+ "ghi_chu": "Giọng nữ MC, pha từ hai giọng dựng sẵn của VieNeu-TTS v3 Turbo. Dùng với cong-cu/giong.py của repo bong: chép mục này vào tai-san/giong/giong.json rồi gọi lệnh doc. Giọng AI, khi đăng nhớ bật nhãn nội dung AI.",
+ "giong": [{"ma": "NU-1", "vai": "MC nữ", "pha": {"Đoan Trang": 0.5, "Quỳnh Anh": 0.5}, "nhip": "Quỳnh Anh", "cao": 1.05, "nhanh": 1.16, "nhiet": 0.9}]
+}

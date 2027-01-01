@@ -1,0 +1,9 @@
+<!DOCTYPE html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/kho/node_modules/three/build/three.module.js","three/addons/":"/kho/node_modules/three/examples/jsm/"}}</script><script type="module">
+// Một khung dọc 1080×1920: ảnh MC ở trên (688), màn game ở dưới (1232).
+import * as L from '/kho/loi.js';import {Man,moc} from './thap-dung-nham.js';import {veHUD} from './giao-dien.js';import {KhungMC} from './khung-mc.js';
+try{await L.napChu();const Q=new URLSearchParams(location.search),lay=f=>fetch(f).then(r=>r.ok?r.json():null).catch(()=>null),T='/tap/'+Q.get('tap');
+const a=new Image();a.src='/'+Q.get('anh');await a.decode();const s=new Man(),D={loi:await lay(T+'/loi-moc.json'),muc:await lay(T+'/muc.json'),moc:moc(s)},mc=new KhungMC(a);window.moc=D.moc;
+const W=1080,H1=688,H2=1232,tao=h=>{const k=document.createElement('canvas');k.width=W;k.height=h;const x=k.getContext('2d');x.imageSmoothingQuality='high';return[k,x];},[k,x]=tao(1920),[k1,x1]=tao(H1),[k2,x2]=tao(H2);let M;
+window.khung=(t,w,N)=>{const h=Math.round(w*H2/W);M??=new L.MayChup(w,h,1536);M.co(w,h);s.cam.aspect=w/h;s.ve(t);x2.drawImage(s.chup(M,N),0,0,W,H2);veHUD(x2,W,H2,t,D);mc.ve(x1,W,H1,t,D);x.drawImage(k1,0,0);x.drawImage(k2,0,H1);x.fillStyle='#fff';x.fillRect(0,H1-4,W,8);return k.toDataURL('image/jpeg',.94);};
+window.xong=1;}catch(e){window.hong=String(e.stack||e);}
+</script>
