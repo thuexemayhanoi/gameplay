@@ -99,6 +99,33 @@ def ngoai_khung(phu):
     return np.flatnonzero((sau < .8) | (np.abs(px) + .31 / sau / t / phu['ti_le'] > 1.02) | (py > 1) | (py < -.95))
 
 
+def bi_chan(gpv, to=.95):
+    """Với từng khung: vật to (nửa cạnh dài nhất từ `to` mét) chắn giữa máy quay và đầu MC hay không. Mặt MC nằm trong khung mà có bức tường đứng trước thì vẫn là hỏng."""
+    from .khoi import MATVL
+    with open(gpv, 'rb') as F:
+        _, _, _, n, nt, na = struct.unpack('<4s5i', F.read(24))
+        F.seek(256, 1)
+        for _ in range(na):
+            w, h = struct.unpack('<2i', F.read(8))
+            F.seek(w * h * 3, 1)
+        tinh = np.frombuffer(F.read(nt * 92), '<f4').reshape(-1, 23)
+        vt, ra = np.frombuffer(F.read(8 * n), '<u8'), np.zeros(n, bool)
+        for i in range(n):
+            F.seek(int(vt[i]))
+            o = np.frombuffer(F.read(64), '<f4')[:3].astype(float)
+            k = np.frombuffer(F.read(struct.unpack('<3i', F.read(12))[0] * 92), '<f4').reshape(-1, 23)
+            dau = k[(k[:, 19] == MATVL) & (k[:, 20] == 0)][0, [3, 7, 11]].astype(float)
+            k = np.concatenate([tinh, k]).astype(float)
+            k = k[(k[:, 12:15].max(1) >= to) & (k[:, 12:15].max(1) < 50)]      # trên 50 mét là mặt nước, không phải vật
+            R, s = k[:, [0, 1, 2, 4, 5, 6, 8, 9, 10]].reshape(-1, 3, 3), np.maximum(k[:, 12:15], 1e-4)
+            p, v = np.einsum('nij,ni->nj', R, o - k[:, [3, 7, 11]]), np.einsum('nij,i->nj', R, dau - o)
+            v = np.where(np.abs(v) < 1e-9, 1e-9, v)
+            a, b = (-s - p) / v, (s - p) / v
+            vao, ra_ = np.minimum(a, b).max(1), np.maximum(a, b).min(1)
+            ra[i] = ((vao < ra_) & (ra_ > 0) & (vao < 1 - .75 / np.linalg.norm(dau - o))).any()
+    return ra
+
+
 def kiem(ma, tap, f, n, cau, srt, m, phu, F, K, so_do, nhat_ky, muc, kieu_mc, wav):
     p = probe(f)
     v, a = (next(s for s in p['streams'] if s['codec_type'] == k) for k in ('video', 'audio'))
