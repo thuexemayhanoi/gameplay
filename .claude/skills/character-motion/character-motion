@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Stand-alone command line. Same options as scripts/animate.py --help
+here=$(cd "$(dirname "$0")" && pwd); home="${CHARACTER_MOTION_HOME:-$HOME/.cache/character-motion}"; py="$home/venv/bin/python"
+[[ -x $py ]] || { echo "Chưa cài. Chạy: bash \"$here/install.sh\"" >&2; exit 1; }
+export GLOG_minloglevel=2 TF_CPP_MIN_LOG_LEVEL=3; exec "$py" "$here/scripts/animate.py" "$@"
