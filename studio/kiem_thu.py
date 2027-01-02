@@ -117,6 +117,17 @@ class MayDung(unittest.TestCase):
             b = subprocess.run([str(may), str(f), str(n // 2), '1'], capture_output=True, check=True).stdout
             self.assertEqual(o, b)                      # dựng lại khúc hỏng phải ra đúng hình cũ
 
+    def test_cong_va_den_khong_chan_may_quay(self):
+        """Cổng sập xong, đèn xanh rồi thì máy quay sau lưng của nhịp kế phải thấy MC, không kẹt sau vật."""
+        for mo in ('quai', 'den'):
+            n = [dict(mo=x, a=a, cam1='dac_y', loi1='một hai ba bốn', cam2='', loi2='một hai ba bốn năm') for x, a in (('bd', ''), (mo, ''), ('nhay', '3'), (mo, ''), ('bong', ''))]
+            t = dict(ma='x', chu_de='keo', bo='09', nhip=n)
+            m, k, _ = kich_ban._xep(t, '', None, 1, .5)
+            f = Path(TAM.name) / 'c.gpv'
+            canh_game.dung(m, k, '09', phan_ung.dien(m.sk, [], [], k, 1, mau(nhan_vat.BO_DO['09']['kinh'])), f, 54, 62, 1)
+            x = np.flatnonzero(np.diff(np.r_[0, qa.bi_chan(f), 0]))
+            self.assertLessEqual(max((x[1::2] - x[::2]).tolist() or [0]), 4, mo)
+
     def test_khong_canvas_khong_trinh_duyet(self):
         for f in list(Path(__file__).parent.glob('loi/*.py')) + list(Path(__file__).parent.glob('may/*.cpp')):
             s = f.read_text('utf-8').lower()

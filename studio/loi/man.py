@@ -466,10 +466,10 @@ def quai(s, ts, te, tk, a):
         be = np.clip((t - ne - .42) / .1, 0, 1) * np.clip(1 - (t - ne - .8) / .5, 0, 1)
         R = quay(-.12 - .2 * be, 0, .08 * np.sin((t - te) * 7.5))
         return np.concatenate([dat_nhom(than, p, R, 1.15), dat_nhom(ham, p + np.einsum('nij,j->ni', R, np.array([0, 1.52, 0])), R @ quay(-g), 1.15)], 1)
-    s.vat(te - .5, tk + 2.5, f)
+    s.vat(te - .5, tk, f)                              # hết nhịp thì dọn quái và cánh cổng, nếu không máy quay sau lưng của nhịp kế nằm kẹt sau cổng
     def c(t):
         return khoi(HOP, np.stack([0 * t, y + 4.6 - 3.1 * np.clip((t - ne - .18) / .16, 0, 1), 0 * t + zk + 1.15], 1), (1.9, 1.5, .18), '#5a5470', KIMLOAI, .06)
-    s.vat(ts, tk + 3, c)
+    s.vat(ts, tk, c)
     s.tinh += [khoi(HOP, (2.1 * q, y + 3, zk + 1.15), (.22, 3.1, .30), '#3a3548', NHUA, .05) for q in (1, -1)]
     s.chan(te, .8)
     s.am += [(te, 'dam'), (te + .1, 'gam'), (ne + .22, 'dam'), (ne + .45, 'bop')]
@@ -768,12 +768,13 @@ def den(s, ts, te, tk, a):
     giu = max(te + 1.5, tk - .8)
     s.duong(z, z + 9, y=y)
     zc = z + 6.5
-    s.tinh += [khoi(HOP, (3.3, y + 1.6, zc), (.09, 1.9, .09), '#3a3548'), khoi(HOP, (1.7, y + 3.75, zc), (1.7, .09, .09), '#3a3548'), khoi(HOP, (0, y + 3.2, zc), (.45, 1.0, .32), '#2f2b3a', NHUA, .12)]
+    s.tinh += [khoi(HOP, (3.3, y + 1.6, zc), (.09, 1.9, .09), '#3a3548'), khoi(HOP, (1.7, y + 3.75, zc), (1.7, .09, .09), '#3a3548')]
     def f(t):
         do = ((t >= te) & (t < giu)).astype(float)
-        ks = []
+        rut = 3.4 * np.clip((t - giu - .1) / .5, 0, 1)        # đèn xanh thì rút lên nhường đường cho máy quay
+        ks = [khoi(HOP, np.stack([0 * t, y + 3.2 + rut, 0 * t + zc], 1), (.45, 1.0, .32), '#2f2b3a', NHUA, .12)]
         for j, (c, b) in enumerate((('#ff2f3f', do), ('#3dff8a', 1 - do))):
-            k = khoi(CAU, np.tile([0, y + 3.62 - .84 * j, zc - .26], (len(t), 1)), (.32, .32, .16), c, SANG)
+            k = khoi(CAU, np.stack([0 * t, y + 3.62 - .84 * j + rut, 0 * t + zc - .26], 1), (.32, .32, .16), c, SANG)
             k[:, 16:19] *= (.12 + .88 * b)[:, None]
             k[:, 20] = 1.5 * b
             ks.append(k)
