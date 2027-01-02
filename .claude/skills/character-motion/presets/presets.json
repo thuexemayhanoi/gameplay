@@ -1,0 +1,7 @@
+{
+ "thu-chinh-10s": {"seconds": 10, "prompt": "0–2 giây chăm chú nhìn màn hình, chớp mắt, tay rê chuột. 2–4 giây giật mình nghiêng sang trái né xe. 4–7 giây nhìn camera, bật cười và nói “Ủa, mình ngồi ngoài mà né làm gì vậy trời?”. 7–10 giây thở ra, ngồi thẳng lại, tiếp tục bấm phím"},
+ "ne-phai-10s": {"seconds": 10, "prompt": "0–2 giây chăm chú nhìn màn hình, chớp mắt, tay rê chuột. 2–4 giây giật mình nghiêng sang phải né xe. 4–7 giây nhìn camera, bật cười và nói “Ủa, mình ngồi ngoài mà né làm gì vậy trời?”. 7–10 giây thở ra, ngồi thẳng lại, tiếp tục bấm phím"},
+ "ne-va-cuoi-3s": {"seconds": 3, "prompt": "nghiêng sang trái né xe rồi cười lớn"},
+ "choi-game-5s": {"seconds": 5, "prompt": "chăm chú nhìn màn hình, rê chuột, bấm phím"},
+ "noi-voi-khan-gia-5s": {"seconds": 5, "prompt": "nhìn camera, mỉm cười và nói chuyện, gật đầu"}
+}
